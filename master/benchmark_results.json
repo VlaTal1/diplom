@@ -1,0 +1,44 @@
+[
+  {
+    "model_name": "moonshine-tiny-uk",
+    "params": "27M",
+    "dataset": "multilingual_examples",
+    "avg_wer": 0.0,
+    "avg_cer": 0.0,
+    "avg_rtf": 0.0467,
+    "avg_inference_time_s": 0.3449,
+    "total_samples": 1,
+    "samples": [
+      {
+        "reference": "жінки усім подорожнім жінкам радять казати що вони заміжні незалежно від справжнього сімейного стану",
+        "hypothesis": "жінки усім подорожнім жінкам радять казати що вони заміжні незалежно від справжнього сімейного стану",
+        "wer": 0.0,
+        "cer": 0.0,
+        "inference_time_s": 0.3449,
+        "audio_duration_s": 7.38,
+        "rtf": 0.0467
+      }
+    ]
+  },
+  {
+    "model_name": "whisper-tiny",
+    "params": "39M",
+    "dataset": "multilingual_examples",
+    "avg_wer": 0.7143,
+    "avg_cer": 0.2,
+    "avg_rtf": 0.0639,
+    "avg_inference_time_s": 0.4714,
+    "total_samples": 1,
+    "samples": [
+      {
+        "reference": "жінки усім подорожнім жінкам радять казати що вони заміжні незалежно від справжнього сімейного стану",
+        "hypothesis": " Жінки у симподорожнім жінкам ради отказати, що вони заміжні, не завежно відсправжнюю всім війно остану.",
+        "wer": 0.7142857142857143,
+        "cer": 0.2,
+        "inference_time_s": 0.4714,
+        "audio_duration_s": 7.38,
+        "rtf": 0.0639
+      }
+    ]
+  }
+]
