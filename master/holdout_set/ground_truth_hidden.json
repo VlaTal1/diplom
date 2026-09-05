@@ -1,0 +1,4825 @@
+[
+  {
+    "index": 1,
+    "source": "holdout:eval-record-2",
+    "word": "осінь",
+    "start": 1.65,
+    "end": 1.98,
+    "prev_end": null,
+    "next_start": 1.98,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.121041750997242,
+      0.12203892305451267
+    ],
+    "duration": [
+      0.14000000000000012,
+      0.05999999999999983
+    ],
+    "pitch": [
+      139.54045173098996,
+      161.99192584481216
+    ],
+    "phone_id": [
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5714285714285731,
+    "weak_label_correct": true
+  },
+  {
+    "index": 2,
+    "source": "holdout:eval-record-2",
+    "word": "приходить",
+    "start": 1.98,
+    "end": 2.49,
+    "prev_end": 1.98,
+    "next_start": 2.49,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11026153474106862,
+      0.09596104810066494,
+      0.10223216088119698
+    ],
+    "duration": [
+      0.029999999999999805,
+      0.07999999999999963,
+      0.06000000000000005
+    ],
+    "pitch": [
+      103.8961038961039,
+      118.97829277939643,
+      109.78827197532914
+    ],
+    "phone_id": [
+      "e",
+      "ɔ",
+      "e"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.24999999999999584,
+    "weak_label_correct": true
+  },
+  {
+    "index": 3,
+    "source": "holdout:eval-record-2",
+    "word": "непомітно",
+    "start": 2.49,
+    "end": 3.14,
+    "prev_end": 2.49,
+    "next_start": 3.17,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.09405399984390986,
+      0.06469469623914881,
+      0.0614864510416755,
+      0.048460590604280755
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.040000000000000036,
+      0.10000000000000009,
+      0.07000000000000028
+    ],
+    "pitch": [
+      107.03897807798499,
+      109.0909090909091,
+      157.58266565609284,
+      0.0
+    ],
+    "phone_id": [
+      "e",
+      "o",
+      "i",
+      "ɔ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.29999999999999777,
+    "weak_label_correct": true
+  },
+  {
+    "index": 4,
+    "source": "holdout:eval-record-2",
+    "word": "кроком",
+    "start": 3.55,
+    "end": 4.01,
+    "prev_end": 3.55,
+    "next_start": 4.01,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06499348077987153,
+      0.04861607367469484
+    ],
+    "duration": [
+      0.06999999999999984,
+      0.03000000000000025
+    ],
+    "pitch": [
+      151.11886079628016,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5714285714285668,
+    "weak_label_correct": true
+  },
+  {
+    "index": 5,
+    "source": "holdout:eval-record-2",
+    "word": "літнє",
+    "start": 4.67,
+    "end": 5.03,
+    "prev_end": 4.67,
+    "next_start": 5.03,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06618797840545045,
+      0.05338210118586121
+    ],
+    "duration": [
+      0.1299999999999999,
+      0.0600000000000005
+    ],
+    "pitch": [
+      101.87181221336819,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5384615384615342,
+    "weak_label_correct": true
+  },
+  {
+    "index": 6,
+    "source": "holdout:eval-record-2",
+    "word": "тепло",
+    "start": 5.03,
+    "end": 5.47,
+    "prev_end": 5.03,
+    "next_start": 5.47,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06739050763235267,
+      0.13513223537864835
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.0699999999999994
+    ],
+    "pitch": [
+      0.0,
+      134.24099209651644
+    ],
+    "phone_id": [
+      "ɛ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.4285714285714231,
+    "weak_label_correct": true
+  },
+  {
+    "index": 7,
+    "source": "holdout:eval-record-2",
+    "word": "залишаючи",
+    "start": 5.5,
+    "end": 6.19,
+    "prev_end": 5.5,
+    "next_start": 6.19,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06817258416436421,
+      0.0488968634066016,
+      0.10975731444824091,
+      0.06658405631961013,
+      0.03869099363952066
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.03000000000000025,
+      0.08000000000000007,
+      0.040000000000000036,
+      0.03000000000000025
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      107.42410917836327,
+      96.3855421686747,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "e",
+      "ɑ",
+      "ʊ",
+      "ɪ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.5,
+    "weak_label_correct": true
+  },
+  {
+    "index": 8,
+    "source": "holdout:eval-record-2",
+    "word": "собі",
+    "start": 6.32,
+    "end": 6.61,
+    "prev_end": 6.32,
+    "next_start": 6.61,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05178170761290567,
+      0.07768166404675089
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.07000000000000028
+    ],
+    "pitch": [
+      0.0,
+      170.78095989216644
+    ],
+    "phone_id": [
+      "o",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.5714285714285823,
+    "weak_label_correct": true
+  },
+  {
+    "index": 9,
+    "source": "holdout:eval-record-2",
+    "word": "листя",
+    "start": 8.78,
+    "end": 9.21,
+    "prev_end": 8.78,
+    "next_start": 9.55,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06243091426810313,
+      0.016184629626038973
+    ],
+    "duration": [
+      0.0600000000000005,
+      0.0600000000000005
+    ],
+    "pitch": [
+      83.33333333333333,
+      0.0
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 10,
+    "source": "holdout:eval-record-2",
+    "word": "дерева",
+    "start": 9.55,
+    "end": 9.85,
+    "prev_end": 9.21,
+    "next_start": 9.85,
+    "n_syllables": 3,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.15931617606110543,
+      0.12940501596836365,
+      0.1162312876032524
+    ],
+    "duration": [
+      0.040000000000000924,
+      0.030000000000001137,
+      0.03999999999999915
+    ],
+    "pitch": [
+      108.48579571573043,
+      132.23140495867767,
+      127.01612903225806
+    ],
+    "phone_id": [
+      "ɛ",
+      "e",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 4.440892098500524e-14,
+    "weak_label_correct": true
+  },
+  {
+    "index": 11,
+    "source": "holdout:eval-record-2",
+    "word": "поступово",
+    "start": 9.85,
+    "end": 10.4,
+    "prev_end": 9.85,
+    "next_start": 10.4,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.08492930222644526,
+      0.07157472045935358,
+      0.10522852488606585,
+      0.10184590136005386
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.05000000000000071,
+      0.08000000000000007,
+      0.05000000000000071
+    ],
+    "pitch": [
+      113.7491616364856,
+      0.0,
+      182.76808862955886,
+      111.89175977908371
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.3749999999999917,
+    "weak_label_correct": true
+  },
+  {
+    "index": 12,
+    "source": "holdout:eval-record-2",
+    "word": "одяг",
+    "start": 11.48,
+    "end": 11.93,
+    "prev_end": 11.48,
+    "next_start": 11.98,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.08548740320819538,
+      0.10131914315028295
+    ],
+    "duration": [
+      0.1999999999999993,
+      0.07000000000000028
+    ],
+    "pitch": [
+      138.92675564950994,
+      112.55798351641434
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6499999999999974,
+    "weak_label_correct": true
+  },
+  {
+    "index": 13,
+    "source": "holdout:eval-record-2",
+    "word": "жовтогарячі",
+    "start": 12.75,
+    "end": 13.52,
+    "prev_end": 12.75,
+    "next_start": 13.52,
+    "n_syllables": 5,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.06231851072073444,
+      0.07055867468861132,
+      0.07670655306535382,
+      0.09520310323944879,
+      0.07314462581250086
+    ],
+    "duration": [
+      0.03999999999999915,
+      0.040000000000000924,
+      0.049999999999998934,
+      0.1399999999999988,
+      0.049999999999998934
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      142.02183752603227,
+      105.66719008443938,
+      102.580963340457
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "ɐ",
+      "ɑ",
+      "i"
+    ],
+    "duration_pred": 4,
+    "duration_margin": 0.6428571428571473,
+    "weak_label_correct": true
+  },
+  {
+    "index": 14,
+    "source": "holdout:eval-record-2",
+    "word": "кольори",
+    "start": 14.45,
+    "end": 14.91,
+    "prev_end": 14.45,
+    "next_start": 15.32,
+    "n_syllables": 3,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.08504580979556721,
+      0.07556641441023587,
+      0.030845672265344525
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.10999999999999943,
+      0.14000000000000057
+    ],
+    "pitch": [
+      0.0,
+      88.5425672356204,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.21428571428572155,
+    "weak_label_correct": true
+  },
+  {
+    "index": 15,
+    "source": "holdout:eval-record-2",
+    "word": "небо",
+    "start": 15.32,
+    "end": 15.53,
+    "prev_end": 14.91,
+    "next_start": 15.53,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.12897622281655877,
+      0.13228323503117234
+    ],
+    "duration": [
+      0.040000000000000924,
+      0.05999999999999872
+    ],
+    "pitch": [
+      124.06082827432832,
+      133.5587017243074
+    ],
+    "phone_id": [
+      "ɛ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.3333333333333037,
+    "weak_label_correct": false
+  },
+  {
+    "index": 16,
+    "source": "holdout:eval-record-2",
+    "word": "частіше",
+    "start": 15.53,
+    "end": 15.98,
+    "prev_end": 15.53,
+    "next_start": 15.98,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08718974392830268,
+      0.10458824294180957,
+      0.0860353287866164
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.03999999999999915,
+      0.030000000000001137
+    ],
+    "pitch": [
+      108.66493573260489,
+      126.98412698412699,
+      112.67605633802818
+    ],
+    "phone_id": [
+      "ɐ",
+      "i",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.20000000000002843,
+    "weak_label_correct": false
+  },
+  {
+    "index": 17,
+    "source": "holdout:eval-record-2",
+    "word": "сірими",
+    "start": 16.610001,
+    "end": 17.040001,
+    "prev_end": 16.610001,
+    "next_start": 17.040001,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09396240545937046,
+      0.09414995804628372,
+      0.0488359601423246
+    ],
+    "duration": [
+      0.06999900000000281,
+      0.02999799999999908,
+      0.040001000000000175
+    ],
+    "pitch": [
+      108.41219301493274,
+      0.0,
+      90.3954802259887
+    ],
+    "phone_id": [
+      "i",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4285489792711529,
+    "weak_label_correct": true
+  },
+  {
+    "index": 18,
+    "source": "holdout:eval-record-2",
+    "word": "хмарами",
+    "start": 17.040001,
+    "end": 17.719999,
+    "prev_end": 17.040001,
+    "next_start": 18.040001,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06533976413589462,
+      0.05397160018323586,
+      0.031354683361202076
+    ],
+    "duration": [
+      0.14999999999999858,
+      0.03999899999999812,
+      0.12999900000000153
+    ],
+    "pitch": [
+      91.08714299160783,
+      89.13718187461204,
+      125.29922599982085
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɐ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.13333999999998158,
+    "weak_label_correct": true
+  },
+  {
+    "index": 19,
+    "source": "holdout:eval-record-2",
+    "word": "вітер",
+    "start": 18.129999,
+    "end": 18.450001,
+    "prev_end": 18.129999,
+    "next_start": 18.450001,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08778723268104638,
+      0.1379065722933589
+    ],
+    "duration": [
+      0.14000199999999907,
+      0.02999900000000011
+    ],
+    "pitch": [
+      104.46364360274103,
+      228.57142857142858
+    ],
+    "phone_id": [
+      "i",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.7857244896501456,
+    "weak_label_correct": true
+  },
+  {
+    "index": 20,
+    "source": "holdout:eval-record-2",
+    "word": "стає",
+    "start": 18.450001,
+    "end": 18.83,
+    "prev_end": 18.450001,
+    "next_start": 18.83,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.08425932893047637,
+      0.06037234945459967
+    ],
+    "duration": [
+      0.03999900000000167,
+      0.030000999999998612
+    ],
+    "pitch": [
+      101.26582278481013,
+      0.0
+    ],
+    "phone_id": [
+      "ɑ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.2499562489062887,
+    "weak_label_correct": true
+  },
+  {
+    "index": 21,
+    "source": "holdout:eval-record-2",
+    "word": "люди",
+    "start": 20.33,
+    "end": 20.57,
+    "prev_end": 20.33,
+    "next_start": 20.57,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08272321558859994,
+      0.08471632833327673
+    ],
+    "duration": [
+      0.12999900000000153,
+      0.02999900000000011
+    ],
+    "pitch": [
+      116.10172590396678,
+      118.51851851851852
+    ],
+    "phone_id": [
+      "u",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.7692366864360514,
+    "weak_label_correct": true
+  },
+  {
+    "index": 22,
+    "source": "holdout:eval-record-2",
+    "word": "дістають",
+    "start": 20.57,
+    "end": 21.209999,
+    "prev_end": 20.57,
+    "next_start": 21.209999,
+    "n_syllables": 3,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.09094261874598959,
+      0.08067763569428076,
+      0.06995955442470463
+    ],
+    "duration": [
+      0.050001999999999214,
+      0.03999900000000167,
+      0.040001000000000175
+    ],
+    "pitch": [
+      105.27221123247614,
+      0.0,
+      102.26251735685699
+    ],
+    "phone_id": [
+      "i",
+      "ɑ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.20001199952000312,
+    "weak_label_correct": false
+  },
+  {
+    "index": 23,
+    "source": "holdout:eval-record-2",
+    "word": "одяг",
+    "start": 22.24,
+    "end": 22.549999,
+    "prev_end": 22.209999,
+    "next_start": 22.549999,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.08704391437814021,
+      0.09889895329827651
+    ],
+    "duration": [
+      0.1499990000000011,
+      0.06000099999999975
+    ],
+    "pitch": [
+      113.75395261352556,
+      116.83535966450192
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5999906666044487,
+    "weak_label_correct": true
+  },
+  {
+    "index": 24,
+    "source": "holdout:eval-record-2",
+    "word": "готуючись",
+    "start": 22.549999,
+    "end": 23.18,
+    "prev_end": 22.549999,
+    "next_start": 23.18,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.061519528253695596,
+      0.06313285566333106,
+      0.054915205962127324,
+      0.052436899474987295
+    ],
+    "duration": [
+      0.059999000000001246,
+      0.030000999999998612,
+      0.040001000000000175,
+      0.08999999999999986
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      96.3855421686747,
+      91.75956325277593
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ",
+      "ʊ",
+      "ɪ"
+    ],
+    "duration_pred": 4,
+    "duration_margin": 0.33334444444442957,
+    "weak_label_correct": false
+  },
+  {
+    "index": 25,
+    "source": "holdout:eval-record-2",
+    "word": "довгих",
+    "start": 23.290001,
+    "end": 23.639999,
+    "prev_end": 23.290001,
+    "next_start": 23.639999,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08305088678414486,
+      0.08143776839078228
+    ],
+    "duration": [
+      0.0799999999999983,
+      0.06000200000000078
+    ],
+    "pitch": [
+      103.64093564093564,
+      106.43745829899132
+    ],
+    "phone_id": [
+      "ɔ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.2499749999999743,
+    "weak_label_correct": true
+  },
+  {
+    "index": 26,
+    "source": "holdout:eval-record-2",
+    "word": "холодних",
+    "start": 23.639999,
+    "end": 24.219999,
+    "prev_end": 23.639999,
+    "next_start": 24.219999,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.054104993567433715,
+      0.06092687135399494,
+      0.047140224968908156
+    ],
+    "duration": [
+      0.04999899999999968,
+      0.059999000000001246,
+      0.040001000000000175
+    ],
+    "pitch": [
+      0.0,
+      89.88764044943821,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.1666694444907641,
+    "weak_label_correct": true
+  },
+  {
+    "index": 27,
+    "source": "holdout:eval-record-2",
+    "word": "проте",
+    "start": 25.09,
+    "end": 25.32,
+    "prev_end": 24.639999,
+    "next_start": 25.32,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11270695082421928,
+      0.08620791171162719
+    ],
+    "duration": [
+      0.02999900000000011,
+      0.05000000000000071
+    ],
+    "pitch": [
+      0.0,
+      97.5609756097561
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɛ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.40002000000000637,
+    "weak_label_correct": true
+  },
+  {
+    "index": 28,
+    "source": "holdout:eval-record-2",
+    "word": "саме",
+    "start": 25.32,
+    "end": 25.6,
+    "prev_end": 25.32,
+    "next_start": 25.6,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.12212459203191543,
+      0.09307918876215104
+    ],
+    "duration": [
+      0.06999999999999673,
+      0.030000000000001137
+    ],
+    "pitch": [
+      122.35398321829784,
+      121.21212121212122
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5714285714285352,
+    "weak_label_correct": true
+  },
+  {
+    "index": 29,
+    "source": "holdout:eval-record-2",
+    "word": "восени",
+    "start": 25.6,
+    "end": 26.120001,
+    "prev_end": 25.6,
+    "next_start": 26.120001,
+    "n_syllables": 3,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.09398358648582457,
+      0.0846872409042808,
+      0.09142506339626127
+    ],
+    "duration": [
+      0.05999999999999872,
+      0.050000999999998186,
+      0.1000009999999989
+    ],
+    "pitch": [
+      107.40190115781411,
+      100.42454519666596,
+      131.58959853019178
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.40000599994000674,
+    "weak_label_correct": true
+  },
+  {
+    "index": 30,
+    "source": "holdout:eval-record-2",
+    "word": "природа",
+    "start": 26.120001,
+    "end": 26.629999,
+    "prev_end": 26.120001,
+    "next_start": 26.629999,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.0756997147158236,
+      0.06635345062178787,
+      0.03854277615331051
+    ],
+    "duration": [
+      0.09000100000000089,
+      0.0799999999999983,
+      0.02999900000000011
+    ],
+    "pitch": [
+      156.58632115473725,
+      102.34634438456095,
+      0.0
+    ],
+    "phone_id": [
+      "e",
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.11112098754461053,
+    "weak_label_correct": false
+  },
+  {
+    "index": 31,
+    "source": "holdout:eval-record-2",
+    "word": "дарує",
+    "start": 26.629999,
+    "end": 26.98,
+    "prev_end": 26.629999,
+    "next_start": 26.98,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06301494495445768,
+      0.057762992594966645,
+      0.05330189341773895
+    ],
+    "duration": [
+      0.060001999999997224,
+      0.09000000000000341,
+      0.02999900000000011
+    ],
+    "pitch": [
+      0.0,
+      97.86268311548042,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "ʊ",
+      "e"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.33331111111116724,
+    "weak_label_correct": true
+  },
+  {
+    "index": 32,
+    "source": "holdout:eval-record-2",
+    "word": "краєвиди",
+    "start": 27.879999,
+    "end": 28.559999,
+    "prev_end": 27.879999,
+    "next_start": 28.91,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.0934144270313151,
+      0.0675153313198879,
+      0.08091979462221,
+      0.05821139075693388
+    ],
+    "duration": [
+      0.05999999999999872,
+      0.08000000000000185,
+      0.09999800000000292,
+      0.08999999999999986
+    ],
+    "pitch": [
+      139.8606233326619,
+      87.91474202215983,
+      173.91304347826087,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "e",
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.09998199964002048,
+    "weak_label_correct": true
+  },
+  {
+    "index": 33,
+    "source": "holdout:eval-record-2",
+    "word": "коли",
+    "start": 28.91,
+    "end": 29.139999,
+    "prev_end": 28.559999,
+    "next_start": 29.139999,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.08959766844609338,
+      0.06995916891398059
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.03999899999999812
+    ],
+    "pitch": [
+      115.94202898550725,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.2499812495311746,
+    "weak_label_correct": true
+  },
+  {
+    "index": 34,
+    "source": "holdout:eval-record-2",
+    "word": "ліси",
+    "start": 29.139999,
+    "end": 29.4,
+    "prev_end": 29.139999,
+    "next_start": 29.4,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06767965618709103,
+      0.13656280881977612
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.03999899999999812
+    ],
+    "pitch": [
+      90.3954802259887,
+      110.727969348659
+    ],
+    "phone_id": [
+      "i",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5555666666666869,
+    "weak_label_correct": true
+  },
+  {
+    "index": 35,
+    "source": "holdout:eval-record-2",
+    "word": "багато",
+    "start": 32.099998,
+    "end": 32.389999,
+    "prev_end": 31.690001,
+    "next_start": 32.389999,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.1494162286098859,
+      0.12131560914424984,
+      0.11115440073417392
+    ],
+    "duration": [
+      0.04000100000000373,
+      0.04999899999999968,
+      0.04000100000000373
+    ],
+    "pitch": [
+      97.5609756097561,
+      143.7613373876049,
+      118.52502194907814
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɑ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.19996399927990596,
+    "weak_label_correct": true
+  },
+  {
+    "index": 36,
+    "source": "holdout:eval-record-2",
+    "word": "вважає",
+    "start": 32.580002,
+    "end": 33.02,
+    "prev_end": 32.580002,
+    "next_start": 33.02,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11160532712971774,
+      0.08271925353418227,
+      0.07667789125654643
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.1099969999999999,
+      0.029998000000006186
+    ],
+    "pitch": [
+      101.59242104800012,
+      117.97539763433946,
+      0.0
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɐ",
+      "e"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.36361900779111844,
+    "weak_label_correct": true
+  },
+  {
+    "index": 37,
+    "source": "holdout:eval-record-2",
+    "word": "пору",
+    "start": 33.18,
+    "end": 33.450001,
+    "prev_end": 33.18,
+    "next_start": 33.450001,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.0714905110953275,
+      0.06433923916472149
+    ],
+    "duration": [
+      0.06999900000000281,
+      0.060001999999997224
+    ],
+    "pitch": [
+      101.9190983300446,
+      95.23809523809524
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.14281632594758759,
+    "weak_label_correct": true
+  },
+  {
+    "index": 38,
+    "source": "holdout:eval-record-2",
+    "word": "року",
+    "start": 33.450001,
+    "end": 33.75,
+    "prev_end": 33.450001,
+    "next_start": 33.75,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07001177546602125,
+      0.07518996703145374
+    ],
+    "duration": [
+      0.11999899999999997,
+      0.029998999999996556
+    ],
+    "pitch": [
+      149.3503102193239,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "u"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.7500062500521124,
+    "weak_label_correct": true
+  },
+  {
+    "index": 39,
+    "source": "holdout:eval-record-2",
+    "word": "водночас",
+    "start": 35.049999,
+    "end": 35.59,
+    "prev_end": 35.049999,
+    "next_start": 35.59,
+    "n_syllables": 3,
+    "reference_stress": [
+      2,
+      3
+    ],
+    "energy": [
+      0.056255569145673076,
+      0.10283246655464298,
+      0.061469103688436
+    ],
+    "duration": [
+      0.04999899999999968,
+      0.0899999999999963,
+      0.05000299999999669
+    ],
+    "pitch": [
+      85.56149732620321,
+      113.24353373466991,
+      105.61171139769954
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.4444111111111251,
+    "weak_label_correct": true
+  },
+  {
+    "index": 40,
+    "source": "holdout:eval-record-2",
+    "word": "роздумів",
+    "start": 37.18,
+    "end": 37.630001,
+    "prev_end": 37.18,
+    "next_start": 37.720001,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.0677820111404638,
+      0.059397894872498316,
+      0.052314444599643524
+    ],
+    "duration": [
+      0.09999800000000647,
+      0.030002999999993563,
+      0.02999900000000366
+    ],
+    "pitch": [
+      89.13718187461204,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6999639992800694,
+    "weak_label_correct": true
+  },
+  {
+    "index": 41,
+    "source": "holdout:eval-record-2",
+    "word": "творчості",
+    "start": 37.75,
+    "end": 38.419998,
+    "prev_end": 37.75,
+    "next_start": null,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.04637569745892302,
+      0.033560148199655665,
+      0.023041444391524044
+    ],
+    "duration": [
+      0.09000000000000341,
+      0.06000099999999975,
+      0.07000000000000028
+    ],
+    "pitch": [
+      231.8840579710145,
+      82.47422680412372,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.22222222222224855,
+    "weak_label_correct": true
+  },
+  {
+    "index": 42,
+    "source": "holdout:eval-record-3",
+    "word": "прокинувшись",
+    "start": 2.08,
+    "end": 2.68,
+    "prev_end": null,
+    "next_start": 2.68,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.13028700321680228,
+      0.13339176919507745,
+      0.12797042112735385,
+      0.09239904785030129
+    ],
+    "duration": [
+      0.04999999999999982,
+      0.040000000000000036,
+      0.03000000000000025,
+      0.040000000000000036
+    ],
+    "pitch": [
+      106.32285411515366,
+      156.13099771515613,
+      145.45454545454547,
+      122.31559290382819
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "u",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.19999999999999646,
+    "weak_label_correct": false
+  },
+  {
+    "index": 43,
+    "source": "holdout:eval-record-3",
+    "word": "рано",
+    "start": 2.68,
+    "end": 2.92,
+    "prev_end": 2.68,
+    "next_start": 2.92,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.13280819239169336,
+      0.07343690120754565
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.04999999999999982
+    ],
+    "pitch": [
+      110.35532611887291,
+      0.0
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.16666666666667038,
+    "weak_label_correct": true
+  },
+  {
+    "index": 44,
+    "source": "holdout:eval-record-3",
+    "word": "вранці",
+    "start": 2.92,
+    "end": 3.38,
+    "prev_end": 2.92,
+    "next_start": 3.38,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09210867568924516,
+      0.08199008557083913
+    ],
+    "duration": [
+      0.10999999999999988,
+      0.040000000000000036
+    ],
+    "pitch": [
+      132.7342502496206,
+      110.34482758620689
+    ],
+    "phone_id": [
+      "ɑ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6363636363636356,
+    "weak_label_correct": true
+  },
+  {
+    "index": 45,
+    "source": "holdout:eval-record-3",
+    "word": "оксана",
+    "start": 3.38,
+    "end": 3.77,
+    "prev_end": 3.38,
+    "next_start": 3.77,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08338838451161017,
+      0.0887518775216491,
+      0.06656170824289487
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.08999999999999986,
+      0.04999999999999982
+    ],
+    "pitch": [
+      102.580963340457,
+      107.64244033940311,
+      96.96969696969697
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.3333333333333317,
+    "weak_label_correct": true
+  },
+  {
+    "index": 46,
+    "source": "holdout:eval-record-3",
+    "word": "довго",
+    "start": 3.77,
+    "end": 4.09,
+    "prev_end": 3.77,
+    "next_start": 4.09,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09926860683183027,
+      0.08260721943082396
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.07000000000000028
+    ],
+    "pitch": [
+      109.61883483646388,
+      119.5904599074508
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.12499999999999722,
+    "weak_label_correct": true
+  },
+  {
+    "index": 47,
+    "source": "holdout:eval-record-3",
+    "word": "лежала",
+    "start": 4.09,
+    "end": 4.45,
+    "prev_end": 4.09,
+    "next_start": 4.45,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06281120762090826,
+      0.08776520318465673,
+      0.09749930437719928
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.0600000000000005,
+      0.03000000000000025
+    ],
+    "pitch": [
+      95.80838323353294,
+      97.71786476991255,
+      0.0
+    ],
+    "phone_id": [
+      "e",
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.5,
+    "weak_label_correct": true
+  },
+  {
+    "index": 48,
+    "source": "holdout:eval-record-3",
+    "word": "ліжку",
+    "start": 4.55,
+    "end": 4.87,
+    "prev_end": 4.55,
+    "next_start": 4.87,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.0654454750634036,
+      0.04085712661986766
+    ],
+    "duration": [
+      0.11000000000000032,
+      0.040000000000000036
+    ],
+    "pitch": [
+      163.6478310073399,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6363636363636371,
+    "weak_label_correct": true
+  },
+  {
+    "index": 49,
+    "source": "holdout:eval-record-3",
+    "word": "прислухаючись",
+    "start": 4.87,
+    "end": 5.61,
+    "prev_end": 4.87,
+    "next_start": 5.61,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.0424616794376278,
+      0.033424119165852445,
+      0.09422526675135771,
+      0.09136580427595234,
+      0.0866838037552987
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.03000000000000025,
+      0.08999999999999986,
+      0.040000000000000036,
+      0.04999999999999982
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      104.01346074564556,
+      113.89198500354647,
+      103.2258064516129
+    ],
+    "phone_id": [
+      "e",
+      "ʊ",
+      "ɑ",
+      "ʊ",
+      "ɪ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.44444444444444553,
+    "weak_label_correct": true
+  },
+  {
+    "index": 50,
+    "source": "holdout:eval-record-3",
+    "word": "тиші",
+    "start": 5.76,
+    "end": 6.05,
+    "prev_end": 5.76,
+    "next_start": 6.05,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07493472339630287,
+      0.061701698856960786
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.03000000000000025
+    ],
+    "pitch": [
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɪ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4000000000000036,
+    "weak_label_correct": true
+  },
+  {
+    "index": 51,
+    "source": "holdout:eval-record-3",
+    "word": "вікном",
+    "start": 6.2,
+    "end": 6.62,
+    "prev_end": 6.2,
+    "next_start": 7.04,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.04524730126836576,
+      0.04623640344698549
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.07999999999999918
+    ],
+    "pitch": [
+      89.67032967032966,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 1.1102230246251556e-14,
+    "weak_label_correct": false
+  },
+  {
+    "index": 52,
+    "source": "holdout:eval-record-3",
+    "word": "далеко",
+    "start": 7.24,
+    "end": 7.6,
+    "prev_end": 7.24,
+    "next_start": 7.6,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.12750112969036936,
+      0.10529632989513948,
+      0.10616354728490156
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.04999999999999982,
+      0.02999999999999936
+    ],
+    "pitch": [
+      101.91082802547771,
+      145.48661215327883,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɛ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.19999999999999646,
+    "weak_label_correct": true
+  },
+  {
+    "index": 53,
+    "source": "holdout:eval-record-3",
+    "word": "співали",
+    "start": 7.6,
+    "end": 8.03,
+    "prev_end": 7.6,
+    "next_start": 8.03,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08843515243090574,
+      0.09762641934861357,
+      0.06642473516049427
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.07000000000000028,
+      0.049999999999998934
+    ],
+    "pitch": [
+      106.66666666666667,
+      107.24130842251648,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.28571428571430385,
+    "weak_label_correct": true
+  },
+  {
+    "index": 54,
+    "source": "holdout:eval-record-3",
+    "word": "птахи",
+    "start": 8.03,
+    "end": 8.4,
+    "prev_end": 8.03,
+    "next_start": 8.43,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06674455862819723,
+      0.09049846272927635
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.08999999999999986
+    ],
+    "pitch": [
+      0.0,
+      117.53077920452186
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.6666666666666733,
+    "weak_label_correct": true
+  },
+  {
+    "index": 55,
+    "source": "holdout:eval-record-3",
+    "word": "сонячне",
+    "start": 8.46,
+    "end": 8.9,
+    "prev_end": 8.46,
+    "next_start": 8.9,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09542010634978808,
+      0.07435020501159663,
+      0.06621246122093076
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.040000000000000924,
+      0.030000000000001137
+    ],
+    "pitch": [
+      107.99540899279536,
+      98.1742894786373,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4999999999999889,
+    "weak_label_correct": true
+  },
+  {
+    "index": 56,
+    "source": "holdout:eval-record-3",
+    "word": "проміння",
+    "start": 8.9,
+    "end": 9.34,
+    "prev_end": 8.9,
+    "next_start": 9.34,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08266460186344292,
+      0.10640499751632762,
+      0.10098040169741426
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.08000000000000007,
+      0.05000000000000071
+    ],
+    "pitch": [
+      0.0,
+      119.94715940129764,
+      110.39208222306814
+    ],
+    "phone_id": [
+      "ɔ",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.3749999999999917,
+    "weak_label_correct": true
+  },
+  {
+    "index": 57,
+    "source": "holdout:eval-record-3",
+    "word": "повільно",
+    "start": 9.34,
+    "end": 9.77,
+    "prev_end": 9.34,
+    "next_start": 9.77,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.14240558959008884,
+      0.08167869442912182,
+      0.09113575960425742
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.09999999999999964,
+      0.05999999999999872
+    ],
+    "pitch": [
+      0.0,
+      101.86815189682211,
+      106.31346578366447
+    ],
+    "phone_id": [
+      "ɔ",
+      "i",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.4000000000000107,
+    "weak_label_correct": true
+  },
+  {
+    "index": 58,
+    "source": "holdout:eval-record-3",
+    "word": "щілини",
+    "start": 10.69,
+    "end": 11.11,
+    "prev_end": 10.69,
+    "next_start": 11.11,
+    "n_syllables": 3,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06786840689260393,
+      0.08015021403255408,
+      0.07136384581784465
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.049999999999998934,
+      0.049999999999998934
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      99.41183991816904
+    ],
+    "phone_id": [
+      "i",
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 59,
+    "source": "holdout:eval-record-3",
+    "word": "вона",
+    "start": 12.11,
+    "end": 12.24,
+    "prev_end": 11.81,
+    "next_start": 12.24,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.09956218158707768,
+      0.14647039400055525
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.02999999999999936
+    ],
+    "pitch": [
+      108.10810810810811,
+      119.40298507462687
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 60,
+    "source": "holdout:eval-record-3",
+    "word": "встала",
+    "start": 12.24,
+    "end": 12.74,
+    "prev_end": 12.24,
+    "next_start": 12.74,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.11495335777125262,
+      0.06323064897197571
+    ],
+    "duration": [
+      0.11999999999999922,
+      0.05000000000000071
+    ],
+    "pitch": [
+      93.5672514619883,
+      0.0
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5833333333333247,
+    "weak_label_correct": true
+  },
+  {
+    "index": 61,
+    "source": "holdout:eval-record-3",
+    "word": "підійшла",
+    "start": 12.74,
+    "end": 13.19,
+    "prev_end": 12.74,
+    "next_start": 13.19,
+    "n_syllables": 3,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06301878931086095,
+      0.05511303397076175,
+      0.11528847300799534
+    ],
+    "duration": [
+      0.03999999999999915,
+      0.08000000000000007,
+      0.07000000000000028
+    ],
+    "pitch": [
+      0.0,
+      87.92270531400966,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "iː",
+      "ɑ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.12499999999999722,
+    "weak_label_correct": false
+  },
+  {
+    "index": 62,
+    "source": "holdout:eval-record-3",
+    "word": "вікна",
+    "start": 13.3,
+    "end": 13.69,
+    "prev_end": 13.3,
+    "next_start": 13.69,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.0694411249887362,
+      0.09678981390346703
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.15000000000000036
+    ],
+    "pitch": [
+      85.80630319760755,
+      118.76052916961753
+    ],
+    "phone_id": [
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.46666666666666745,
+    "weak_label_correct": true
+  },
+  {
+    "index": 63,
+    "source": "holdout:eval-record-3",
+    "word": "побачила",
+    "start": 13.75,
+    "end": 14.33,
+    "prev_end": 13.75,
+    "next_start": 14.33,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05044239933011635,
+      0.12019662266393902,
+      0.04858373985587214,
+      0.0764667952217088
+    ],
+    "duration": [
+      0.03999999999999915,
+      0.10999999999999943,
+      0.02999999999999936,
+      0.02999999999999936
+    ],
+    "pitch": [
+      115.94202898550725,
+      198.3739837398374,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "e",
+      "ɑ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.6363636363636422,
+    "weak_label_correct": true
+  },
+  {
+    "index": 64,
+    "source": "holdout:eval-record-3",
+    "word": "сусіднім",
+    "start": 14.61,
+    "end": 15.05,
+    "prev_end": 14.61,
+    "next_start": 15.05,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.011197121365363102,
+      0.059333786579002824,
+      0.06115717896308297
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.05999999999999872,
+      0.05000000000000071
+    ],
+    "pitch": [
+      197.53086419753086,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "i",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.16666666666663707,
+    "weak_label_correct": true
+  },
+  {
+    "index": 65,
+    "source": "holdout:eval-record-3",
+    "word": "будинком",
+    "start": 15.05,
+    "end": 15.43,
+    "prev_end": 15.05,
+    "next_start": 15.43,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.036623441131259635,
+      0.09015107221449373,
+      0.08165531429027731
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.040000000000000924,
+      0.030000000000001137
+    ],
+    "pitch": [
+      0.0,
+      111.56462585034014,
+      0.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɪ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.2499999999999889,
+    "weak_label_correct": true
+  },
+  {
+    "index": 66,
+    "source": "holdout:eval-record-3",
+    "word": "піднімається",
+    "start": 15.43,
+    "end": 16.190001,
+    "prev_end": 15.43,
+    "next_start": 16.190001,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06373834459052623,
+      0.0606373006894068,
+      0.0943254565044804,
+      0.07600741453241161,
+      0.06273205026530596
+    ],
+    "duration": [
+      0.03999999999999915,
+      0.0600000000000005,
+      0.09999999999999964,
+      0.02999999999999936,
+      0.040001000000000175
+    ],
+    "pitch": [
+      91.95402298850574,
+      86.02150537634408,
+      104.85214819580145,
+      99.37888198757764,
+      100.62893081761007
+    ],
+    "phone_id": [
+      "i",
+      "i",
+      "ɑ",
+      "e",
+      "ɐ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.3999999999999929,
+    "weak_label_correct": true
+  },
+  {
+    "index": 67,
+    "source": "holdout:eval-record-3",
+    "word": "туман",
+    "start": 16.540001,
+    "end": 17.0,
+    "prev_end": 16.540001,
+    "next_start": 17.34,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07501255634971175,
+      0.06505407251171165
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.09000100000000089
+    ],
+    "pitch": [
+      92.48863940122962,
+      198.5185185185185
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɑ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.5555493827846382,
+    "weak_label_correct": true
+  },
+  {
+    "index": 68,
+    "source": "holdout:eval-record-3",
+    "word": "того",
+    "start": 17.34,
+    "end": 17.540001,
+    "prev_end": 17.0,
+    "next_start": 17.540001,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.14446726076487432,
+      0.11660153351566037
+    ],
+    "duration": [
+      0.07000199999999879,
+      0.06000099999999975
+    ],
+    "pitch": [
+      400.0,
+      101.46364234414548
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.1428673466472274,
+    "weak_label_correct": true
+  },
+  {
+    "index": 69,
+    "source": "holdout:eval-record-3",
+    "word": "треба",
+    "start": 17.84,
+    "end": 18.09,
+    "prev_end": 17.84,
+    "next_start": 18.09,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.16801075666835605,
+      0.08749187963522392
+    ],
+    "duration": [
+      0.03999899999999812,
+      0.030000999999998612
+    ],
+    "pitch": [
+      115.94202898550725,
+      0.0
+    ],
+    "phone_id": [
+      "ɛ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.2499562489062221,
+    "weak_label_correct": true
+  },
+  {
+    "index": 70,
+    "source": "holdout:eval-record-3",
+    "word": "було",
+    "start": 18.09,
+    "end": 18.309999,
+    "prev_end": 18.09,
+    "next_start": 18.309999,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07403991212722737,
+      0.0789162780463062
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.029998000000002634
+    ],
+    "pitch": [
+      105.97265954497517,
+      0.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4000399999999559,
+    "weak_label_correct": false
+  },
+  {
+    "index": 71,
+    "source": "holdout:eval-record-3",
+    "word": "важливу",
+    "start": 18.940001,
+    "end": 19.32,
+    "prev_end": 18.940001,
+    "next_start": 19.32,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05960221091084548,
+      0.08388537453902112,
+      0.08579569846559351
+    ],
+    "duration": [
+      0.05000100000000174,
+      0.030000999999998612,
+      0.08000000000000185
+    ],
+    "pitch": [
+      0.0,
+      109.58904109589041,
+      101.44546783791527
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ",
+      "ʊ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.3749874999999927,
+    "weak_label_correct": false
+  },
+  {
+    "index": 72,
+    "source": "holdout:eval-record-3",
+    "word": "зустріч",
+    "start": 19.32,
+    "end": 19.74,
+    "prev_end": 19.32,
+    "next_start": 19.74,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06306993184598125,
+      0.05752409392020729
+    ],
+    "duration": [
+      0.09999800000000292,
+      0.03999900000000167
+    ],
+    "pitch": [
+      85.36307762349192,
+      0.0
+    ],
+    "phone_id": [
+      "u",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6000020000399957,
+    "weak_label_correct": true
+  },
+  {
+    "index": 73,
+    "source": "holdout:eval-record-3",
+    "word": "тому",
+    "start": 19.74,
+    "end": 19.940001,
+    "prev_end": 19.74,
+    "next_start": 19.940001,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06111993686320035,
+      0.06419435000296739
+    ],
+    "duration": [
+      0.02999900000000011,
+      0.050001999999999214
+    ],
+    "pitch": [
+      0.0,
+      87.43169398907104
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.40004399824005876,
+    "weak_label_correct": true
+  },
+  {
+    "index": 74,
+    "source": "holdout:eval-record-3",
+    "word": "вона",
+    "start": 19.940001,
+    "end": 20.129999,
+    "prev_end": 19.940001,
+    "next_start": 20.129999,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07431123965647768,
+      0.06772335019471572
+    ],
+    "duration": [
+      0.060001999999997224,
+      0.03999900000000167
+    ],
+    "pitch": [
+      87.91474202215983,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.3333722209259104,
+    "weak_label_correct": false
+  },
+  {
+    "index": 75,
+    "source": "holdout:eval-record-3",
+    "word": "швидко",
+    "start": 20.129999,
+    "end": 20.48,
+    "prev_end": 20.129999,
+    "next_start": 20.48,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09126552675742573,
+      0.08021390031292593
+    ],
+    "duration": [
+      0.02999900000000011,
+      0.03999900000000167
+    ],
+    "pitch": [
+      108.84353741496598,
+      87.70349011833963
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.25000625015628253,
+    "weak_label_correct": false
+  },
+  {
+    "index": 76,
+    "source": "holdout:eval-record-3",
+    "word": "зібралася",
+    "start": 20.48,
+    "end": 21.09,
+    "prev_end": 20.48,
+    "next_start": 21.09,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.027260181407501527,
+      0.1292998601822045,
+      0.08009188704498575,
+      0.08636312094915027
+    ],
+    "duration": [
+      0.030000999999998612,
+      0.06000099999999975,
+      0.03999900000000167,
+      0.040001000000000175
+    ],
+    "pitch": [
+      0.0,
+      120.58992964365018,
+      113.10951239008793,
+      102.98013245033113
+    ],
+    "phone_id": [
+      "i",
+      "ɑ",
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.3333277778703631,
+    "weak_label_correct": true
+  },
+  {
+    "index": 77,
+    "source": "holdout:eval-record-3",
+    "word": "дому",
+    "start": 21.58,
+    "end": 21.940001,
+    "prev_end": 21.58,
+    "next_start": 22.219999,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07110204618510556,
+      0.015085014374825328
+    ],
+    "duration": [
+      0.11000000000000298,
+      0.11000100000000046
+    ],
+    "pitch": [
+      301.5743476697466,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "u"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 9.09082642408013e-06,
+    "weak_label_correct": false
+  },
+  {
+    "index": 78,
+    "source": "holdout:eval-record-3",
+    "word": "вулиці",
+    "start": 22.219999,
+    "end": 22.58,
+    "prev_end": 21.940001,
+    "next_start": 22.58,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.13335413930719128,
+      0.08917477165731705,
+      0.06996788659377548
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.030000000000001137,
+      0.03999899999999812
+    ],
+    "pitch": [
+      132.9932938623027,
+      126.98412698412699,
+      105.96026490066225
+    ],
+    "phone_id": [
+      "u",
+      "e",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4285857142857435,
+    "weak_label_correct": true
+  },
+  {
+    "index": 79,
+    "source": "holdout:eval-record-3",
+    "word": "були",
+    "start": 22.74,
+    "end": 22.959999,
+    "prev_end": 22.74,
+    "next_start": 22.959999,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08250953187722122,
+      0.06264423471547312
+    ],
+    "duration": [
+      0.07000199999999879,
+      0.03999899999999812
+    ],
+    "pitch": [
+      99.0138510775125,
+      0.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4286020399417329,
+    "weak_label_correct": false
+  },
+  {
+    "index": 80,
+    "source": "holdout:eval-record-3",
+    "word": "порожні",
+    "start": 22.959999,
+    "end": 23.450001,
+    "prev_end": 22.959999,
+    "next_start": 23.450001,
+    "n_syllables": 3,
+    "reference_stress": [
+      2,
+      3
+    ],
+    "energy": [
+      0.33712969755387284,
+      0.0851562540831846,
+      0.04247097461292788
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.10000000000000142,
+      0.05000100000000174
+    ],
+    "pitch": [
+      400.0,
+      147.6810957361746,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.4999899999999897,
+    "weak_label_correct": true
+  },
+  {
+    "index": 81,
+    "source": "holdout:eval-record-3",
+    "word": "лише",
+    "start": 23.450001,
+    "end": 23.74,
+    "prev_end": 23.450001,
+    "next_start": 23.74,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.04068312940603061,
+      0.06682236100420849
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.03999899999999812
+    ],
+    "pitch": [
+      86.02150537634408,
+      91.9661733615222
+    ],
+    "phone_id": [
+      "e",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 4.9998750082645536e-05,
+    "weak_label_correct": false
+  },
+  {
+    "index": 82,
+    "source": "holdout:eval-record-3",
+    "word": "двірник",
+    "start": 23.74,
+    "end": 24.32,
+    "prev_end": 23.74,
+    "next_start": 24.35,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05229951272512312,
+      0.07092442121695676
+    ],
+    "duration": [
+      0.11000100000000046,
+      0.049999000000003235
+    ],
+    "pitch": [
+      102.3473922393342,
+      106.66666666666667
+    ],
+    "phone_id": [
+      "i",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5454677684748045,
+    "weak_label_correct": false
+  },
+  {
+    "index": 83,
+    "source": "holdout:eval-record-3",
+    "word": "неспішно",
+    "start": 24.35,
+    "end": 25.120001,
+    "prev_end": 24.32,
+    "next_start": 25.120001,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06744555059379402,
+      0.06993821584715933,
+      0.09418467985045478
+    ],
+    "duration": [
+      0.04999899999999968,
+      0.050001999999999214,
+      0.030000999999998612
+    ],
+    "pitch": [
+      172.04301075268816,
+      109.3405398689156,
+      0.0
+    ],
+    "phone_id": [
+      "e",
+      "i",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 5.999760008662059e-05,
+    "weak_label_correct": true
+  },
+  {
+    "index": 84,
+    "source": "holdout:eval-record-3",
+    "word": "біля",
+    "start": 26.09,
+    "end": 26.33,
+    "prev_end": 26.09,
+    "next_start": 26.33,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06687573627327974,
+      0.0688463683802787
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.06999999999999673
+    ],
+    "pitch": [
+      95.05024889640275,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 5.0753052554292665e-14,
+    "weak_label_correct": true
+  },
+  {
+    "index": 85,
+    "source": "holdout:eval-record-3",
+    "word": "оксана",
+    "start": 26.91,
+    "end": 27.290001,
+    "prev_end": 26.91,
+    "next_start": 27.290001,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.04582504248417971,
+      0.08119805739570682,
+      0.09336895111644349
+    ],
+    "duration": [
+      0.059999000000001246,
+      0.08999999999999986,
+      0.040001000000000175
+    ],
+    "pitch": [
+      400.0,
+      124.72314507198227,
+      113.08691308691309
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.33334444444442957,
+    "weak_label_correct": true
+  },
+  {
+    "index": 86,
+    "source": "holdout:eval-record-3",
+    "word": "швидким",
+    "start": 27.57,
+    "end": 28.049999,
+    "prev_end": 27.57,
+    "next_start": 28.049999,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.060367319806788215,
+      0.05445250827591718
+    ],
+    "duration": [
+      0.02999900000000011,
+      0.040001000000000175
+    ],
+    "pitch": [
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.2500437489062779,
+    "weak_label_correct": true
+  },
+  {
+    "index": 87,
+    "source": "holdout:eval-record-3",
+    "word": "кроком",
+    "start": 28.049999,
+    "end": 28.639999,
+    "prev_end": 28.049999,
+    "next_start": 28.639999,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.13587134059484532,
+      0.10213632919775321
+    ],
+    "duration": [
+      0.05999999999999872,
+      0.030000999999998612
+    ],
+    "pitch": [
+      148.89091171933703,
+      149.53271028037383
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.4999833333333458,
+    "weak_label_correct": true
+  },
+  {
+    "index": 88,
+    "source": "holdout:eval-record-3",
+    "word": "скаже",
+    "start": 29.59,
+    "end": 29.98,
+    "prev_end": 29.59,
+    "next_start": 29.98,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08721082135046898,
+      0.06865703613579409
+    ],
+    "duration": [
+      0.08000000000000185,
+      0.05000000000000071
+    ],
+    "pitch": [
+      108.40529035549848,
+      106.03467193328945
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.37500000000000555,
+    "weak_label_correct": true
+  },
+  {
+    "index": 89,
+    "source": "holdout:eval-record-3",
+    "word": "своїм",
+    "start": 29.98,
+    "end": 30.290001,
+    "prev_end": 29.98,
+    "next_start": 30.290001,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.058191929689560454,
+      0.07375147442229424
+    ],
+    "duration": [
+      0.02999900000000011,
+      0.03999900000000167
+    ],
+    "pitch": [
+      0.0,
+      88.39779005524862
+    ],
+    "phone_id": [
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.25000625015628253,
+    "weak_label_correct": true
+  },
+  {
+    "index": 90,
+    "source": "holdout:eval-record-3",
+    "word": "колегам",
+    "start": 30.290001,
+    "end": 30.75,
+    "prev_end": 30.290001,
+    "next_start": null,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.0415493484157542,
+      0.03546320542296314,
+      0.01675519921306148
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.030000999999998612,
+      0.030001000000002165
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɛ",
+      "ɐ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 1.18419841965276e-13,
+    "weak_label_correct": false
+  },
+  {
+    "index": 91,
+    "source": "holdout:eval-record-4",
+    "word": "українська",
+    "start": 1.3,
+    "end": 1.78,
+    "prev_end": null,
+    "next_start": 1.78,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06596191839290587,
+      0.15758581507190886,
+      0.11396929465155649,
+      0.16562909354742097
+    ],
+    "duration": [
+      0.07999999999999985,
+      0.030000000000000027,
+      0.030000000000000027,
+      0.030000000000000027
+    ],
+    "pitch": [
+      134.6248600223964,
+      133.33333333333334,
+      153.84615384615384,
+      121.21212121212122
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɐ",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.624999999999999,
+    "weak_label_correct": false
+  },
+  {
+    "index": 92,
+    "source": "holdout:eval-record-4",
+    "word": "мова",
+    "start": 1.78,
+    "end": 2.05,
+    "prev_end": 1.78,
+    "next_start": 2.05,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.1088139898807259,
+      0.0885356553514043
+    ],
+    "duration": [
+      0.06999999999999984,
+      0.040000000000000036
+    ],
+    "pitch": [
+      152.91881953172276,
+      123.56870229007635
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.42857142857142677,
+    "weak_label_correct": true
+  },
+  {
+    "index": 93,
+    "source": "holdout:eval-record-4",
+    "word": "належить",
+    "start": 2.05,
+    "end": 2.45,
+    "prev_end": 2.05,
+    "next_start": 2.45,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.09668362336860527,
+      0.1130546652993075,
+      0.0737762638700238
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.04999999999999982,
+      0.04999999999999982
+    ],
+    "pitch": [
+      106.13686534216336,
+      115.1118856467621,
+      113.27226145570398
+    ],
+    "phone_id": [
+      "ɑ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.16666666666667038,
+    "weak_label_correct": false
+  },
+  {
+    "index": 94,
+    "source": "holdout:eval-record-4",
+    "word": "групи",
+    "start": 3.17,
+    "end": 3.47,
+    "prev_end": 3.17,
+    "next_start": 3.47,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08417577823382205,
+      0.07759985275288163
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.03000000000000025
+    ],
+    "pitch": [
+      107.89564955418892,
+      0.0
+    ],
+    "phone_id": [
+      "u",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6249999999999972,
+    "weak_label_correct": true
+  },
+  {
+    "index": 95,
+    "source": "holdout:eval-record-4",
+    "word": "має",
+    "start": 3.84,
+    "end": 4.07,
+    "prev_end": 3.84,
+    "next_start": 4.07,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.10330460562306577,
+      0.09794015822402777
+    ],
+    "duration": [
+      0.06999999999999984,
+      0.03000000000000025
+    ],
+    "pitch": [
+      109.31342706659265,
+      106.66666666666667
+    ],
+    "phone_id": [
+      "ɐ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5714285714285668,
+    "weak_label_correct": true
+  },
+  {
+    "index": 96,
+    "source": "holdout:eval-record-4",
+    "word": "багату",
+    "start": 4.07,
+    "end": 4.47,
+    "prev_end": 4.07,
+    "next_start": 4.47,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.09215037007973356,
+      0.09003034968211993,
+      0.06928875994286439
+    ],
+    "duration": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.040000000000000036
+    ],
+    "pitch": [
+      91.43457698370992,
+      116.79246965897329,
+      102.63157894736841
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɐ",
+      "u"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 97,
+    "source": "holdout:eval-record-4",
+    "word": "історію",
+    "start": 4.47,
+    "end": 4.95,
+    "prev_end": 4.47,
+    "next_start": 4.95,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06430563868763658,
+      0.0932778728637085,
+      0.049734161774672506,
+      0.08421023695153848
+    ],
+    "duration": [
+      0.0600000000000005,
+      0.08000000000000007,
+      0.0600000000000005,
+      0.08999999999999986
+    ],
+    "pitch": [
+      0.0,
+      109.37280083377216,
+      107.8858047015536,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "ɔ",
+      "i",
+      "ʊ"
+    ],
+    "duration_pred": 4,
+    "duration_margin": 0.11111111111110891,
+    "weak_label_correct": false
+  },
+  {
+    "index": 98,
+    "source": "holdout:eval-record-4",
+    "word": "розвитку",
+    "start": 4.95,
+    "end": 5.41,
+    "prev_end": 4.95,
+    "next_start": 5.41,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07020385348474645,
+      0.03859943480434077,
+      0.0538595126319786
+    ],
+    "duration": [
+      0.1200000000000001,
+      0.03000000000000025,
+      0.040000000000000036
+    ],
+    "pitch": [
+      142.83615611867475,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6666666666666666,
+    "weak_label_correct": true
+  },
+  {
+    "index": 99,
+    "source": "holdout:eval-record-4",
+    "word": "налічує",
+    "start": 5.58,
+    "end": 6.01,
+    "prev_end": 5.58,
+    "next_start": 6.01,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06871580182873838,
+      0.08210978414597327,
+      0.05874968991505628,
+      0.09091945319140388
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.10999999999999943,
+      0.03000000000000025,
+      0.02999999999999936
+    ],
+    "pitch": [
+      0.0,
+      112.62943530543527,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "i",
+      "ʊ",
+      "e"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.6363636363636341,
+    "weak_label_correct": true
+  },
+  {
+    "index": 100,
+    "source": "holdout:eval-record-4",
+    "word": "понад",
+    "start": 6.01,
+    "end": 6.36,
+    "prev_end": 6.01,
+    "next_start": 6.36,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.0852944977073939,
+      0.06796465344336147
+    ],
+    "duration": [
+      0.05999999999999961,
+      0.04999999999999982
+    ],
+    "pitch": [
+      0.0,
+      89.8989898989899
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.1666666666666642,
+    "weak_label_correct": true
+  },
+  {
+    "index": 101,
+    "source": "holdout:eval-record-4",
+    "word": "тисячу",
+    "start": 6.36,
+    "end": 6.77,
+    "prev_end": 6.36,
+    "next_start": 6.77,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08160273910717082,
+      0.06760580981700151,
+      0.0731722821646343
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.03000000000000025,
+      0.04999999999999982
+    ],
+    "pitch": [
+      104.57516339869281,
+      103.2258064516129,
+      92.48863940122962
+    ],
+    "phone_id": [
+      "e",
+      "ɐ",
+      "ʊ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.19999999999999646,
+    "weak_label_correct": false
+  },
+  {
+    "index": 102,
+    "source": "holdout:eval-record-4",
+    "word": "років",
+    "start": 6.77,
+    "end": 7.13,
+    "prev_end": 6.77,
+    "next_start": 7.17,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.05843183722798898,
+      0.045398403930203154
+    ],
+    "duration": [
+      0.10000000000000053,
+      0.02999999999999936
+    ],
+    "pitch": [
+      180.27780800058028,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.700000000000008,
+    "weak_label_correct": true
+  },
+  {
+    "index": 103,
+    "source": "holdout:eval-record-4",
+    "word": "протягом",
+    "start": 7.17,
+    "end": 7.58,
+    "prev_end": 7.13,
+    "next_start": 7.58,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.13323130686101123,
+      0.10916354586536542,
+      0.0978067116549939
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      135.59322033898306,
+      131.28867366155504,
+      117.65341984320087
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 104,
+    "source": "holdout:eval-record-4",
+    "word": "цього",
+    "start": 7.58,
+    "end": 7.9,
+    "prev_end": 7.58,
+    "next_start": 7.9,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07952072555547032,
+      0.0918929996131259
+    ],
+    "duration": [
+      0.05999999999999961,
+      0.08000000000000007
+    ],
+    "pitch": [
+      112.33354896466113,
+      105.73001369771328
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.25000000000000555,
+    "weak_label_correct": true
+  },
+  {
+    "index": 105,
+    "source": "holdout:eval-record-4",
+    "word": "часу",
+    "start": 7.9,
+    "end": 8.3,
+    "prev_end": 7.9,
+    "next_start": 8.3,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09590715001161117,
+      0.08766930926373681
+    ],
+    "duration": [
+      0.120000000000001,
+      0.05000000000000071
+    ],
+    "pitch": [
+      125.99242837137206,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5833333333333308,
+    "weak_label_correct": true
+  },
+  {
+    "index": 106,
+    "source": "holdout:eval-record-4",
+    "word": "вона",
+    "start": 8.3,
+    "end": 8.48,
+    "prev_end": 8.3,
+    "next_start": 8.48,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.0743920938180892,
+      0.08611413605629817
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.0600000000000005
+    ],
+    "pitch": [
+      95.05470851015058,
+      100.63291139240505
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.16666666666666174,
+    "weak_label_correct": true
+  },
+  {
+    "index": 107,
+    "source": "holdout:eval-record-4",
+    "word": "боку",
+    "start": 10.28,
+    "end": 10.59,
+    "prev_end": 10.28,
+    "next_start": 10.59,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06954187227025048,
+      0.059437381555783056
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.03999999999999915
+    ],
+    "pitch": [
+      98.57709833555244,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "u"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5000000000000111,
+    "weak_label_correct": true
+  },
+  {
+    "index": 108,
+    "source": "holdout:eval-record-4",
+    "word": "сусідніх",
+    "start": 10.59,
+    "end": 11.15,
+    "prev_end": 10.59,
+    "next_start": 11.15,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.028551885260066842,
+      0.05171242752548784,
+      0.06545171297435246
+    ],
+    "duration": [
+      0.040000000000000924,
+      0.0600000000000005,
+      0.049999999999998934
+    ],
+    "pitch": [
+      0.0,
+      96.67761956918584,
+      101.26582278481013
+    ],
+    "phone_id": [
+      "ʊ",
+      "i",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.16666666666669133,
+    "weak_label_correct": true
+  },
+  {
+    "index": 109,
+    "source": "holdout:eval-record-4",
+    "word": "народів",
+    "start": 11.15,
+    "end": 11.54,
+    "prev_end": 11.15,
+    "next_start": 11.6,
+    "n_syllables": 3,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06934172634569266,
+      0.0610234319093858,
+      0.028857035458001796
+    ],
+    "duration": [
+      0.0600000000000005,
+      0.09999999999999964,
+      0.02999999999999936
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      100.62893081761007
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.3999999999999929,
+    "weak_label_correct": true
+  },
+  {
+    "index": 110,
+    "source": "holdout:eval-record-4",
+    "word": "однак",
+    "start": 11.6,
+    "end": 11.94,
+    "prev_end": 11.54,
+    "next_start": 11.94,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05219881674853376,
+      0.07502520802953319
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.06999999999999851
+    ],
+    "pitch": [
+      0.0,
+      91.95402298850574
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.12500000000001943,
+    "weak_label_correct": false
+  },
+  {
+    "index": 111,
+    "source": "holdout:eval-record-4",
+    "word": "завжди",
+    "start": 11.94,
+    "end": 12.48,
+    "prev_end": 11.94,
+    "next_start": 12.48,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.04828433638359927,
+      0.0919951763282084
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.030000000000001137
+    ],
+    "pitch": [
+      0.0,
+      105.26315789473684
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 112,
+    "source": "holdout:eval-record-4",
+    "word": "свою",
+    "start": 12.81,
+    "end": 13.09,
+    "prev_end": 12.81,
+    "next_start": 13.09,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.045848018805090505,
+      0.04361946344360499
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.0600000000000005
+    ],
+    "pitch": [
+      0.0,
+      89.6421845574388
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.5000000000000148,
+    "weak_label_correct": true
+  },
+  {
+    "index": 113,
+    "source": "holdout:eval-record-4",
+    "word": "самобутність",
+    "start": 13.09,
+    "end": 13.81,
+    "prev_end": 13.09,
+    "next_start": 13.81,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.04285561169873099,
+      0.059252335962427856,
+      0.07027237038167586,
+      0.08789041362418476
+    ],
+    "duration": [
+      0.030000000000001137,
+      0.03999999999999915,
+      0.08000000000000007,
+      0.03999999999999915
+    ],
+    "pitch": [
+      0.0,
+      170.23203169213355,
+      114.35294728596716,
+      104.57963089542037
+    ],
+    "phone_id": [
+      "ɐ",
+      "o",
+      "u",
+      "i"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.5000000000000111,
+    "weak_label_correct": true
+  },
+  {
+    "index": 114,
+    "source": "holdout:eval-record-4",
+    "word": "сучасна",
+    "start": 14.96,
+    "end": 15.35,
+    "prev_end": 14.65,
+    "next_start": 15.35,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.007591531580865214,
+      0.12930485635904232,
+      0.09589931578150016
+    ],
+    "duration": [
+      0.02999999999999936,
+      0.07000000000000028,
+      0.02999999999999936
+    ],
+    "pitch": [
+      0.0,
+      155.09313607752088,
+      121.21212121212122
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɑ",
+      "ɑ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.5714285714285823,
+    "weak_label_correct": true
+  },
+  {
+    "index": 115,
+    "source": "holdout:eval-record-4",
+    "word": "українська",
+    "start": 15.35,
+    "end": 15.8,
+    "prev_end": 15.35,
+    "next_start": 15.8,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.09671799315868175,
+      0.09409680563842737,
+      0.09916318068352814,
+      0.07767842332149455
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.030000000000001137,
+      0.02999999999999936,
+      0.030000000000001137
+    ],
+    "pitch": [
+      109.65640496433377,
+      115.10791366906474,
+      119.40298507462687,
+      0.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɐ",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.571428571428557,
+    "weak_label_correct": false
+  },
+  {
+    "index": 116,
+    "source": "holdout:eval-record-4",
+    "word": "літературна",
+    "start": 15.8,
+    "end": 16.459999,
+    "prev_end": 15.8,
+    "next_start": 16.459999,
+    "n_syllables": 5,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.05490356817310407,
+      0.08916241728855315,
+      0.07477012450136852,
+      0.07031154853393654,
+      0.0750274569933404
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.02999999999999936,
+      0.040001000000000175,
+      0.06000099999999975,
+      0.02999900000000011
+    ],
+    "pitch": [
+      96.09437704038199,
+      98.15950920245399,
+      0.0,
+      107.38496886147892,
+      0.0
+    ],
+    "phone_id": [
+      "i",
+      "e",
+      "ɐ",
+      "u",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.1428428571428642,
+    "weak_label_correct": false
+  },
+  {
+    "index": 117,
+    "source": "holdout:eval-record-4",
+    "word": "мова",
+    "start": 16.459999,
+    "end": 16.74,
+    "prev_end": 16.459999,
+    "next_start": 16.74,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07434594956589115,
+      0.06594218553966757
+    ],
+    "duration": [
+      0.11000100000000046,
+      0.03999899999999812
+    ],
+    "pitch": [
+      125.67941930381822,
+      120.83903328773368
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6363760329451736,
+    "weak_label_correct": true
+  },
+  {
+    "index": 118,
+    "source": "holdout:eval-record-4",
+    "word": "сформувалася",
+    "start": 16.74,
+    "end": 17.469999,
+    "prev_end": 16.74,
+    "next_start": 17.469999,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.07165391454827846,
+      0.059445588034847105,
+      0.0798092774699098,
+      0.08162450729595234,
+      0.06429093075162652
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.08000000000000185,
+      0.059999000000001246,
+      0.03999899999999812,
+      0.03999900000000167
+    ],
+    "pitch": [
+      99.37888198757764,
+      89.3854748603352,
+      107.81573069244303,
+      113.49801277858832,
+      102.61437908496733
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ",
+      "ɑ",
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.25001250000000175,
+    "weak_label_correct": false
+  },
+  {
+    "index": 119,
+    "source": "holdout:eval-record-4",
+    "word": "наприкінці",
+    "start": 17.469999,
+    "end": 18.059999,
+    "prev_end": 17.469999,
+    "next_start": 18.059999,
+    "n_syllables": 4,
+    "reference_stress": [
+      2,
+      4
+    ],
+    "energy": [
+      0.06263270360284058,
+      0.04315107501329587,
+      0.0750835249108876,
+      0.07975854355598566
+    ],
+    "duration": [
+      0.04999899999999968,
+      0.029998000000002634,
+      0.040001000000000175,
+      0.06999900000000281
+    ],
+    "pitch": [
+      166.7390360399479,
+      0.0,
+      89.88764044943821,
+      111.50229081263564
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ",
+      "i",
+      "i"
+    ],
+    "duration_pred": 4,
+    "duration_margin": 0.28571836740528184,
+    "weak_label_correct": true
+  },
+  {
+    "index": 120,
+    "source": "holdout:eval-record-4",
+    "word": "впродовж",
+    "start": 18.9,
+    "end": 19.32,
+    "prev_end": 18.9,
+    "next_start": 19.32,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.0613416963038185,
+      0.07602569811359289
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.05999999999999872
+    ],
+    "pitch": [
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.33331666666664955,
+    "weak_label_correct": true
+  },
+  {
+    "index": 121,
+    "source": "holdout:eval-record-4",
+    "word": "століття",
+    "start": 20.07,
+    "end": 20.549999,
+    "prev_end": 20.07,
+    "next_start": 20.549999,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06100137199503252,
+      0.04269083079744419,
+      0.03243982705827535
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.11999899999999997,
+      0.03999899999999812
+    ],
+    "pitch": [
+      90.14728288471305,
+      171.28706419028995,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.6666555554629606,
+    "weak_label_correct": true
+  },
+  {
+    "index": 122,
+    "source": "holdout:eval-record-4",
+    "word": "спираючись",
+    "start": 20.549999,
+    "end": 21.26,
+    "prev_end": 20.549999,
+    "next_start": 21.26,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.0690620199626668,
+      0.09494740702738502,
+      0.0793845004544308,
+      0.05191641092526408
+    ],
+    "duration": [
+      0.030000999999998612,
+      0.06999900000000281,
+      0.04999899999999968,
+      0.050000999999998186
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      112.41340818805607,
+      98.15950920245399
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɑ",
+      "ʊ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.2856897955685627,
+    "weak_label_correct": true
+  },
+  {
+    "index": 123,
+    "source": "holdout:eval-record-4",
+    "word": "основу",
+    "start": 23.219999,
+    "end": 23.77,
+    "prev_end": 23.219999,
+    "next_start": 24.120001,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.059261497465801095,
+      0.05819735488767238,
+      0.01676674314955964
+    ],
+    "duration": [
+      0.07000199999999879,
+      0.12000099999999847,
+      0.120000000000001
+    ],
+    "pitch": [
+      0.0,
+      126.80358083201685,
+      254.05405405405406
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 8.333263868428224e-06,
+    "weak_label_correct": true
+  },
+  {
+    "index": 124,
+    "source": "holdout:eval-record-4",
+    "word": "важливу",
+    "start": 24.120001,
+    "end": 24.459999,
+    "prev_end": 23.77,
+    "next_start": 24.459999,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08176707296947641,
+      0.1578529812631018,
+      0.12416114110182556
+    ],
+    "duration": [
+      0.030000999999998612,
+      0.030000999999998612,
+      0.03999899999999812
+    ],
+    "pitch": [
+      96.96969696969697,
+      144.14414414414415,
+      115.94811741847397
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ",
+      "ʊ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.2499562489062221,
+    "weak_label_correct": false
+  },
+  {
+    "index": 125,
+    "source": "holdout:eval-record-4",
+    "word": "цьому",
+    "start": 24.68,
+    "end": 24.950001,
+    "prev_end": 24.68,
+    "next_start": 24.950001,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.08085351629803267,
+      0.0437939855627823
+    ],
+    "duration": [
+      0.04999899999999968,
+      0.040001000000000175
+    ],
+    "pitch": [
+      115.82983908540301,
+      0.0
+    ],
+    "phone_id": [
+      "o",
+      "u"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.19996399927997702,
+    "weak_label_correct": true
+  },
+  {
+    "index": 126,
+    "source": "holdout:eval-record-4",
+    "word": "процесі",
+    "start": 24.950001,
+    "end": 25.5,
+    "prev_end": 24.950001,
+    "next_start": 25.5,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05991128526198628,
+      0.08518238167031353,
+      0.05923049694452261
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.06999999999999673,
+      0.14999999999999858
+    ],
+    "pitch": [
+      101.26582278481013,
+      136.6153628769879,
+      115.88263984914465
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "i"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.5333333333333508,
+    "weak_label_correct": false
+  },
+  {
+    "index": 127,
+    "source": "holdout:eval-record-4",
+    "word": "письменники",
+    "start": 26.42,
+    "end": 27.030001,
+    "prev_end": 26.42,
+    "next_start": 27.030001,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06411202332891618,
+      0.08200634331567287,
+      0.07573349647923987,
+      0.06637637821724332
+    ],
+    "duration": [
+      0.04999899999999968,
+      0.0799999999999983,
+      0.04999899999999968,
+      0.040001000000000175
+    ],
+    "pitch": [
+      110.474492827434,
+      109.85813270274353,
+      114.01553529213105,
+      0.0
+    ],
+    "phone_id": [
+      "e",
+      "ɛ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.37501249999999064,
+    "weak_label_correct": true
+  },
+  {
+    "index": 128,
+    "source": "holdout:eval-record-4",
+    "word": "які",
+    "start": 27.870001,
+    "end": 28.07,
+    "prev_end": 27.870001,
+    "next_start": 28.07,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.04490045666111335,
+      0.0460987212626396
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.03999900000000167
+    ],
+    "pitch": [
+      163.26530612244898,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 4.999874999382991e-05,
+    "weak_label_correct": false
+  },
+  {
+    "index": 129,
+    "source": "holdout:eval-record-4",
+    "word": "перші",
+    "start": 29.950001,
+    "end": 30.309999,
+    "prev_end": 29.950001,
+    "next_start": 30.309999,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09356074618543064,
+      0.050244015974962614
+    ],
+    "duration": [
+      0.06000200000000078,
+      0.029998000000002634
+    ],
+    "pitch": [
+      231.12794413540064,
+      0.0
+    ],
+    "phone_id": [
+      "ɛ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.5000499983333515,
+    "weak_label_correct": true
+  },
+  {
+    "index": 130,
+    "source": "holdout:eval-record-4",
+    "word": "граматики",
+    "start": 30.309999,
+    "end": 31.02,
+    "prev_end": 30.309999,
+    "next_start": 31.32,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05285739988241433,
+      0.054024617321614635,
+      0.02772859048199696,
+      0.016610692043098563
+    ],
+    "duration": [
+      0.03999899999999812,
+      0.10000000000000142,
+      0.029998000000002634,
+      0.07999900000000082
+    ],
+    "pitch": [
+      93.02325581395348,
+      77.29468599033817,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɑ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.20001000000000319,
+    "weak_label_correct": true
+  },
+  {
+    "index": 131,
+    "source": "holdout:eval-record-4",
+    "word": "сьогодні",
+    "start": 31.32,
+    "end": 31.719999,
+    "prev_end": 31.02,
+    "next_start": 31.719999,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.10476719264698332,
+      0.12755580136278774,
+      0.08177906683646087
+    ],
+    "duration": [
+      0.05000000000000071,
+      0.07000000000000028,
+      0.029998000000002634
+    ],
+    "pitch": [
+      100.62702155725412,
+      135.0147497966082,
+      122.13740458015268
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.2857142857142785,
+    "weak_label_correct": true
+  },
+  {
+    "index": 132,
+    "source": "holdout:eval-record-4",
+    "word": "українська",
+    "start": 31.719999,
+    "end": 32.18,
+    "prev_end": 31.719999,
+    "next_start": 32.18,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.07046696154413397,
+      0.10266102733859327,
+      0.1272080378225929,
+      0.07126473623215945
+    ],
+    "duration": [
+      0.040001000000000175,
+      0.02999900000000011,
+      0.02999900000000011,
+      0.02999799999999908
+    ],
+    "pitch": [
+      110.02930333679933,
+      114.28571428571429,
+      114.28571428571429,
+      0.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɐ",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.2500437489062779,
+    "weak_label_correct": false
+  },
+  {
+    "index": 133,
+    "source": "holdout:eval-record-4",
+    "word": "мова",
+    "start": 32.18,
+    "end": 32.48,
+    "prev_end": 32.18,
+    "next_start": 32.48,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.08233614363952925,
+      0.10175122542503498
+    ],
+    "duration": [
+      0.10000299999999385,
+      0.04000099999999662
+    ],
+    "pitch": [
+      113.56633462059828,
+      102.24581461821151
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.6000019999400109,
+    "weak_label_correct": true
+  },
+  {
+    "index": 134,
+    "source": "holdout:eval-record-4",
+    "word": "активно",
+    "start": 32.48,
+    "end": 32.849998,
+    "prev_end": 32.48,
+    "next_start": 32.849998,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.06830069103695809,
+      0.08391923875574042,
+      0.06509338024383761
+    ],
+    "duration": [
+      0.04000000000000625,
+      0.04999999999999716,
+      0.04999899999999968
+    ],
+    "pitch": [
+      0.0,
+      110.09639776763065,
+      100.21490159079592
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 1.9999999949505993e-05,
+    "weak_label_correct": true
+  },
+  {
+    "index": 135,
+    "source": "holdout:eval-record-4",
+    "word": "розвивається",
+    "start": 32.849998,
+    "end": 33.630001,
+    "prev_end": 32.849998,
+    "next_start": 33.630001,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06219050895554003,
+      0.07172886807415182,
+      0.08207403531541546,
+      0.04491051385239198,
+      0.05694795356944689
+    ],
+    "duration": [
+      0.05999800000000022,
+      0.02999799999999908,
+      0.10999999999999943,
+      0.04000100000000373,
+      0.04000099999999662
+    ],
+    "pitch": [
+      96.96969696969697,
+      0.0,
+      109.739627746295,
+      121.71699641328243,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "ɑ",
+      "e",
+      "ɐ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.45456363636363156,
+    "weak_label_correct": true
+  },
+  {
+    "index": 136,
+    "source": "holdout:eval-record-4",
+    "word": "новими",
+    "start": 34.450001,
+    "end": 34.740002,
+    "prev_end": 34.450001,
+    "next_start": 34.740002,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.059572107421813826,
+      0.06313548600602888,
+      0.039846310318983655
+    ],
+    "duration": [
+      0.029998000000006186,
+      0.06000099999999975,
+      0.030002999999993563
+    ],
+    "pitch": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.4999583340278714,
+    "weak_label_correct": true
+  },
+  {
+    "index": 137,
+    "source": "holdout:eval-record-4",
+    "word": "словами",
+    "start": 34.740002,
+    "end": 35.18,
+    "prev_end": 34.740002,
+    "next_start": 35.18,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05695285953569538,
+      0.07454423698598302,
+      0.06527100144914438
+    ],
+    "duration": [
+      0.029998999999996556,
+      0.08000100000000288,
+      0.02999799999999908
+    ],
+    "pitch": [
+      161.6161616161616,
+      92.39165620353079,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.6250171872852155,
+    "weak_label_correct": true
+  }
+]

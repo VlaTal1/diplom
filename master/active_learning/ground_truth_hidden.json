@@ -1,0 +1,3634 @@
+[
+  {
+    "index": 1,
+    "source": "cv:common_voice_uk_21576632",
+    "word": "вони",
+    "start": 0.5,
+    "end": 0.77,
+    "prev_end": null,
+    "next_start": 0.77,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.1587777054326834,
+      0.27411033201008417
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.050000000000000044
+    ],
+    "pitch": [
+      227.7360066833751,
+      335.04273504273505
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 2,
+    "source": "cv:common_voice_uk_25146443",
+    "word": "перенесли",
+    "start": 3.58,
+    "end": 4.18,
+    "prev_end": 3.58,
+    "next_start": 4.18,
+    "n_syllables": 4,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.031488108789388514,
+      0.025081044116306978,
+      0.01755206969970073,
+      0.018080957429208833
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.07000000000000028,
+      0.07000000000000028,
+      0.02999999999999936
+    ],
+    "pitch": [
+      0.0,
+      93.94709714328893,
+      0.0,
+      105.26315789473684
+    ],
+    "phone_id": [
+      "e",
+      "e",
+      "ɛ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 3,
+    "source": "cv:common_voice_uk_23574935",
+    "word": "казахських",
+    "start": 5.19,
+    "end": 5.93,
+    "prev_end": 5.19,
+    "next_start": 5.93,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.19105679762663896,
+      0.1869240589744127,
+      0.06967514604730395
+    ],
+    "duration": [
+      0.09999999999999964,
+      0.09999999999999964,
+      0.05000000000000071
+    ],
+    "pitch": [
+      178.32730742202972,
+      170.9287985494227,
+      169.64081445893387
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 4,
+    "source": "cv:common_voice_uk_24475796",
+    "word": "лише",
+    "start": 2.53,
+    "end": 2.87,
+    "prev_end": 2.53,
+    "next_start": 2.87,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.1028575461341346,
+      0.09817345479636697
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.07000000000000028
+    ],
+    "pitch": [
+      196.57934357121349,
+      203.78131233415786
+    ],
+    "phone_id": [
+      "e",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 5,
+    "source": "cv:common_voice_uk_38189776",
+    "word": "якесь",
+    "start": 2.34,
+    "end": 2.63,
+    "prev_end": 2.34,
+    "next_start": 2.63,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.17962640698768997,
+      0.11097133087081956
+    ],
+    "duration": [
+      0.04999999999999982,
+      0.04999999999999982
+    ],
+    "pitch": [
+      124.04603270745004,
+      113.50206573721577
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 6,
+    "source": "cv:common_voice_uk_21574283",
+    "word": "належало",
+    "start": 2.7,
+    "end": 3.24,
+    "prev_end": 2.7,
+    "next_start": 3.24,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.10396100528860307,
+      0.23096008094841478,
+      0.22721168898101377,
+      0.23635725772594554
+    ],
+    "duration": [
+      0.029999999999999805,
+      0.08000000000000007,
+      0.050000000000000266,
+      0.08000000000000007
+    ],
+    "pitch": [
+      164.94845360824743,
+      262.852493451359,
+      252.64550264550266,
+      212.5446168865624
+    ],
+    "phone_id": [
+      "ɑ",
+      "e",
+      "ɑ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 7,
+    "source": "cv:common_voice_uk_23552309",
+    "word": "лінивому",
+    "start": 2.14,
+    "end": 2.7,
+    "prev_end": 2.14,
+    "next_start": 2.7,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11314395090425913,
+      0.10566444284815331,
+      0.11668380457726109,
+      0.09781542063701497
+    ],
+    "duration": [
+      0.0900000000000003,
+      0.0900000000000003,
+      0.06999999999999984,
+      0.07000000000000028
+    ],
+    "pitch": [
+      115.97865046901669,
+      183.43727797510292,
+      109.49852728437122,
+      175.87405502299117
+    ],
+    "phone_id": [
+      "i",
+      "ɪ",
+      "o",
+      "u"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 8,
+    "source": "cv:common_voice_uk_38194768",
+    "word": "залишився",
+    "start": 1.29,
+    "end": 1.89,
+    "prev_end": 1.29,
+    "next_start": 1.89,
+    "n_syllables": 4,
+    "reference_stress": [
+      2,
+      3
+    ],
+    "energy": [
+      0.09481189462043159,
+      0.12265161990286089,
+      0.14284996517410994,
+      0.13292754960498973
+    ],
+    "duration": [
+      0.05999999999999983,
+      0.050000000000000044,
+      0.040000000000000036,
+      0.05999999999999983
+    ],
+    "pitch": [
+      146.78899082568807,
+      150.95235296258045,
+      154.07407407407408,
+      159.6087920951805
+    ],
+    "phone_id": [
+      "ɐ",
+      "e",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 9,
+    "source": "cv:common_voice_uk_38246379",
+    "word": "перед",
+    "start": 1.16,
+    "end": 1.6,
+    "prev_end": 1.16,
+    "next_start": 1.63,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.06027300396039686,
+      0.037533244591469624
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.050000000000000044
+    ],
+    "pitch": [
+      234.22383878924703,
+      212.39766081871346
+    ],
+    "phone_id": [
+      "ɛ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 10,
+    "source": "cv:common_voice_uk_37998250",
+    "word": "цього",
+    "start": 3.78,
+    "end": 4.24,
+    "prev_end": 3.78,
+    "next_start": null,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.05618290775588965,
+      0.026755515612764284
+    ],
+    "duration": [
+      0.1200000000000001,
+      0.1200000000000001
+    ],
+    "pitch": [
+      138.2160363390975,
+      133.4960897613244
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 11,
+    "source": "cv:common_voice_uk_24475796",
+    "word": "морі",
+    "start": 3.45,
+    "end": 3.92,
+    "prev_end": 3.45,
+    "next_start": null,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07042567839026818,
+      0.04810292728956161
+    ],
+    "duration": [
+      0.20999999999999996,
+      0.20999999999999996
+    ],
+    "pitch": [
+      172.8324870545257,
+      195.18680815508355
+    ],
+    "phone_id": [
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 12,
+    "source": "cv:common_voice_uk_24640267",
+    "word": "яку",
+    "start": 0.85,
+    "end": 1.36,
+    "prev_end": null,
+    "next_start": 1.36,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.12491781538794977,
+      0.09826176215630496
+    ],
+    "duration": [
+      0.07000000000000006,
+      0.07000000000000006
+    ],
+    "pitch": [
+      116.28547032629838,
+      146.00756362224254
+    ],
+    "phone_id": [
+      "ɐ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 13,
+    "source": "cv:common_voice_uk_38307606",
+    "word": "страшним",
+    "start": 2.47,
+    "end": 2.95,
+    "prev_end": 2.47,
+    "next_start": 2.95,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.13036524084258552,
+      0.20208485964396702
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      0.0,
+      0.0
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 14,
+    "source": "cv:common_voice_uk_38307606",
+    "word": "спровадити",
+    "start": 5.24,
+    "end": 5.94,
+    "prev_end": 5.24,
+    "next_start": 6.01,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.22410242721178184,
+      0.21457246175592185,
+      0.1173063074527018,
+      0.10083074143270251
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.07000000000000028,
+      0.07000000000000028,
+      0.0600000000000005
+    ],
+    "pitch": [
+      196.8761518057293,
+      202.8985507246377,
+      266.6220172211623,
+      150.85114270542147
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 15,
+    "source": "cv:common_voice_uk_30481918",
+    "word": "молитись",
+    "start": 2.96,
+    "end": 3.65,
+    "prev_end": 2.96,
+    "next_start": 3.92,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11611199869534491,
+      0.06540961250664099,
+      0.00593671028191304
+    ],
+    "duration": [
+      0.06999999999999984,
+      0.06999999999999984,
+      0.050000000000000266
+    ],
+    "pitch": [
+      256.38338704113346,
+      319.0497121925693,
+      335.47282841249466
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 16,
+    "source": "cv:common_voice_uk_38189767",
+    "word": "блищав",
+    "start": 1.13,
+    "end": 1.7,
+    "prev_end": 1.13,
+    "next_start": 1.91,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07567970643411567,
+      0.0439148707720631
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.06000000000000005
+    ],
+    "pitch": [
+      122.37228420434528,
+      138.51312107291832
+    ],
+    "phone_id": [
+      "e",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 17,
+    "source": "cv:common_voice_uk_30357557",
+    "word": "обличчя",
+    "start": 2.0,
+    "end": 2.78,
+    "prev_end": 2.0,
+    "next_start": 2.82,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.01755807289820271,
+      0.03854919544483538,
+      0.020473488413396246
+    ],
+    "duration": [
+      0.1499999999999999,
+      0.08000000000000007,
+      0.1499999999999999
+    ],
+    "pitch": [
+      189.14112632839863,
+      149.20738842025196,
+      158.49922792896376
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 18,
+    "source": "cv:common_voice_uk_23558569",
+    "word": "повинна",
+    "start": 2.35,
+    "end": 2.81,
+    "prev_end": 2.35,
+    "next_start": 2.81,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07920830168201017,
+      0.07430938548482689,
+      0.09294350022783086
+    ],
+    "duration": [
+      0.03999999999999959,
+      0.050000000000000266,
+      0.050000000000000266
+    ],
+    "pitch": [
+      380.95238095238096,
+      400.0,
+      400.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 19,
+    "source": "cv:common_voice_uk_23558981",
+    "word": "частина",
+    "start": 4.14,
+    "end": 4.57,
+    "prev_end": 4.14,
+    "next_start": 4.57,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.17947018089474243,
+      0.2392813167086042,
+      0.2922941724379321
+    ],
+    "duration": [
+      0.03999999999999915,
+      0.07000000000000028,
+      0.07000000000000028
+    ],
+    "pitch": [
+      201.26582278481013,
+      219.50795879287858,
+      189.1528749353482
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 20,
+    "source": "cv:common_voice_uk_26815517",
+    "word": "нічого",
+    "start": 4.37,
+    "end": 4.72,
+    "prev_end": 4.37,
+    "next_start": 4.72,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.02666261269661348,
+      0.04656004612886089,
+      0.04206848284083851
+    ],
+    "duration": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.040000000000000036
+    ],
+    "pitch": [
+      221.20750887874178,
+      223.26551904016696,
+      228.57142857142858
+    ],
+    "phone_id": [
+      "i",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 21,
+    "source": "cv:common_voice_uk_26236571",
+    "word": "шовку",
+    "start": 4.21,
+    "end": 4.75,
+    "prev_end": 4.21,
+    "next_start": null,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.1923770584436728,
+      0.07555830933839022
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.08999999999999986
+    ],
+    "pitch": [
+      107.38255033557047,
+      111.50139770829425
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 22,
+    "source": "cv:common_voice_uk_25299972",
+    "word": "козацькому",
+    "start": 1.3,
+    "end": 2.02,
+    "prev_end": 1.3,
+    "next_start": 2.02,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.08734965210481341,
+      0.0823698400737443,
+      0.10587278904708795,
+      0.08744360159759913
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.08000000000000007,
+      0.030000000000000027,
+      0.08000000000000007
+    ],
+    "pitch": [
+      0.0,
+      83.33559395599923,
+      186.04651162790697,
+      83.7696335078534
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "o",
+      "u"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 23,
+    "source": "cv:common_voice_uk_23558569",
+    "word": "була",
+    "start": 2.81,
+    "end": 3.07,
+    "prev_end": 2.81,
+    "next_start": 3.07,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.08687879077966404,
+      0.1001928647444165
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      238.55577047066407,
+      400.0
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 24,
+    "source": "cv:common_voice_uk_24553850",
+    "word": "відбиває",
+    "start": 2.14,
+    "end": 2.77,
+    "prev_end": 2.14,
+    "next_start": 2.77,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.03228256665676975,
+      0.04555418616174351,
+      0.06915396627452991,
+      0.07184647027337225
+    ],
+    "duration": [
+      0.10000000000000009,
+      0.050000000000000266,
+      0.10000000000000009,
+      0.06000000000000005
+    ],
+    "pitch": [
+      195.83497399822906,
+      194.3763352977445,
+      247.84693282508994,
+      198.2257429411901
+    ],
+    "phone_id": [
+      "i",
+      "e",
+      "ɑ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 25,
+    "source": "cv:common_voice_uk_24491982",
+    "word": "гатило",
+    "start": 4.53,
+    "end": 5.16,
+    "prev_end": 4.53,
+    "next_start": 5.16,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11605575610296912,
+      0.12484446909243577,
+      0.124926111533344
+    ],
+    "duration": [
+      0.1200000000000001,
+      0.1200000000000001,
+      0.07000000000000028
+    ],
+    "pitch": [
+      121.34342386708163,
+      170.5285190999477,
+      126.60947856011622
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɪ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 26,
+    "source": "cv:common_voice_uk_23552306",
+    "word": "воєнного",
+    "start": 4.94,
+    "end": 5.56,
+    "prev_end": 4.94,
+    "next_start": 5.59,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.10084772187437901,
+      0.1444150977046345,
+      0.10997028455994692,
+      0.10521772302605108
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.05999999999999961,
+      0.07000000000000028,
+      0.0699999999999994
+    ],
+    "pitch": [
+      85.56394417753374,
+      158.85828247324983,
+      112.56610965625536,
+      137.4909720448586
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 27,
+    "source": "cv:common_voice_uk_38246382",
+    "word": "уперше",
+    "start": 1.22,
+    "end": 1.7,
+    "prev_end": 1.18,
+    "next_start": 1.7,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.01954872944310075,
+      0.06251285747955254,
+      0.034430661479043535
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.08000000000000007,
+      0.030000000000000027
+    ],
+    "pitch": [
+      213.45600465492697,
+      231.8840579710145,
+      231.8840579710145
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɛ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 28,
+    "source": "cv:common_voice_uk_22815250",
+    "word": "буде",
+    "start": 1.94,
+    "end": 2.2,
+    "prev_end": 1.94,
+    "next_start": 2.2,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.07832147827739262,
+      0.0713026107842431
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.06000000000000005
+    ],
+    "pitch": [
+      92.48554913294798,
+      93.84890601348562
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 29,
+    "source": "cv:common_voice_uk_33621638",
+    "word": "непевність",
+    "start": 0.99,
+    "end": 1.6,
+    "prev_end": 0.99,
+    "next_start": 1.6,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.22302337279759474,
+      0.27512265298114713,
+      0.08963004428380075
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.09000000000000008,
+      0.09000000000000008
+    ],
+    "pitch": [
+      141.62387935258417,
+      167.56723024409084,
+      123.46927335538726
+    ],
+    "phone_id": [
+      "e",
+      "e",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 30,
+    "source": "cv:common_voice_uk_38195935",
+    "word": "обходити",
+    "start": 2.55,
+    "end": 3.24,
+    "prev_end": 2.55,
+    "next_start": null,
+    "n_syllables": 4,
+    "reference_stress": [
+      2,
+      3
+    ],
+    "energy": [
+      0.026897903515962312,
+      0.021180855450015416,
+      0.014288507240423843,
+      0.005775368262880367
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.0900000000000003,
+      0.05999999999999961,
+      0.0900000000000003
+    ],
+    "pitch": [
+      186.04651162790697,
+      184.25545555476955,
+      158.0428722483899,
+      150.45297712674815
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 31,
+    "source": "cv:common_voice_uk_21574286",
+    "word": "автоматичне",
+    "start": 2.3,
+    "end": 2.94,
+    "prev_end": 2.27,
+    "next_start": 2.94,
+    "n_syllables": 5,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.14502844592775765,
+      0.18921416188926773,
+      0.1573037254747576,
+      0.2908825109294963,
+      0.14026545486496428
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.040000000000000036,
+      0.029999999999999805,
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      0.0,
+      202.56410256410257,
+      197.53086419753086,
+      210.52631578947367,
+      197.5609756097561
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɔ",
+      "ɐ",
+      "ɪ",
+      "e"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 32,
+    "source": "cv:common_voice_uk_38201636",
+    "word": "помста",
+    "start": 1.09,
+    "end": 1.48,
+    "prev_end": 1.09,
+    "next_start": 1.48,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06181385411907381,
+      0.057739014613534506
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.050000000000000044
+    ],
+    "pitch": [
+      219.20550687673975,
+      284.161815196298
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 33,
+    "source": "cv:common_voice_uk_21758023",
+    "word": "чотири",
+    "start": 1.99,
+    "end": 2.31,
+    "prev_end": 1.99,
+    "next_start": 2.31,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.007339152967422704,
+      0.09281991329120233,
+      0.15393737006614602
+    ],
+    "duration": [
+      0.029999999999999805,
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      0.0,
+      137.94128576737273,
+      160.8080808080808
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 34,
+    "source": "cv:common_voice_uk_23561220",
+    "word": "чужого",
+    "start": 1.8,
+    "end": 2.49,
+    "prev_end": 1.8,
+    "next_start": 2.65,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.1941114097201078,
+      0.23891062295101134,
+      0.0649062099082095
+    ],
+    "duration": [
+      0.09000000000000008,
+      0.15000000000000036,
+      0.15000000000000036
+    ],
+    "pitch": [
+      285.76636396185273,
+      316.886138746099,
+      192.3466607567849
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 35,
+    "source": "cv:common_voice_uk_33621638",
+    "word": "така",
+    "start": 0.77,
+    "end": 0.99,
+    "prev_end": 0.77,
+    "next_start": 0.99,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.2501904806198567,
+      0.21958812738710176
+    ],
+    "duration": [
+      0.05999999999999994,
+      0.05999999999999994
+    ],
+    "pitch": [
+      134.2525735997157,
+      158.02756746262864
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 36,
+    "source": "cv:common_voice_uk_23558566",
+    "word": "злодійкуваті",
+    "start": 2.31,
+    "end": 3.39,
+    "prev_end": 2.28,
+    "next_start": 4.05,
+    "n_syllables": 5,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.019343660113477032,
+      0.05185317720507347,
+      0.17537428827599325,
+      0.0553299153639378,
+      0.044375103484161564
+    ],
+    "duration": [
+      0.029999999999999805,
+      0.08000000000000007,
+      0.06000000000000005,
+      0.11000000000000032,
+      0.11000000000000032
+    ],
+    "pitch": [
+      390.2439024390244,
+      252.59800440814774,
+      336.9518019973947,
+      331.62616118139795,
+      308.1278062485133
+    ],
+    "phone_id": [
+      "ɔ",
+      "iː",
+      "ʊ",
+      "ɑ",
+      "i"
+    ],
+    "duration_pred": 4,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 37,
+    "source": "cv:common_voice_uk_25291841",
+    "word": "одного",
+    "start": 0.38,
+    "end": 0.87,
+    "prev_end": null,
+    "next_start": 0.87,
+    "n_syllables": 3,
+    "reference_stress": [
+      2,
+      3
+    ],
+    "energy": [
+      0.03288321162045749,
+      0.14087833657511717,
+      0.08979019712608881
+    ],
+    "duration": [
+      0.09999999999999998,
+      0.09999999999999998,
+      0.05999999999999994
+    ],
+    "pitch": [
+      221.46427518481795,
+      152.0791758654996,
+      121.73029888488165
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 38,
+    "source": "cv:common_voice_uk_21583968",
+    "word": "різновид",
+    "start": 1.35,
+    "end": 1.9,
+    "prev_end": 1.35,
+    "next_start": 1.9,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.26558929049683294,
+      0.2893032516315268,
+      0.265819590516101
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.08999999999999986,
+      0.06000000000000005
+    ],
+    "pitch": [
+      222.4710063744269,
+      241.39045034567425,
+      226.17929801028396
+    ],
+    "phone_id": [
+      "i",
+      "ɔ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 39,
+    "source": "cv:common_voice_uk_32119602",
+    "word": "давно",
+    "start": 0.88,
+    "end": 1.22,
+    "prev_end": 0.88,
+    "next_start": 1.22,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.30843625302819677,
+      0.31266492802795837
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.08000000000000007
+    ],
+    "pitch": [
+      176.14977614977616,
+      219.6991512060005
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 40,
+    "source": "cv:common_voice_uk_38249847",
+    "word": "проти",
+    "start": 1.69,
+    "end": 1.96,
+    "prev_end": 1.69,
+    "next_start": 1.96,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.16408980511987353,
+      0.1570241842130651
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      122.14452214452214,
+      122.6215644820296
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 41,
+    "source": "cv:common_voice_uk_25674606",
+    "word": "святе",
+    "start": 0.88,
+    "end": 1.39,
+    "prev_end": null,
+    "next_start": 1.39,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.1668340477604867,
+      0.2048956151839202
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.08999999999999986
+    ],
+    "pitch": [
+      273.6970679593631,
+      143.92124794249602
+    ],
+    "phone_id": [
+      "ɐ",
+      "e"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 42,
+    "source": "cv:common_voice_uk_22915243",
+    "word": "шуму",
+    "start": 3.41,
+    "end": 3.86,
+    "prev_end": 3.41,
+    "next_start": null,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.13560267206117949,
+      0.02517882618760561
+    ],
+    "duration": [
+      0.10000000000000009,
+      0.10000000000000009
+    ],
+    "pitch": [
+      225.62819425976437,
+      119.52861952861953
+    ],
+    "phone_id": [
+      "ʊ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 43,
+    "source": "cv:common_voice_uk_32119597",
+    "word": "перемінився",
+    "start": 0.97,
+    "end": 1.65,
+    "prev_end": 0.97,
+    "next_start": 1.65,
+    "n_syllables": 5,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.3022022030948686,
+      0.24619915923308583,
+      0.18179296832705855,
+      0.2150987504470249,
+      0.23080592194710073
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.06999999999999984,
+      0.06000000000000005,
+      0.06999999999999984,
+      0.05999999999999983
+    ],
+    "pitch": [
+      152.88805147753672,
+      142.62708149992733,
+      138.8358452352771,
+      158.1423229701611,
+      139.91838201324367
+    ],
+    "phone_id": [
+      "e",
+      "e",
+      "i",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 44,
+    "source": "cv:common_voice_uk_23556377",
+    "word": "залишилися",
+    "start": 4.62,
+    "end": 5.38,
+    "prev_end": 4.62,
+    "next_start": 5.38,
+    "n_syllables": 5,
+    "reference_stress": [
+      2,
+      3
+    ],
+    "energy": [
+      0.22216784158908867,
+      0.16085588002667534,
+      0.17360830352555232,
+      0.14774152651187467,
+      0.13925109120920579
+    ],
+    "duration": [
+      0.05999999999999961,
+      0.04999999999999982,
+      0.04999999999999982,
+      0.040000000000000036,
+      0.05999999999999961
+    ],
+    "pitch": [
+      145.84229172864744,
+      139.75091964721003,
+      151.53171071671412,
+      133.94983886787165,
+      136.6901546259685
+    ],
+    "phone_id": [
+      "ɐ",
+      "e",
+      "ɪ",
+      "e",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 45,
+    "source": "cv:common_voice_uk_26815516",
+    "word": "затрималися",
+    "start": 2.13,
+    "end": 2.99,
+    "prev_end": 2.13,
+    "next_start": 2.99,
+    "n_syllables": 5,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07934027081032333,
+      0.07456601217490948,
+      0.06762647754160254,
+      0.07799917290022153,
+      0.053621629461276715
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.06000000000000005,
+      0.040000000000000036,
+      0.06000000000000005,
+      0.050000000000000266
+    ],
+    "pitch": [
+      235.36937162924872,
+      253.00819252432154,
+      251.984126984127,
+      239.73714316119936,
+      228.66611433305718
+    ],
+    "phone_id": [
+      "ɐ",
+      "e",
+      "ɑ",
+      "e",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 46,
+    "source": "cv:common_voice_uk_21564582",
+    "word": "єдності",
+    "start": 2.56,
+    "end": 3.26,
+    "prev_end": 2.56,
+    "next_start": 3.26,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.2027648299521753,
+      0.09342244435389647,
+      0.06547496543554786
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.06000000000000005,
+      0.08999999999999986
+    ],
+    "pitch": [
+      180.04158889713284,
+      289.09461442690906,
+      296.7830230403979
+    ],
+    "phone_id": [
+      "e",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 47,
+    "source": "cv:common_voice_uk_38373414",
+    "word": "продавати",
+    "start": 2.49,
+    "end": 2.98,
+    "prev_end": 2.49,
+    "next_start": 2.98,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06387505352718237,
+      0.19663924355490467,
+      0.18656011241363538,
+      0.13373724110835358
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.06000000000000005,
+      0.06000000000000005,
+      0.040000000000000036
+    ],
+    "pitch": [
+      0.0,
+      168.0623973727422,
+      167.69811902559357,
+      136.58820110433015
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ",
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 48,
+    "source": "cv:common_voice_uk_21567152",
+    "word": "противників",
+    "start": 1.64,
+    "end": 2.22,
+    "prev_end": 1.64,
+    "next_start": 2.22,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.19991154527686406,
+      0.1981050858928864,
+      0.14099259167143485,
+      0.21083958955041754
+    ],
+    "duration": [
+      0.030000000000000027,
+      0.06999999999999984,
+      0.06999999999999984,
+      0.029999999999999805
+    ],
+    "pitch": [
+      225.35211267605635,
+      231.8840579710145,
+      222.2729772025547,
+      219.17808219178082
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "e",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 49,
+    "source": "cv:common_voice_uk_25674245",
+    "word": "візантія",
+    "start": 1.5,
+    "end": 2.09,
+    "prev_end": 1.5,
+    "next_start": 2.09,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.08683280082698043,
+      0.15539663759728467,
+      0.09027111422038389,
+      0.2470050854272795
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.050000000000000044,
+      0.040000000000000036,
+      0.06000000000000005
+    ],
+    "pitch": [
+      112.49566363699438,
+      114.0232280976024,
+      120.75643654591023,
+      189.42199605768894
+    ],
+    "phone_id": [
+      "i",
+      "ɐ",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 50,
+    "source": "cv:common_voice_uk_21574286",
+    "word": "зачекати",
+    "start": 4.35,
+    "end": 4.85,
+    "prev_end": 4.35,
+    "next_start": 4.85,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.16972724496961225,
+      0.08048979530040941,
+      0.20771164904418177,
+      0.19352390385274076
+    ],
+    "duration": [
+      0.0600000000000005,
+      0.07000000000000028,
+      0.07000000000000028,
+      0.02999999999999936
+    ],
+    "pitch": [
+      178.77652933832712,
+      244.13067552602436,
+      198.64322150932006,
+      190.47619047619048
+    ],
+    "phone_id": [
+      "ɑ",
+      "e",
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 51,
+    "source": "cv:common_voice_uk_23556379",
+    "word": "уточнити",
+    "start": 1.78,
+    "end": 2.56,
+    "prev_end": 1.78,
+    "next_start": 3.18,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.28978492441785203,
+      0.3361748381137325,
+      0.3127935333971301,
+      0.061428958564944396
+    ],
+    "duration": [
+      0.07000000000000006,
+      0.040000000000000036,
+      0.1299999999999999,
+      0.1299999999999999
+    ],
+    "pitch": [
+      138.7076000891031,
+      148.19897084048029,
+      152.24292661864598,
+      109.05176859375352
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɔ",
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 52,
+    "source": "cv:common_voice_uk_22815251",
+    "word": "всякого",
+    "start": 0.84,
+    "end": 1.29,
+    "prev_end": 0.84,
+    "next_start": 1.29,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09205304021191693,
+      0.11673823517208665,
+      0.07993963121758071
+    ],
+    "duration": [
+      0.07000000000000006,
+      0.07000000000000006,
+      0.040000000000000036
+    ],
+    "pitch": [
+      235.91106372066278,
+      171.70573434141585,
+      148.14814814814815
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 53,
+    "source": "cv:common_voice_uk_22375859",
+    "word": "яку",
+    "start": 4.03,
+    "end": 4.2,
+    "prev_end": 4.03,
+    "next_start": 4.2,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.1777800012837591,
+      0.15203287502743978
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.03000000000000025
+    ],
+    "pitch": [
+      132.23140495867767,
+      166.66666666666666
+    ],
+    "phone_id": [
+      "ɐ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 54,
+    "source": "cv:common_voice_uk_26236571",
+    "word": "дівчиною",
+    "start": 2.71,
+    "end": 3.29,
+    "prev_end": 2.71,
+    "next_start": 3.29,
+    "n_syllables": 4,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.053016856187020525,
+      0.12069687567632861,
+      0.10152297071707493,
+      0.1058908932499422
+    ],
+    "duration": [
+      0.03000000000000025,
+      0.03000000000000025,
+      0.029999999999999805,
+      0.03000000000000025
+    ],
+    "pitch": [
+      0.0,
+      161.6161616161616,
+      166.66666666666666,
+      390.2439024390244
+    ],
+    "phone_id": [
+      "i",
+      "e",
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 55,
+    "source": "cv:common_voice_uk_21569607",
+    "word": "дрібниця",
+    "start": 1.39,
+    "end": 2.02,
+    "prev_end": 1.39,
+    "next_start": 2.02,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.21705774031890115,
+      0.1948399260894428,
+      0.06425238713541107
+    ],
+    "duration": [
+      0.09000000000000008,
+      0.09000000000000008,
+      0.07000000000000006
+    ],
+    "pitch": [
+      263.59199703103303,
+      183.66579749851596,
+      262.2950819672131
+    ],
+    "phone_id": [
+      "i",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 56,
+    "source": "cv:common_voice_uk_21585267",
+    "word": "забаганки",
+    "start": 5.33,
+    "end": 6.03,
+    "prev_end": 5.33,
+    "next_start": null,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.08755220106698818,
+      0.09622458821668439,
+      0.06758127609993231,
+      0.044585205754539975
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.08000000000000007,
+      0.08000000000000007,
+      0.07000000000000028
+    ],
+    "pitch": [
+      128.53271389856758,
+      112.33242403608558,
+      111.64537829570487,
+      120.59020294683259
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɐ",
+      "ɑ",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 57,
+    "source": "cv:common_voice_uk_23556009",
+    "word": "землею",
+    "start": 3.95,
+    "end": 4.45,
+    "prev_end": 3.95,
+    "next_start": 4.69,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.17751627377618479,
+      0.2047969595120275,
+      0.08602960155505732
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.08999999999999986,
+      0.03000000000000025
+    ],
+    "pitch": [
+      258.10288860829013,
+      250.0,
+      238.80597014925374
+    ],
+    "phone_id": [
+      "e",
+      "e",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 58,
+    "source": "cv:common_voice_uk_21342133",
+    "word": "зосередився",
+    "start": 1.72,
+    "end": 2.4,
+    "prev_end": 1.72,
+    "next_start": 2.4,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.10040266338936572,
+      0.22474844620427814,
+      0.21685061896589344,
+      0.256256735787422,
+      0.1487807381926755
+    ],
+    "duration": [
+      0.030000000000000027,
+      0.030000000000000027,
+      0.06000000000000005,
+      0.040000000000000036,
+      0.06000000000000005
+    ],
+    "pitch": [
+      118.51851851851852,
+      123.07692307692308,
+      117.00300558179477,
+      121.71699641328243,
+      118.7396351575456
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "ɛ",
+      "ɪ",
+      "ɐ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 59,
+    "source": "cv:common_voice_uk_21585240",
+    "word": "сили",
+    "start": 1.62,
+    "end": 1.96,
+    "prev_end": 1.62,
+    "next_start": 1.96,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.05497031988283555,
+      0.0371468603272899
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.050000000000000044
+    ],
+    "pitch": [
+      150.95235296258045,
+      154.4017972189091
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 60,
+    "source": "cv:common_voice_uk_22375860",
+    "word": "полотні",
+    "start": 1.59,
+    "end": 2.07,
+    "prev_end": 1.59,
+    "next_start": 2.1,
+    "n_syllables": 3,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.2137120329826785,
+      0.2617980481763955,
+      0.12204120920975324
+    ],
+    "duration": [
+      0.030000000000000027,
+      0.07999999999999985,
+      0.07999999999999985
+    ],
+    "pitch": [
+      149.53271028037383,
+      143.34754876326198,
+      212.24272439225712
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 61,
+    "source": "cv:common_voice_uk_23792908",
+    "word": "степовики",
+    "start": 0.38,
+    "end": 1.11,
+    "prev_end": null,
+    "next_start": 1.11,
+    "n_syllables": 4,
+    "reference_stress": [
+      4
+    ],
+    "energy": [
+      0.049695471524302905,
+      0.05650198095847282,
+      0.0557788774470667,
+      0.08850231260234365
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.08000000000000007,
+      0.08000000000000007,
+      0.08000000000000007
+    ],
+    "pitch": [
+      124.03100775193798,
+      124.88200212258714,
+      135.29780193169864,
+      198.4145318156055
+    ],
+    "phone_id": [
+      "ɛ",
+      "ɔ",
+      "e",
+      "ɪ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 62,
+    "source": "cv:common_voice_uk_24094137",
+    "word": "вони",
+    "start": 0.94,
+    "end": 1.21,
+    "prev_end": null,
+    "next_start": 1.21,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.19562185807813076,
+      0.2410990664051053
+    ],
+    "duration": [
+      0.07000000000000006,
+      0.07000000000000006
+    ],
+    "pitch": [
+      282.5576111652061,
+      351.94805194805195
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 63,
+    "source": "cv:common_voice_uk_23558569",
+    "word": "право",
+    "start": 3.83,
+    "end": 4.25,
+    "prev_end": 3.83,
+    "next_start": 4.25,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.11670782499137293,
+      0.026578392311767014
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.07000000000000028
+    ],
+    "pitch": [
+      78.43137254901961,
+      303.1339031339031
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 64,
+    "source": "cv:common_voice_uk_21342149",
+    "word": "підготовка",
+    "start": 2.48,
+    "end": 3.09,
+    "prev_end": 2.48,
+    "next_start": 3.09,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.14408309004820513,
+      0.1622496768398133,
+      0.24533026481028422,
+      0.13281342179516265
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.04999999999999982,
+      0.04999999999999982,
+      0.04999999999999982
+    ],
+    "pitch": [
+      135.21608900299532,
+      157.4997214192542,
+      177.06754833080774,
+      136.4692218350755
+    ],
+    "phone_id": [
+      "i",
+      "ɔ",
+      "ɔ",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 65,
+    "source": "cv:common_voice_uk_25674231",
+    "word": "смислове",
+    "start": 2.35,
+    "end": 2.92,
+    "prev_end": 2.35,
+    "next_start": 2.92,
+    "n_syllables": 3,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.0890920865393759,
+      0.20231942203845088,
+      0.1762157841785016
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.06999999999999984,
+      0.06999999999999984
+    ],
+    "pitch": [
+      0.0,
+      267.57364074766826,
+      161.00087474527317
+    ],
+    "phone_id": [
+      "e",
+      "ɔ",
+      "ɛ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 66,
+    "source": "cv:common_voice_uk_23577963",
+    "word": "хвалять",
+    "start": 0.58,
+    "end": 1.18,
+    "prev_end": null,
+    "next_start": 1.18,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.20957437371385595,
+      0.1626130007798169
+    ],
+    "duration": [
+      0.1100000000000001,
+      0.1100000000000001
+    ],
+    "pitch": [
+      135.00597994457905,
+      132.36192066734714
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 67,
+    "source": "cv:common_voice_uk_22458445",
+    "word": "радію",
+    "start": 2.79,
+    "end": 3.37,
+    "prev_end": 2.79,
+    "next_start": null,
+    "n_syllables": 3,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.2376062122909112,
+      0.06966458517549234,
+      0.02727046958138155
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.10000000000000009,
+      0.10000000000000009
+    ],
+    "pitch": [
+      140.9718987734824,
+      115.22708507152888,
+      228.06337806337808
+    ],
+    "phone_id": [
+      "ɐ",
+      "i",
+      "ʊ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 68,
+    "source": "cv:common_voice_uk_22598036",
+    "word": "його",
+    "start": 2.28,
+    "end": 2.55,
+    "prev_end": 2.28,
+    "next_start": 2.55,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.06938489911124782,
+      0.05086025850962925
+    ],
+    "duration": [
+      0.04999999999999982,
+      0.04999999999999982
+    ],
+    "pitch": [
+      118.22803195352215,
+      121.84796028125281
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 69,
+    "source": "cv:common_voice_uk_38307605",
+    "word": "багатства",
+    "start": 4.72,
+    "end": 5.27,
+    "prev_end": 4.72,
+    "next_start": 5.27,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.17651777492338983,
+      0.18352139030791578,
+      0.1847654290413063
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.08999999999999986,
+      0.02999999999999936
+    ],
+    "pitch": [
+      169.31690929451287,
+      90.3954802259887,
+      95.23809523809524
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɑ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 70,
+    "source": "cv:common_voice_uk_21571872",
+    "word": "живе",
+    "start": 3.64,
+    "end": 4.04,
+    "prev_end": 3.24,
+    "next_start": 4.04,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07219227343598437,
+      0.10846343932606997
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.06000000000000005
+    ],
+    "pitch": [
+      105.3087453087453,
+      110.53902272607989
+    ],
+    "phone_id": [
+      "e",
+      "ɛ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 71,
+    "source": "cv:common_voice_uk_22375860",
+    "word": "автентичні",
+    "start": 2.1,
+    "end": 2.79,
+    "prev_end": 2.07,
+    "next_start": 2.79,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.16090420221164675,
+      0.2536562052215151,
+      0.19181979191871795,
+      0.10455889598200573
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.040000000000000036,
+      0.08000000000000007,
+      0.08000000000000007
+    ],
+    "pitch": [
+      162.18809057485484,
+      142.90271132376398,
+      174.3890385227604,
+      151.48761216213205
+    ],
+    "phone_id": [
+      "ɐ",
+      "e",
+      "ɪ",
+      "i"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 72,
+    "source": "cv:common_voice_uk_25674231",
+    "word": "бути",
+    "start": 5.95,
+    "end": 6.36,
+    "prev_end": 5.95,
+    "next_start": null,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.04151843768286739,
+      0.056809997868255545
+    ],
+    "duration": [
+      0.11000000000000032,
+      0.11000000000000032
+    ],
+    "pitch": [
+      288.9914304548451,
+      400.0
+    ],
+    "phone_id": [
+      "u",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 73,
+    "source": "cv:common_voice_uk_23574930",
+    "word": "боягузтвом",
+    "start": 2.91,
+    "end": 3.9,
+    "prev_end": 2.91,
+    "next_start": 4.26,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.1300840803962628,
+      0.11585810274335506,
+      0.08527903809314284,
+      0.13456836735609184
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.06000000000000005,
+      0.08000000000000007,
+      0.06000000000000005
+    ],
+    "pitch": [
+      176.14977614977616,
+      153.85326647462568,
+      173.18972077168905,
+      258.06451612903226
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ",
+      "u",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 74,
+    "source": "cv:common_voice_uk_25291809",
+    "word": "веселі",
+    "start": 3.84,
+    "end": 4.3,
+    "prev_end": 3.46,
+    "next_start": 4.3,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.043671659270225045,
+      0.0670008275742215,
+      0.054997878173428626
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.08999999999999986,
+      0.08999999999999986
+    ],
+    "pitch": [
+      0.0,
+      99.39422001003203,
+      197.53086419753086
+    ],
+    "phone_id": [
+      "e",
+      "ɛ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 75,
+    "source": "cv:common_voice_uk_21583967",
+    "word": "повинні",
+    "start": 2.3,
+    "end": 2.7,
+    "prev_end": 2.3,
+    "next_start": 2.7,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.2824925827800089,
+      0.26524544559623775,
+      0.23101181756191422
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.04999999999999982,
+      0.08000000000000007
+    ],
+    "pitch": [
+      225.35211267605635,
+      238.84144340685168,
+      230.77984817115257
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 76,
+    "source": "cv:common_voice_uk_22375861",
+    "word": "справжня",
+    "start": 4.61,
+    "end": 5.12,
+    "prev_end": 4.61,
+    "next_start": 5.12,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.1877759344900755,
+      0.1253181962836293
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.07000000000000028
+    ],
+    "pitch": [
+      132.02556188442048,
+      143.8867438867439
+    ],
+    "phone_id": [
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 77,
+    "source": "cv:common_voice_uk_37998250",
+    "word": "вимагає",
+    "start": 3.2,
+    "end": 3.78,
+    "prev_end": 3.2,
+    "next_start": 3.78,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06781230602610436,
+      0.0705289317308708,
+      0.07720136998736933,
+      0.04838700326332685
+    ],
+    "duration": [
+      0.07000000000000028,
+      0.08000000000000007,
+      0.08000000000000007,
+      0.04999999999999982
+    ],
+    "pitch": [
+      141.85020072304656,
+      143.2861432861433,
+      142.04070692193656,
+      136.37249172024158
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɐ",
+      "ɑ",
+      "e"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 78,
+    "source": "cv:common_voice_uk_38307483",
+    "word": "коли",
+    "start": 2.19,
+    "end": 2.39,
+    "prev_end": 1.9,
+    "next_start": 2.39,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.04722366792283848,
+      0.08888069800009973
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      150.63291139240505,
+      0.0
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 79,
+    "source": "cv:common_voice_uk_22375629",
+    "word": "україни",
+    "start": 4.21,
+    "end": 4.73,
+    "prev_end": 4.21,
+    "next_start": 4.73,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.218469686658078,
+      0.13598951022327213,
+      0.10459497326955955,
+      0.06110150769117814
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.03000000000000025,
+      0.08000000000000007,
+      0.040000000000000036
+    ],
+    "pitch": [
+      129.05444210710715,
+      140.35087719298247,
+      152.26503183741409,
+      171.12788835506748
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɐ",
+      "i",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 80,
+    "source": "cv:common_voice_uk_36818116",
+    "word": "хлопцями",
+    "start": 2.58,
+    "end": 2.99,
+    "prev_end": 2.58,
+    "next_start": 2.99,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.1036894250237577,
+      0.08649503721384423,
+      0.09700868790390325
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.040000000000000036,
+      0.040000000000000036
+    ],
+    "pitch": [
+      118.12139043260325,
+      107.45999549244985,
+      103.91363022941971
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɐ",
+      "ɪ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 81,
+    "source": "cv:common_voice_uk_38307606",
+    "word": "виходу",
+    "start": 4.65,
+    "end": 5.06,
+    "prev_end": 4.65,
+    "next_start": 5.06,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.21145518328597465,
+      0.2046225801979362,
+      0.1363267210807616
+    ],
+    "duration": [
+      0.04999999999999982,
+      0.04999999999999982,
+      0.04999999999999982
+    ],
+    "pitch": [
+      173.2896992364033,
+      396.7479674796748,
+      352.97906602254426
+    ],
+    "phone_id": [
+      "e",
+      "ɔ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 82,
+    "source": "cv:common_voice_uk_21581741",
+    "word": "безсмертю",
+    "start": 1.7,
+    "end": 2.37,
+    "prev_end": 1.7,
+    "next_start": 2.37,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.3418862239923749,
+      0.2184677786672527,
+      0.20854005770252818
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.06000000000000005,
+      0.06000000000000005
+    ],
+    "pitch": [
+      148.16085055303097,
+      161.6731666112243,
+      143.58151218482118
+    ],
+    "phone_id": [
+      "e",
+      "ɛ",
+      "ʊ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 83,
+    "source": "cv:common_voice_uk_26209499",
+    "word": "зброєю",
+    "start": 7.27,
+    "end": 7.92,
+    "prev_end": 7.2,
+    "next_start": null,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09711113994148998,
+      0.04225034149406831,
+      0.014439635125902328
+    ],
+    "duration": [
+      0.08999999999999986,
+      0.08999999999999986,
+      0.08999999999999986
+    ],
+    "pitch": [
+      220.77545863922137,
+      200.64073553589142,
+      108.11304387526823
+    ],
+    "phone_id": [
+      "ɔ",
+      "e",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 84,
+    "source": "cv:common_voice_uk_22375861",
+    "word": "справжньому",
+    "start": 1.2,
+    "end": 1.81,
+    "prev_end": 1.2,
+    "next_start": 1.81,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.30874901470529875,
+      0.16135176062772164,
+      0.20099661752107006
+    ],
+    "duration": [
+      0.07000000000000006,
+      0.029999999999999805,
+      0.07000000000000006
+    ],
+    "pitch": [
+      152.96703296703296,
+      153.84615384615384,
+      149.26610357864496
+    ],
+    "phone_id": [
+      "ɑ",
+      "o",
+      "u"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 85,
+    "source": "cv:common_voice_uk_23552307",
+    "word": "розпусниці",
+    "start": 5.4,
+    "end": 6.3,
+    "prev_end": 5.4,
+    "next_start": 6.33,
+    "n_syllables": 4,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11236933842461698,
+      0.11513770314631716,
+      0.1041569305164086,
+      0.044109096400460096
+    ],
+    "duration": [
+      0.0699999999999994,
+      0.08999999999999986,
+      0.05999999999999961,
+      0.08999999999999986
+    ],
+    "pitch": [
+      157.88091834650953,
+      118.0700605866299,
+      109.8409699259959,
+      102.56410256410257
+    ],
+    "phone_id": [
+      "ɔ",
+      "ʊ",
+      "ɪ",
+      "i"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 86,
+    "source": "cv:common_voice_uk_36818115",
+    "word": "його",
+    "start": 0.77,
+    "end": 1.05,
+    "prev_end": null,
+    "next_start": 1.05,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.09691940612734223,
+      0.10808750132855174
+    ],
+    "duration": [
+      0.050000000000000044,
+      0.050000000000000044
+    ],
+    "pitch": [
+      112.67605633802818,
+      258.9945635575103
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 87,
+    "source": "cv:common_voice_uk_37462337",
+    "word": "нічого",
+    "start": 3.24,
+    "end": 3.74,
+    "prev_end": 2.99,
+    "next_start": 3.74,
+    "n_syllables": 3,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.11681350151608175,
+      0.13263248647720255,
+      0.12842414751864548
+    ],
+    "duration": [
+      0.0900000000000003,
+      0.0900000000000003,
+      0.07000000000000028
+    ],
+    "pitch": [
+      214.9915328862697,
+      239.3228661885378,
+      238.16652612316238
+    ],
+    "phone_id": [
+      "i",
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": true
+  },
+  {
+    "index": 88,
+    "source": "cv:common_voice_uk_21342130",
+    "word": "української",
+    "start": 3.66,
+    "end": 4.27,
+    "prev_end": 3.66,
+    "next_start": 4.27,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.11112785268111641,
+      0.17020131189603763,
+      0.10623490580659195,
+      0.18457058445001445,
+      0.12582494178064857
+    ],
+    "duration": [
+      0.040000000000000036,
+      0.03000000000000025,
+      0.040000000000000036,
+      0.02999999999999936,
+      0.03999999999999915
+    ],
+    "pitch": [
+      108.84353741496598,
+      113.47517730496453,
+      167.4491392801252,
+      380.95238095238096,
+      211.2845138055222
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɐ",
+      "i",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 0.0,
+    "weak_label_correct": false
+  },
+  {
+    "index": 89,
+    "source": "cv:common_voice_uk_38228511",
+    "word": "отак",
+    "start": 0.43,
+    "end": 0.87,
+    "prev_end": 0.43,
+    "next_start": 0.87,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.09413807154232431,
+      0.13473143501953938
+    ],
+    "duration": [
+      0.11000000000000004,
+      0.10999999999999999
+    ],
+    "pitch": [
+      237.294829075651,
+      288.9535997702386
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 5.04646829375071e-16,
+    "weak_label_correct": false
+  },
+  {
+    "index": 90,
+    "source": "cv:common_voice_uk_38228502",
+    "word": "зразу",
+    "start": 0.71,
+    "end": 1.19,
+    "prev_end": 0.71,
+    "next_start": 1.19,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.12958580499862393,
+      0.08611156358499039
+    ],
+    "duration": [
+      0.12,
+      0.11999999999999988
+    ],
+    "pitch": [
+      262.5247530836483,
+      256.8401639314023
+    ],
+    "phone_id": [
+      "ɑ",
+      "ʊ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 9.251858538542972e-16,
+    "weak_label_correct": true
+  },
+  {
+    "index": 91,
+    "source": "cv:common_voice_uk_38246379",
+    "word": "було",
+    "start": 0.82,
+    "end": 1.16,
+    "prev_end": 0.82,
+    "next_start": 1.16,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.02316220927985506,
+      0.036929294766542546
+    ],
+    "duration": [
+      0.08999999999999997,
+      0.08999999999999986
+    ],
+    "pitch": [
+      197.53946745816665,
+      243.7066136136159
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 1.2335811384723965e-15,
+    "weak_label_correct": false
+  },
+  {
+    "index": 92,
+    "source": "cv:common_voice_uk_22421199",
+    "word": "шановні",
+    "start": 0.76,
+    "end": 1.32,
+    "prev_end": null,
+    "next_start": 1.32,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.07192311039315297,
+      0.09303622753586117,
+      0.05379634128404816
+    ],
+    "duration": [
+      0.07999999999999996,
+      0.07999999999999985,
+      0.050000000000000044
+    ],
+    "pitch": [
+      228.58698082213084,
+      242.0627736933039,
+      271.2383921033834
+    ],
+    "phone_id": [
+      "ɐ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 1.3877787807814465e-15,
+    "weak_label_correct": false
+  },
+  {
+    "index": 93,
+    "source": "cv:common_voice_uk_25674606",
+    "word": "слово",
+    "start": 1.39,
+    "end": 1.96,
+    "prev_end": 1.39,
+    "next_start": 1.96,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.24962545033205794,
+      0.11900744912146059
+    ],
+    "duration": [
+      0.13000000000000012,
+      0.1299999999999999
+    ],
+    "pitch": [
+      140.2334939056749,
+      96.43948655973355
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 1.7080354225002393e-15,
+    "weak_label_correct": true
+  },
+  {
+    "index": 94,
+    "source": "cv:common_voice_uk_23552309",
+    "word": "неділя",
+    "start": 1.18,
+    "end": 1.69,
+    "prev_end": 1.18,
+    "next_start": 1.69,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.09989815922757528,
+      0.11351224367279414,
+      0.12726539190294459
+    ],
+    "duration": [
+      0.08000000000000007,
+      0.13000000000000012,
+      0.1299999999999999
+    ],
+    "pitch": [
+      182.22052384041157,
+      138.83301277049267,
+      147.51342328875842
+    ],
+    "phone_id": [
+      "e",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 1.7080354225002393e-15,
+    "weak_label_correct": true
+  },
+  {
+    "index": 95,
+    "source": "cv:common_voice_uk_21585268",
+    "word": "пропозиція",
+    "start": 1.45,
+    "end": 2.26,
+    "prev_end": 1.45,
+    "next_start": null,
+    "n_syllables": 5,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.06614779993445011,
+      0.15407294488837472,
+      0.09860668901897918,
+      0.06594326346013962,
+      0.05564517265276788
+    ],
+    "duration": [
+      0.030000000000000027,
+      0.040000000000000036,
+      0.11999999999999988,
+      0.040000000000000036,
+      0.11999999999999966
+    ],
+    "pitch": [
+      131.14754098360655,
+      133.94983886787165,
+      111.53483086983582,
+      109.6096096096096,
+      121.06123600602399
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "ɪ",
+      "i",
+      "ɐ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 1.850371707708596e-15,
+    "weak_label_correct": true
+  },
+  {
+    "index": 96,
+    "source": "cv:common_voice_uk_30641858",
+    "word": "сьогодні",
+    "start": 1.24,
+    "end": 1.95,
+    "prev_end": null,
+    "next_start": 1.98,
+    "n_syllables": 3,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.11755621723604989,
+      0.19657186142227503,
+      0.05097680273004366
+    ],
+    "duration": [
+      0.1100000000000001,
+      0.10999999999999988,
+      0.06000000000000005
+    ],
+    "pitch": [
+      155.19259176325582,
+      219.09731812625026,
+      216.08575951934813
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɔ",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 2.018587317500283e-15,
+    "weak_label_correct": false
+  },
+  {
+    "index": 97,
+    "source": "cv:common_voice_uk_23561349",
+    "word": "межі",
+    "start": 1.53,
+    "end": 1.95,
+    "prev_end": 1.53,
+    "next_start": 1.95,
+    "n_syllables": 2,
+    "reference_stress": [
+      1,
+      2
+    ],
+    "energy": [
+      0.07948732622908213,
+      0.08757461791476694
+    ],
+    "duration": [
+      0.10000000000000009,
+      0.09999999999999987
+    ],
+    "pitch": [
+      220.7108710099256,
+      216.2853480733798
+    ],
+    "phone_id": [
+      "e",
+      "i"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 2.220446049250311e-15,
+    "weak_label_correct": true
+  },
+  {
+    "index": 98,
+    "source": "cv:common_voice_uk_38195933",
+    "word": "швидко",
+    "start": 1.71,
+    "end": 2.41,
+    "prev_end": 1.71,
+    "next_start": 2.41,
+    "n_syllables": 2,
+    "reference_stress": [
+      1
+    ],
+    "energy": [
+      0.3766636506597983,
+      0.29830316610948665
+    ],
+    "duration": [
+      0.09999999999999987,
+      0.10000000000000009
+    ],
+    "pitch": [
+      218.5285733553857,
+      192.89759654493767
+    ],
+    "phone_id": [
+      "ɪ",
+      "ɔ"
+    ],
+    "duration_pred": 2,
+    "duration_margin": 2.220446049250311e-15,
+    "weak_label_correct": false
+  },
+  {
+    "index": 99,
+    "source": "cv:common_voice_uk_21342166",
+    "word": "було",
+    "start": 1.43,
+    "end": 1.72,
+    "prev_end": 1.43,
+    "next_start": 1.72,
+    "n_syllables": 2,
+    "reference_stress": [
+      2
+    ],
+    "energy": [
+      0.17069525585760786,
+      0.14593440006582564
+    ],
+    "duration": [
+      0.10000000000000009,
+      0.09999999999999987
+    ],
+    "pitch": [
+      127.00007962714338,
+      176.4161449574815
+    ],
+    "phone_id": [
+      "ʊ",
+      "ɔ"
+    ],
+    "duration_pred": 1,
+    "duration_margin": 2.220446049250311e-15,
+    "weak_label_correct": false
+  },
+  {
+    "index": 100,
+    "source": "cv:common_voice_uk_23694577",
+    "word": "здогадався",
+    "start": 1.12,
+    "end": 1.88,
+    "prev_end": 1.12,
+    "next_start": 1.88,
+    "n_syllables": 4,
+    "reference_stress": [
+      3
+    ],
+    "energy": [
+      0.28038624458222544,
+      0.25741557937429255,
+      0.24185222039592955,
+      0.08321135015159073
+    ],
+    "duration": [
+      0.06000000000000005,
+      0.050000000000000044,
+      0.09000000000000008,
+      0.08999999999999986
+    ],
+    "pitch": [
+      248.75864875864877,
+      166.63003979571258,
+      158.2461066637667,
+      260.6302851069729
+    ],
+    "phone_id": [
+      "ɔ",
+      "ɑ",
+      "ɑ",
+      "ɐ"
+    ],
+    "duration_pred": 3,
+    "duration_margin": 2.4671622769447903e-15,
+    "weak_label_correct": true
+  }
+]

@@ -1,0 +1,1086 @@
+{
+  "stress_accuracy": 0.6440677966101694,
+  "diagnostic_words": 59,
+  "correct": 38,
+  "incorrect": 21,
+  "trivial_single_syllable": 23,
+  "out_of_dictionary": 6,
+  "words": [
+    {
+      "word": "не",
+      "start": 1.89,
+      "end": 2.07,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "можу",
+      "start": 2.07,
+      "end": 2.31,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "слухати",
+      "start": 2.31,
+      "end": 2.76,
+      "n_syllables": 3,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "меланхолійної",
+      "start": 2.76,
+      "end": 3.6,
+      "n_syllables": 6,
+      "reference_stress": [
+        4
+      ],
+      "predicted_stress": 5,
+      "correct": false,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "а",
+      "start": 4.53,
+      "end": 4.68,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "вже",
+      "start": 4.68,
+      "end": 4.89,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "що",
+      "start": 5.73,
+      "end": 5.88,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "приваблює",
+      "start": 5.88,
+      "end": 6.39,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 3,
+      "correct": false,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "зразу",
+      "start": 6.39,
+      "end": 6.75,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "душу",
+      "start": 6.75,
+      "end": 7.05,
+      "n_syllables": 2,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "ясними",
+      "start": 7.05,
+      "end": 7.62,
+      "n_syllables": 3,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "до",
+      "start": 7.62,
+      "end": 7.74,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "танцю",
+      "start": 7.74,
+      "end": 8.19,
+      "n_syllables": 2,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "граціозними",
+      "start": 8.94,
+      "end": 9.66,
+      "n_syllables": 5,
+      "reference_stress": [
+        3
+      ],
+      "predicted_stress": 5,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "звуками",
+      "start": 9.66,
+      "end": 10.23,
+      "n_syllables": 3,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "а",
+      "start": 10.53,
+      "end": 10.68,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "відтак",
+      "start": 10.68,
+      "end": 11.16,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "їх",
+      "start": 12.063452,
+      "end": 12.36,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "незамітно",
+      "start": 12.36,
+      "end": 13.02,
+      "n_syllables": 4,
+      "reference_stress": [
+        3
+      ],
+      "predicted_stress": 3,
+      "correct": true,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "ллється",
+      "start": 13.02,
+      "end": 13.47,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "широкою",
+      "start": 13.98,
+      "end": 14.518293,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 4,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "смутку",
+      "start": 15.178455,
+      "end": 15.75,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 2,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "тоді",
+      "start": 17.07,
+      "end": 17.280765,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "не",
+      "start": 17.933004,
+      "end": 18.0,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "можу",
+      "start": 18.0,
+      "end": 18.296446,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "опертися",
+      "start": 18.296446,
+      "end": 18.87,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "сумному",
+      "start": 19.43846,
+      "end": 20.07,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "мов",
+      "start": 20.4,
+      "end": 20.61,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "креповий",
+      "start": 20.61,
+      "end": 21.15,
+      "n_syllables": 3,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 2,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "флер",
+      "start": 21.15,
+      "end": 21.57,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "якого",
+      "start": 21.57,
+      "end": 21.93,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "позбутися",
+      "start": 21.93,
+      "end": 22.53,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "мені",
+      "start": 22.53,
+      "end": 22.77,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "не",
+      "start": 22.77,
+      "end": 22.89,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "так",
+      "start": 22.89,
+      "end": 23.16,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "легко",
+      "start": 23.16,
+      "end": 23.64,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "як",
+      "start": 24.48,
+      "end": 24.63,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "музика",
+      "start": 25.200002,
+      "end": 25.62,
+      "n_syllables": 3,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "блиску",
+      "start": 25.62,
+      "end": 26.07,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "я",
+      "start": 26.07,
+      "end": 26.19,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "подвійно",
+      "start": 26.19,
+      "end": 26.7,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "живу",
+      "start": 26.7,
+      "end": 27.12,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "тоді",
+      "start": 28.209785,
+      "end": 28.44,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "цілий",
+      "start": 28.44,
+      "end": 28.83,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 2,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "світ",
+      "start": 28.83,
+      "end": 29.28,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "заявляючи",
+      "start": 29.28,
+      "end": 30.0,
+      "n_syllables": 5,
+      "reference_stress": [
+        3
+      ],
+      "predicted_stress": 3,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "далеко",
+      "start": 30.0,
+      "end": 30.42,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "що",
+      "start": 30.87,
+      "end": 31.08,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "музика",
+      "start": 31.08,
+      "end": 31.53,
+      "n_syllables": 3,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "грає",
+      "start": 31.53,
+      "end": 31.95,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 2,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "і",
+      "start": 32.16,
+      "end": 32.46,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "класичну",
+      "start": 32.46,
+      "end": 33.03,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "музику",
+      "start": 33.03,
+      "end": 33.48,
+      "n_syllables": 3,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "люблю",
+      "start": 33.48,
+      "end": 33.87,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "навчила",
+      "start": 34.2,
+      "end": 34.62,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 3,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "мене",
+      "start": 34.62,
+      "end": 34.833772,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "розуміти",
+      "start": 34.98,
+      "end": 35.555519,
+      "n_syllables": 4,
+      "reference_stress": [
+        3
+      ],
+      "predicted_stress": 2,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "відгадувати",
+      "start": 35.668041,
+      "end": 36.42,
+      "n_syllables": 5,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 4,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "по",
+      "start": 36.42,
+      "end": 36.57,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "мотивах",
+      "start": 36.57,
+      "end": 37.08,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "одна",
+      "start": 37.08,
+      "end": 37.29,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "моїх",
+      "start": 37.38,
+      "end": 37.62,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": false,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "товаришок",
+      "start": 37.62,
+      "end": 38.28,
+      "n_syllables": 4,
+      "reference_stress": [
+        4
+      ],
+      "predicted_stress": 1,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "якої",
+      "start": 38.28,
+      "end": 38.64,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 3,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "складалася",
+      "start": 39.24,
+      "end": 39.87,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 3,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "і",
+      "start": 40.38,
+      "end": 40.53,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "була",
+      "start": 40.53,
+      "end": 40.77,
+      "n_syllables": 2,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "сама",
+      "start": 40.77,
+      "end": 41.25,
+      "n_syllables": 2,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "музика",
+      "start": 42.42,
+      "end": 42.99,
+      "n_syllables": 3,
+      "reference_stress": [
+        1,
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "вона",
+      "start": 43.47,
+      "end": 43.71,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "вічно",
+      "start": 43.71,
+      "end": 44.07,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "шукала",
+      "start": 44.07,
+      "end": 44.52,
+      "n_syllables": 3,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 3,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "гармонії",
+      "start": 44.52,
+      "end": 45.21,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 3,
+      "correct": false,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "людях",
+      "start": 45.42,
+      "end": 45.841619,
+      "n_syllables": 2,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "їх",
+      "start": 45.87,
+      "end": 46.11,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "відчуванні",
+      "start": 46.11,
+      "end": 46.829996,
+      "n_syllables": 4,
+      "reference_stress": [
+        3
+      ],
+      "predicted_stress": 4,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "їх",
+      "start": 46.92,
+      "end": 47.16,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "відносинах",
+      "start": 47.16,
+      "end": 47.82,
+      "n_syllables": 4,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": false,
+      "trivial": false
+    },
+    {
+      "word": "до",
+      "start": 47.82,
+      "end": 47.97,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "себе",
+      "start": 47.97,
+      "end": 48.36,
+      "n_syllables": 2,
+      "reference_stress": [
+        2
+      ],
+      "predicted_stress": 1,
+      "correct": false,
+      "confident": true,
+      "trivial": false
+    },
+    {
+      "word": "до",
+      "start": 48.494136,
+      "end": 48.63,
+      "n_syllables": 1,
+      "reference_stress": [
+        1
+      ],
+      "predicted_stress": 1,
+      "correct": true,
+      "confident": true,
+      "trivial": true
+    },
+    {
+      "word": "природи",
+      "start": 48.63,
+      "end": 49.17,
+      "n_syllables": 3,
+      "reference_stress": [
+        2,
+        3
+      ],
+      "predicted_stress": 2,
+      "correct": true,
+      "confident": true,
+      "trivial": false
+    }
+  ]
+}

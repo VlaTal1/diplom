@@ -1,0 +1,720 @@
+[
+  {
+    "index": 1,
+    "word": "можу",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 2,
+    "word": "слухати",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 3,
+    "word": "меланхолійної",
+    "reference_stress": [
+      4
+    ],
+    "predicted_stress": 5,
+    "auto_correct": false,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 4,
+    "word": "приваблює",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 3,
+    "auto_correct": false,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 5,
+    "word": "зразу",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 6,
+    "word": "душу",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 7,
+    "word": "ясними",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 8,
+    "word": "танцю",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 9,
+    "word": "граціозними",
+    "reference_stress": [
+      3
+    ],
+    "predicted_stress": 5,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.08,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 10,
+    "word": "звуками",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 11,
+    "word": "відтак",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 12,
+    "word": "незамітно",
+    "reference_stress": [
+      3
+    ],
+    "predicted_stress": 3,
+    "auto_correct": true,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 13,
+    "word": "ллється",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 14,
+    "word": "широкою",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 4,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.032
+  },
+  {
+    "index": 15,
+    "word": "смутку",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 2,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 16,
+    "word": "тоді",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 17,
+    "word": "можу",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 18,
+    "word": "опертися",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 19,
+    "word": "сумному",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 20,
+    "word": "креповий",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 2,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 21,
+    "word": "якого",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 22,
+    "word": "позбутися",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 23,
+    "word": "мені",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 24,
+    "word": "легко",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 25,
+    "word": "музика",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 26,
+    "word": "блиску",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 27,
+    "word": "подвійно",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 28,
+    "word": "живу",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 29,
+    "word": "тоді",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.01,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 30,
+    "word": "цілий",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 2,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 31,
+    "word": "заявляючи",
+    "reference_stress": [
+      3
+    ],
+    "predicted_stress": 3,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 32,
+    "word": "далеко",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 33,
+    "word": "музика",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 34,
+    "word": "грає",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 2,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 35,
+    "word": "класичну",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 36,
+    "word": "музику",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 37,
+    "word": "люблю",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 38,
+    "word": "навчила",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 3,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.08,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 39,
+    "word": "мене",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 40,
+    "word": "розуміти",
+    "reference_stress": [
+      3
+    ],
+    "predicted_stress": 2,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 41,
+    "word": "відгадувати",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 4,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 42,
+    "word": "мотивах",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 43,
+    "word": "одна",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 44,
+    "word": "моїх",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": false,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 45,
+    "word": "товаришок",
+    "reference_stress": [
+      4
+    ],
+    "predicted_stress": 1,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 46,
+    "word": "якої",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 3,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 47,
+    "word": "складалася",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 3,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 48,
+    "word": "була",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 49,
+    "word": "сама",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 50,
+    "word": "музика",
+    "reference_stress": [
+      1,
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 51,
+    "word": "вона",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": false,
+    "left_pad_s": 0.08,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 52,
+    "word": "вічно",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 53,
+    "word": "шукала",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 3,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 54,
+    "word": "гармонії",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 3,
+    "auto_correct": false,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 55,
+    "word": "людях",
+    "reference_stress": [
+      1
+    ],
+    "predicted_stress": 1,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.028
+  },
+  {
+    "index": 56,
+    "word": "відчуванні",
+    "reference_stress": [
+      3
+    ],
+    "predicted_stress": 4,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 57,
+    "word": "відносинах",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": false,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.0
+  },
+  {
+    "index": 58,
+    "word": "себе",
+    "reference_stress": [
+      2
+    ],
+    "predicted_stress": 1,
+    "auto_correct": false,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  },
+  {
+    "index": 59,
+    "word": "природи",
+    "reference_stress": [
+      2,
+      3
+    ],
+    "predicted_stress": 2,
+    "auto_correct": true,
+    "confident": true,
+    "left_pad_s": 0.0,
+    "right_pad_s": 0.08
+  }
+]

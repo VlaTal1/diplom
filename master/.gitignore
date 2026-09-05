@@ -1,0 +1,19 @@
+# Оточення (важкі, відтворювані — дивись STRESS_WORKLOG.md розділ 3
+# "Встановлення"). .venv-vosk та .miniforge3/envs/mfa мають власні
+# self-ignoring .gitignore, але .miniforge3/ його якось загубив
+# (можливо, після перестворення env) — тому явно тут теж.
+.venv-vosk/
+.miniforge3/
+
+# Важкі, відтворювані артефакти (не потрібні в git — дивись
+# STRESS_WORKLOG.md для точних команд відтворення)
+vosk_models/
+cv_corpus/
+cv_mfa_output/
+mfa_corpus/
+mfa_eval_corpus/
+mfa_eval_output/
+
+# Оригінали записів у стиснутому форматі — після конвертації в .wav
+# самі .m4a пайплайну не потрібні
+records/*.m4a
