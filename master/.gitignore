@@ -17,3 +17,6 @@ mfa_eval_output/
 # Оригінали записів у стиснутому форматі — після конвертації в .wav
 # самі .m4a пайплайну не потрібні
 records/*.m4a
+
+# Копія wav/ і texts/ для GPU-сервера (див. gpu_package/README.md)
+recordings_v2/gpu_package/data/

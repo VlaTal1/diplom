@@ -1,0 +1,3 @@
+[
+ {"model": "gemini-3.5-flash", "text": "text3", "level": 1.0, "rep": 1, "note": "перша спроба (results_log.txt): JSONDecodeError, рядок перезаписано повтором; враховується як невалідна генерація"}
+]

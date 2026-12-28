@@ -1,0 +1,150 @@
+gemini-3.1-flash-lite    text1  100% rep0 valid=True q=3 t=3.2s 
+gemini-3.5-flash-lite    text1  100% rep0 valid=True q=3 t=2.8s 
+gemini-3-flash-preview   text1  100% rep0 valid=True q=3 t=7.0s 
+gemini-3.5-flash         text1  100% rep0 valid=True q=3 t=12.7s 
+gemini-3.8-flash         text1  100% rep0 valid=True q=3 t=16.9s 
+gemini-3.1-flash-lite    text1  100% rep1 valid=True q=3 t=3.0s 
+gemini-3.5-flash-lite    text1  100% rep1 valid=True q=3 t=4.1s 
+gemini-3-flash-preview   text1  100% rep1 valid=True q=3 t=7.5s 
+gemini-3.1-flash-lite    text1   66% rep0 valid=True q=3 t=2.7s 
+gemini-3.8-flash         text1  100% rep1 valid=True q=3 t=12.7s 
+gemini-3.5-flash-lite    text1   66% rep0 valid=True q=3 t=3.4s 
+gemini-3.5-flash         text1  100% rep1 valid=True q=3 t=16.9s 
+gemini-3-flash-preview   text1   66% rep0 valid=True q=3 t=13.3s 
+gemini-3.1-flash-lite    text1   66% rep1 valid=True q=3 t=2.6s 
+gemini-3.5-flash-lite    text1   66% rep1 valid=True q=3 t=2.5s 
+gemini-3.1-flash-lite    text1   33% rep0 valid=False q=0 t=2.6s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text1   33% rep1 valid=False q=0 t=2.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text1   66% rep0 valid=False q=1 t=12.1s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         text1   66% rep0 valid=False q=1 t=16.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text2  100% rep0 valid=False q=0 t=2.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text2  100% rep1 valid=False q=0 t=3.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text1   33% rep0 valid=False q=2 t=2.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3-flash-preview   text1   66% rep1 valid=False q=0 t=13.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text2   66% rep0 valid=False q=0 t=2.9s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text1   33% rep1 valid=False q=0 t=2.8s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text2  100% rep0 valid=False q=0 t=2.9s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text2   66% rep1 valid=False q=0 t=3.0s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text1   66% rep1 valid=False q=0 t=13.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text2   33% rep0 valid=False q=0 t=2.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text2  100% rep1 valid=False q=0 t=3.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text2   33% rep1 valid=True q=3 t=2.7s 
+gemini-3-flash-preview   text1   33% rep0 valid=True q=3 t=11.6s 
+gemini-3.5-flash-lite    text2   66% rep0 valid=True q=3 t=2.5s 
+gemini-3.5-flash         text1   33% rep0 valid=True q=2 t=18.0s 
+gemini-3.8-flash         text1   66% rep1 valid=True q=3 t=29.9s 
+gemini-3.1-flash-lite    text3  100% rep0 valid=True q=3 t=2.5s 
+gemini-3.5-flash-lite    text2   66% rep1 valid=True q=3 t=2.6s 
+gemini-3-flash-preview   text1   33% rep1 valid=False q=1 t=19.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text1   33% rep1 valid=False q=1 t=14.9s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text3  100% rep1 valid=False q=2 t=3.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         text1   33% rep0 valid=False q=0 t=13.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text3   66% rep0 valid=False q=0 t=2.5s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text2   33% rep0 valid=True q=3 t=2.5s 
+gemini-3-flash-preview   text2  100% rep0 valid=False q=0 t=8.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text3   66% rep1 valid=False q=0 t=2.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text2   33% rep1 valid=False q=0 t=2.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text3   33% rep0 valid=False q=0 t=2.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text3  100% rep0 valid=False q=0 t=3.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text3   33% rep1 valid=False q=0 t=2.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text4  100% rep0 valid=False q=0 t=2.0s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text3  100% rep1 valid=False q=0 t=3.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3-flash-preview   text2  100% rep1 valid=False q=0 t=10.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text4  100% rep1 valid=False q=0 t=2.5s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text2  100% rep0 valid=False q=0 t=16.8s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text3   66% rep0 valid=False q=0 t=2.5s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         text1   33% rep1 valid=True q=2 t=19.2s 
+gemini-3.1-flash-lite    text4   66% rep0 valid=True q=3 t=2.7s 
+gemini-3.5-flash-lite    text3   66% rep1 valid=True q=3 t=3.2s 
+gemini-3-flash-preview   text2   66% rep0 valid=True q=3 t=9.0s 
+gemini-3.5-flash         text2  100% rep1 valid=True q=3 t=17.2s 
+gemini-3.5-flash-lite    text3   33% rep0 valid=True q=3 t=2.6s 
+gemini-3.1-flash-lite    text4   66% rep1 valid=True q=3 t=2.5s 
+gemini-3-flash-preview   text2   66% rep1 valid=False q=2 t=9.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         text2  100% rep0 valid=False q=2 t=15.9s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text4   33% rep0 valid=False q=1 t=2.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text3   33% rep1 valid=False q=2 t=2.8s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    text4   33% rep1 valid=False q=0 t=2.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text2   66% rep0 valid=False q=0 t=14.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    valse  100% rep0 valid=False q=0 t=2.8s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text4  100% rep0 valid=False q=0 t=3.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    valse  100% rep1 valid=False q=0 t=3.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text4  100% rep1 valid=False q=0 t=3.1s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3-flash-preview   text2   33% rep0 valid=False q=0 t=11.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    valse   66% rep0 valid=False q=0 t=2.9s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text4   66% rep0 valid=False q=0 t=3.6s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    valse   66% rep1 valid=False q=0 t=2.6s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text2   66% rep1 valid=False q=0 t=11.0s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         text2  100% rep1 valid=False q=0 t=17.0s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text4   66% rep1 valid=False q=0 t=3.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3-flash-preview   text2   33% rep1 valid=False q=0 t=7.6s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    valse   33% rep0 valid=False q=0 t=3.1s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    text4   33% rep0 valid=False q=0 t=2.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.1-flash-lite    valse   33% rep1 valid=True q=2 t=3.0s 
+gemini-3.5-flash-lite    text4   33% rep1 valid=True q=3 t=2.6s 
+gemini-3.5-flash         text2   33% rep0 valid=True q=2 t=12.2s 
+gemini-3.8-flash         text2   66% rep0 valid=True q=2 t=12.5s 
+gemini-3-flash-preview   text3  100% rep0 valid=True q=3 t=8.9s 
+gemini-3.5-flash-lite    valse  100% rep0 valid=True q=3 t=4.3s 
+gemini-3.5-flash         text2   33% rep1 valid=True q=2 t=15.5s 
+gemini-3.8-flash         text2   66% rep1 valid=True q=2 t=14.1s 
+gemini-3-flash-preview   text3  100% rep1 valid=True q=3 t=6.7s 
+gemini-3.5-flash-lite    valse  100% rep1 valid=True q=3 t=4.1s 
+gemini-3-flash-preview   text3   66% rep0 valid=False q=0 t=11.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         text2   33% rep0 valid=False q=0 t=14.2s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash-lite    valse   66% rep0 valid=False q=0 t=3.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         text3  100% rep0 valid=True q=3 t=13.6s 
+gemini-3.8-flash         text2   33% rep1 valid=True q=2 t=13.0s 
+gemini-3.5-flash-lite    valse   66% rep1 valid=True q=3 t=3.5s 
+gemini-3.5-flash         text3  100% rep1 valid=False q=0 t=12.5s JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+gemini-3-flash-preview   text3   66% rep1 valid=True q=3 t=11.2s 
+gemini-3.5-flash-lite    valse   33% rep0 valid=True q=2 t=3.3s 
+gemini-3.8-flash         text3  100% rep0 valid=True q=3 t=13.8s 
+gemini-3.5-flash-lite    valse   33% rep1 valid=True q=2 t=2.6s 
+gemini-3.5-flash         text3   66% rep0 valid=True q=3 t=16.1s 
+gemini-3-flash-preview   text3   33% rep0 valid=True q=3 t=18.8s 
+gemini-3.8-flash         text3  100% rep1 valid=True q=3 t=17.4s 
+gemini-3-flash-preview   text3   33% rep1 valid=True q=3 t=10.1s 
+gemini-3.5-flash         text3   66% rep1 valid=True q=3 t=16.6s 
+gemini-3.8-flash         text3   66% rep0 valid=True q=2 t=12.3s 
+gemini-3-flash-preview   text4  100% rep0 valid=True q=3 t=8.1s 
+gemini-3.5-flash         text3   33% rep0 valid=True q=2 t=12.7s 
+gemini-3.8-flash         text3   66% rep1 valid=True q=2 t=12.3s 
+gemini-3-flash-preview   text4  100% rep1 valid=True q=3 t=10.7s 
+gemini-3.5-flash         text3   33% rep1 valid=True q=2 t=18.2s 
+gemini-3.8-flash         text3   33% rep0 valid=True q=2 t=12.8s 
+gemini-3-flash-preview   text4   66% rep0 valid=True q=3 t=9.5s 
+gemini-3.5-flash         text4  100% rep0 valid=True q=3 t=12.1s 
+gemini-3.8-flash         text3   33% rep1 valid=True q=2 t=18.7s 
+gemini-3-flash-preview   text4   66% rep1 valid=True q=3 t=10.5s 
+gemini-3.5-flash         text4  100% rep1 valid=True q=3 t=12.6s 
+gemini-3-flash-preview   text4   33% rep0 valid=True q=2 t=17.2s 
+gemini-3.8-flash         text4  100% rep0 valid=True q=3 t=15.4s 
+gemini-3.5-flash         text4   66% rep0 valid=True q=3 t=15.0s 
+gemini-3-flash-preview   text4   33% rep1 valid=True q=3 t=13.1s 
+gemini-3.8-flash         text4  100% rep1 valid=True q=3 t=21.8s 
+gemini-3.5-flash         text4   66% rep1 valid=True q=3 t=14.7s 
+gemini-3-flash-preview   valse  100% rep0 valid=True q=3 t=7.9s 
+gemini-3.5-flash         text4   33% rep0 valid=True q=2 t=12.4s 
+gemini-3.8-flash         text4   66% rep0 valid=True q=3 t=18.7s 
+gemini-3-flash-preview   valse  100% rep1 valid=True q=3 t=10.2s 
+gemini-3.5-flash         text4   33% rep1 valid=True q=2 t=15.0s 
+gemini-3-flash-preview   valse   66% rep0 valid=True q=2 t=11.2s 
+gemini-3.8-flash         text4   66% rep1 valid=True q=3 t=15.9s 
+gemini-3.5-flash         valse  100% rep0 valid=True q=3 t=17.5s 
+gemini-3.8-flash         text4   33% rep0 valid=True q=2 t=12.3s 
+gemini-3-flash-preview   valse   66% rep1 valid=True q=2 t=14.7s 
+gemini-3.8-flash         text4   33% rep1 valid=True q=2 t=13.7s 
+gemini-3-flash-preview   valse   33% rep0 valid=True q=2 t=16.7s 
+gemini-3.5-flash         valse  100% rep1 valid=True q=3 t=21.6s 
+gemini-3.8-flash         valse  100% rep0 valid=True q=2 t=13.5s 
+gemini-3-flash-preview   valse   33% rep1 valid=True q=2 t=11.3s 
+gemini-3.5-flash         valse   66% rep0 valid=True q=2 t=13.3s 
+gemini-3.8-flash         valse  100% rep1 valid=False q=0 t=15.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         valse   66% rep1 valid=False q=0 t=13.7s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         valse   66% rep0 valid=False q=0 t=16.9s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         valse   33% rep0 valid=False q=0 t=17.3s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         valse   66% rep1 valid=False q=0 t=18.0s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.5-flash         valse   33% rep1 valid=False q=0 t=16.1s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         valse   33% rep0 valid=False q=0 t=18.8s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 
+gemini-3.8-flash         valse   33% rep1 valid=False q=0 t=10.4s ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. 

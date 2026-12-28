@@ -1,0 +1,1349 @@
+{
+ "asr": [
+  {
+   "n": 1,
+   "rec": "s1_text4_errors",
+   "index": 1,
+   "word": "горищі"
+  },
+  {
+   "n": 2,
+   "rec": "s2_text2_errors",
+   "index": 45,
+   "word": "на"
+  },
+  {
+   "n": 3,
+   "rec": "s1_text1_errors",
+   "index": 25,
+   "word": "кіт"
+  },
+  {
+   "n": 4,
+   "rec": "s1_text4_clean",
+   "index": 68,
+   "word": "уявляв"
+  },
+  {
+   "n": 5,
+   "rec": "s2_text2_errors",
+   "index": 33,
+   "word": "шурхотіло"
+  },
+  {
+   "n": 6,
+   "rec": "s2_text1_clean",
+   "index": 48,
+   "word": "пече"
+  },
+  {
+   "n": 7,
+   "rec": "s2_text2_errors",
+   "index": 48,
+   "word": "з"
+  },
+  {
+   "n": 8,
+   "rec": "s1_text2_errors",
+   "index": 33,
+   "word": "шурхотіло"
+  },
+  {
+   "n": 9,
+   "rec": "s2_text1_errors",
+   "index": 3,
+   "word": "гостюю"
+  },
+  {
+   "n": 10,
+   "rec": "s2_text1_errors",
+   "index": 1,
+   "word": "я"
+  },
+  {
+   "n": 11,
+   "rec": "s1_text4_clean",
+   "index": 39,
+   "word": "прадіда"
+  },
+  {
+   "n": 12,
+   "rec": "s2_text4_clean",
+   "index": 40,
+   "word": "в"
+  },
+  {
+   "n": 13,
+   "rec": "s2_text4_errors",
+   "index": 1,
+   "word": "горищі"
+  },
+  {
+   "n": 14,
+   "rec": "s3_text1_natural",
+   "index": 48,
+   "word": "пече"
+  },
+  {
+   "n": 15,
+   "rec": "s2_text3_clean",
+   "index": 61,
+   "word": "й"
+  },
+  {
+   "n": 16,
+   "rec": "s1_text1_errors",
+   "index": 24,
+   "word": "а"
+  },
+  {
+   "n": 17,
+   "rec": "s2_text4_clean",
+   "index": 72,
+   "word": "зберігає"
+  },
+  {
+   "n": 18,
+   "rec": "s1_text3_errors",
+   "index": 61,
+   "word": "й"
+  },
+  {
+   "n": 19,
+   "rec": "s2_text4_clean",
+   "index": 57,
+   "word": "закрутив"
+  },
+  {
+   "n": 20,
+   "rec": "s1_text3_clean",
+   "index": 26,
+   "word": "і"
+  },
+  {
+   "n": 21,
+   "rec": "s2_text4_errors",
+   "index": 73,
+   "word": "ця"
+  },
+  {
+   "n": 22,
+   "rec": "s1_text3_clean",
+   "index": 31,
+   "word": "батько"
+  },
+  {
+   "n": 23,
+   "rec": "s1_text3_clean",
+   "index": 38,
+   "word": "а"
+  },
+  {
+   "n": 24,
+   "rec": "s2_text3_errors",
+   "index": 82,
+   "word": "справжні"
+  },
+  {
+   "n": 25,
+   "rec": "s2_text2_errors",
+   "index": 79,
+   "word": "ми"
+  },
+  {
+   "n": 26,
+   "rec": "s3_text3_natural",
+   "index": 27,
+   "word": "перевіряла"
+  },
+  {
+   "n": 27,
+   "rec": "s2_text4_clean",
+   "index": 56,
+   "word": "дідусь"
+  },
+  {
+   "n": 28,
+   "rec": "s3_text1_natural",
+   "index": 47,
+   "word": "бабуся"
+  },
+  {
+   "n": 29,
+   "rec": "s2_text1_errors",
+   "index": 55,
+   "word": "історії"
+  },
+  {
+   "n": 30,
+   "rec": "s2_text3_clean",
+   "index": 29,
+   "word": "крутяться"
+  },
+  {
+   "n": 31,
+   "rec": "s1_text3_clean",
+   "index": 69,
+   "word": "оцінило"
+  },
+  {
+   "n": 32,
+   "rec": "s1_text1_clean",
+   "index": 4,
+   "word": "в"
+  },
+  {
+   "n": 33,
+   "rec": "s1_text2_errors",
+   "index": 49,
+   "word": "горіхом"
+  },
+  {
+   "n": 34,
+   "rec": "s2_text3_errors",
+   "index": 39,
+   "word": "молодший"
+  },
+  {
+   "n": 35,
+   "rec": "s1_text3_clean",
+   "index": 67,
+   "word": "журі"
+  },
+  {
+   "n": 36,
+   "rec": "s2_text4_clean",
+   "index": 73,
+   "word": "ця"
+  },
+  {
+   "n": 37,
+   "rec": "s1_text3_clean",
+   "index": 72,
+   "word": "нагородило"
+  },
+  {
+   "n": 38,
+   "rec": "s1_text1_clean",
+   "index": 48,
+   "word": "пече"
+  },
+  {
+   "n": 39,
+   "rec": "s1_text1_errors",
+   "index": 4,
+   "word": "в"
+  },
+  {
+   "n": 40,
+   "rec": "s2_text1_errors",
+   "index": 94,
+   "word": "зорі"
+  },
+  {
+   "n": 41,
+   "rec": "s3_text2_natural",
+   "index": 21,
+   "word": "вела"
+  },
+  {
+   "n": 42,
+   "rec": "s1_text1_errors",
+   "index": 72,
+   "word": "ловимо"
+  },
+  {
+   "n": 43,
+   "rec": "s2_text2_errors",
+   "index": 46,
+   "word": "гілці"
+  },
+  {
+   "n": 44,
+   "rec": "s1_text3_clean",
+   "index": 61,
+   "word": "й"
+  },
+  {
+   "n": 45,
+   "rec": "s2_text4_errors",
+   "index": 72,
+   "word": "зберігає"
+  },
+  {
+   "n": 46,
+   "rec": "s3_text1_natural",
+   "index": 55,
+   "word": "історії"
+  },
+  {
+   "n": 47,
+   "rec": "s1_text2_clean",
+   "index": 10,
+   "word": "попросила"
+  },
+  {
+   "n": 48,
+   "rec": "s1_text1_clean",
+   "index": 1,
+   "word": "я"
+  },
+  {
+   "n": 49,
+   "rec": "s3_text2_natural",
+   "index": 67,
+   "word": "заспівали"
+  },
+  {
+   "n": 50,
+   "rec": "s2_text1_clean",
+   "index": 55,
+   "word": "історії"
+  },
+  {
+   "n": 51,
+   "rec": "s3_text2_natural",
+   "index": 71,
+   "word": "додому"
+  },
+  {
+   "n": 52,
+   "rec": "s2_text4_errors",
+   "index": 21,
+   "word": "вкрите"
+  },
+  {
+   "n": 53,
+   "rec": "s1_text3_errors",
+   "index": 67,
+   "word": "журі"
+  },
+  {
+   "n": 54,
+   "rec": "s1_text4_errors",
+   "index": 23,
+   "word": "пилом"
+  },
+  {
+   "n": 55,
+   "rec": "s2_text2_clean",
+   "index": 9,
+   "word": "учителька"
+  },
+  {
+   "n": 56,
+   "rec": "s2_text1_errors",
+   "index": 4,
+   "word": "в"
+  },
+  {
+   "n": 57,
+   "rec": "s2_text2_clean",
+   "index": 33,
+   "word": "шурхотіло"
+  },
+  {
+   "n": 58,
+   "rec": "s1_text2_clean",
+   "index": 36,
+   "word": "а"
+  },
+  {
+   "n": 59,
+   "rec": "s3_text3_natural",
+   "index": 61,
+   "word": "й"
+  },
+  {
+   "n": 60,
+   "rec": "s1_text1_clean",
+   "index": 3,
+   "word": "гостюю"
+  },
+  {
+   "n": 61,
+   "rec": "s2_text1_errors",
+   "index": 0,
+   "word": "влітку"
+  },
+  {
+   "n": 62,
+   "rec": "s1_text4_clean",
+   "index": 73,
+   "word": "ця"
+  },
+  {
+   "n": 63,
+   "rec": "s3_text4_natural",
+   "index": 53,
+   "word": "змастили"
+  },
+  {
+   "n": 64,
+   "rec": "s1_text3_errors",
+   "index": 82,
+   "word": "справжні"
+  },
+  {
+   "n": 65,
+   "rec": "s3_text1_natural",
+   "index": 65,
+   "word": "їду"
+  },
+  {
+   "n": 66,
+   "rec": "s3_text4_natural",
+   "index": 13,
+   "word": "потертою"
+  },
+  {
+   "n": 67,
+   "rec": "s1_text1_clean",
+   "index": 25,
+   "word": "кіт"
+  },
+  {
+   "n": 68,
+   "rec": "s2_text3_errors",
+   "index": 61,
+   "word": "й"
+  },
+  {
+   "n": 69,
+   "rec": "s1_text2_clean",
+   "index": 33,
+   "word": "шурхотіло"
+  },
+  {
+   "n": 70,
+   "rec": "s1_text2_clean",
+   "index": 62,
+   "word": "невелике"
+  },
+  {
+   "n": 71,
+   "rec": "s1_text3_clean",
+   "index": 24,
+   "word": "паяла"
+  },
+  {
+   "n": 72,
+   "rec": "s1_text4_clean",
+   "index": 16,
+   "word": "не"
+  },
+  {
+   "n": 73,
+   "rec": "s1_text4_clean",
+   "index": 72,
+   "word": "зберігає"
+  },
+  {
+   "n": 74,
+   "rec": "s1_text4_errors",
+   "index": 62,
+   "word": "олег"
+  },
+  {
+   "n": 75,
+   "rec": "s1_text1_clean",
+   "index": 24,
+   "word": "а"
+  },
+  {
+   "n": 76,
+   "rec": "s1_text2_errors",
+   "index": 9,
+   "word": "учителька"
+  }
+ ],
+ "stress": [
+  {
+   "n": 1,
+   "rec": "s2_text3_errors",
+   "index": 34,
+   "word": "вирізати",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "n": 2,
+   "rec": "s2_text4_errors",
+   "index": 81,
+   "word": "його",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 3,
+   "rec": "s3_text3_natural",
+   "index": 68,
+   "word": "високо",
+   "group": "flagged",
+   "pred": 3,
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 4,
+   "rec": "s3_text1_natural",
+   "index": 31,
+   "word": "дивиться",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 5,
+   "rec": "s2_text3_errors",
+   "index": 74,
+   "word": "грамотою",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 6,
+   "rec": "s1_text4_clean",
+   "index": 45,
+   "word": "вони",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 7,
+   "rec": "s1_text2_errors",
+   "index": 13,
+   "word": "зручне",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "rec": "s1_text2_clean",
+   "index": 42,
+   "word": "раптом",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 9,
+   "rec": "s2_text2_clean",
+   "index": 62,
+   "word": "невелике",
+   "group": "control",
+   "pred": 3,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 10,
+   "rec": "s1_text1_errors",
+   "index": 74,
+   "word": "або",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 11,
+   "rec": "s1_text2_clean",
+   "index": 62,
+   "word": "невелике",
+   "group": "flagged",
+   "pred": 4,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 12,
+   "rec": "s2_text1_clean",
+   "index": 54,
+   "word": "розповідає",
+   "group": "flagged",
+   "pred": 3,
+   "refs": [
+    4
+   ]
+  },
+  {
+   "n": 13,
+   "rec": "s2_text3_errors",
+   "index": 32,
+   "word": "допоміг",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 14,
+   "rec": "s2_text2_clean",
+   "index": 32,
+   "word": "ногами",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 15,
+   "rec": "s2_text2_errors",
+   "index": 46,
+   "word": "гілці",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 16,
+   "rec": "s3_text3_natural",
+   "index": 8,
+   "word": "цього",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 17,
+   "rec": "s3_text3_natural",
+   "index": 11,
+   "word": "вирішила",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 18,
+   "rec": "s1_text4_clean",
+   "index": 15,
+   "word": "стрілки",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 19,
+   "rec": "s2_text4_errors",
+   "index": 72,
+   "word": "зберігає",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 20,
+   "rec": "s3_text4_natural",
+   "index": 81,
+   "word": "його",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 21,
+   "rec": "s1_text2_clean",
+   "index": 11,
+   "word": "кожного",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 22,
+   "rec": "s3_text2_natural",
+   "index": 21,
+   "word": "вела",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 23,
+   "rec": "s2_text4_errors",
+   "index": 65,
+   "word": "рівного",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 24,
+   "rec": "s1_text2_clean",
+   "index": 38,
+   "word": "деревами",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 25,
+   "rec": "s1_text3_errors",
+   "index": 14,
+   "word": "вітряка",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 26,
+   "rec": "s2_text3_errors",
+   "index": 56,
+   "word": "вчителі",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "n": 27,
+   "rec": "s1_text1_errors",
+   "index": 46,
+   "word": "дворі",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 28,
+   "rec": "s2_text1_clean",
+   "index": 31,
+   "word": "дивиться",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 29,
+   "rec": "s1_text3_clean",
+   "index": 35,
+   "word": "основу",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 30,
+   "rec": "s1_text3_clean",
+   "index": 76,
+   "word": "вона",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 31,
+   "rec": "s1_text1_clean",
+   "index": 18,
+   "word": "річкою",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 32,
+   "rec": "s2_text3_clean",
+   "index": 68,
+   "word": "високо",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 33,
+   "rec": "s1_text4_errors",
+   "index": 76,
+   "word": "годинник",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 34,
+   "rec": "s2_text1_clean",
+   "index": 82,
+   "word": "школи",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 35,
+   "rec": "s1_text1_errors",
+   "index": 83,
+   "word": "увечері",
+   "group": "flagged",
+   "pred": 3,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 36,
+   "rec": "s3_text2_natural",
+   "index": 59,
+   "word": "галявині",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 37,
+   "rec": "s2_text2_clean",
+   "index": 0,
+   "word": "минулої",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 38,
+   "rec": "s1_text3_errors",
+   "index": 32,
+   "word": "допоміг",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 39,
+   "rec": "s1_text4_clean",
+   "index": 65,
+   "word": "рівного",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 40,
+   "rec": "s3_text1_natural",
+   "index": 63,
+   "word": "велосипед",
+   "group": "control",
+   "pred": 4,
+   "refs": [
+    4
+   ]
+  },
+  {
+   "n": 41,
+   "rec": "s2_text4_clean",
+   "index": 22,
+   "word": "тонким",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 42,
+   "rec": "s1_text4_errors",
+   "index": 36,
+   "word": "колись",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 43,
+   "rec": "s3_text3_natural",
+   "index": 2,
+   "word": "школі",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 44,
+   "rec": "s2_text1_errors",
+   "index": 46,
+   "word": "дворі",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 45,
+   "rec": "s2_text1_clean",
+   "index": 37,
+   "word": "огірки",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 46,
+   "rec": "s1_text2_errors",
+   "index": 49,
+   "word": "горіхом",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 47,
+   "rec": "s2_text1_errors",
+   "index": 31,
+   "word": "дивиться",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 48,
+   "rec": "s2_text1_errors",
+   "index": 88,
+   "word": "біля",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 49,
+   "rec": "s2_text1_clean",
+   "index": 11,
+   "word": "дуже",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 50,
+   "rec": "s3_text3_natural",
+   "index": 17,
+   "word": "невелику",
+   "group": "flagged",
+   "pred": 4,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 51,
+   "rec": "s1_text1_clean",
+   "index": 82,
+   "word": "школи",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 52,
+   "rec": "s2_text4_errors",
+   "index": 59,
+   "word": "годинник",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 53,
+   "rec": "s1_text3_errors",
+   "index": 82,
+   "word": "справжні",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 54,
+   "rec": "s2_text4_errors",
+   "index": 57,
+   "word": "закрутив",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 55,
+   "rec": "s1_text3_errors",
+   "index": 74,
+   "word": "грамотою",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 56,
+   "rec": "s3_text3_natural",
+   "index": 14,
+   "word": "вітряка",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 57,
+   "rec": "s2_text2_errors",
+   "index": 13,
+   "word": "зручне",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 58,
+   "rec": "s2_text4_clean",
+   "index": 68,
+   "word": "уявляв",
+   "group": "control",
+   "pred": 3,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 59,
+   "rec": "s3_text3_natural",
+   "index": 20,
+   "word": "тижні",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 60,
+   "rec": "s2_text1_errors",
+   "index": 73,
+   "word": "рибу",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 61,
+   "rec": "s2_text1_clean",
+   "index": 88,
+   "word": "біля",
+   "group": "control",
+   "pred": 1,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 62,
+   "rec": "s2_text4_clean",
+   "index": 21,
+   "word": "вкрите",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 63,
+   "rec": "s2_text3_clean",
+   "index": 18,
+   "word": "кімнату",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 64,
+   "rec": "s1_text1_clean",
+   "index": 88,
+   "word": "біля",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 65,
+   "rec": "s1_text4_clean",
+   "index": 27,
+   "word": "усміхнувся",
+   "group": "flagged",
+   "pred": 4,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 66,
+   "rec": "s3_text4_natural",
+   "index": 75,
+   "word": "тепер",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 67,
+   "rec": "s1_text2_clean",
+   "index": 13,
+   "word": "зручне",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 68,
+   "rec": "s2_text1_clean",
+   "index": 74,
+   "word": "або",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 69,
+   "rec": "s2_text3_clean",
+   "index": 32,
+   "word": "допоміг",
+   "group": "control",
+   "pred": 3,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 70,
+   "rec": "s3_text3_natural",
+   "index": 32,
+   "word": "допоміг",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 71,
+   "rec": "s3_text4_natural",
+   "index": 4,
+   "word": "олег",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 72,
+   "rec": "s1_text4_errors",
+   "index": 29,
+   "word": "розповів",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 73,
+   "rec": "s1_text3_errors",
+   "index": 57,
+   "word": "вони",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 74,
+   "rec": "s1_text2_errors",
+   "index": 43,
+   "word": "андрій",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 75,
+   "rec": "s1_text4_errors",
+   "index": 3,
+   "word": "будинку",
+   "group": "flagged",
+   "pred": 3,
+   "refs": [
+    2
+   ]
+  },
+  {
+   "n": 76,
+   "rec": "s1_text4_errors",
+   "index": 57,
+   "word": "закрутив",
+   "group": "flagged",
+   "pred": 1,
+   "refs": [
+    3
+   ]
+  },
+  {
+   "n": 77,
+   "rec": "s1_text1_clean",
+   "index": 7,
+   "word": "селі",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 78,
+   "rec": "s3_text2_natural",
+   "index": 13,
+   "word": "зручне",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  },
+  {
+   "n": 79,
+   "rec": "s3_text1_natural",
+   "index": 62,
+   "word": "беру",
+   "group": "control",
+   "pred": 2,
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 80,
+   "rec": "s3_text1_natural",
+   "index": 81,
+   "word": "біля",
+   "group": "flagged",
+   "pred": 2,
+   "refs": [
+    1
+   ]
+  }
+ ]
+}

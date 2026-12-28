@@ -1,0 +1,82 @@
+{
+ "gemini-3.1-flash-lite": {
+  "attempts": 30,
+  "valid": 30,
+  "questions": 88,
+  "quote_found": 87,
+  "key_agree": 88,
+  "judged": 88,
+  "no_answer": 0,
+  "t_mean": 2.6714188220996826,
+  "t_max": 3.174301752998872,
+  "nq": {
+   "1.0": 3,
+   "0.66": 3,
+   "0.33": 2.8
+  }
+ },
+ "gemini-3.5-flash-lite": {
+  "attempts": 30,
+  "valid": 29,
+  "questions": 84,
+  "quote_found": 84,
+  "key_agree": 83,
+  "judged": 84,
+  "no_answer": 1,
+  "t_mean": 2.976522256500781,
+  "t_max": 4.330473507005081,
+  "nq": {
+   "1.0": 3,
+   "0.66": 3,
+   "0.33": 2.7
+  }
+ },
+ "gemini-3-flash-preview": {
+  "attempts": 30,
+  "valid": 30,
+  "questions": 85,
+  "quote_found": 85,
+  "key_agree": 85,
+  "judged": 85,
+  "no_answer": 0,
+  "t_mean": 11.38652550806631,
+  "t_max": 21.670688207999774,
+  "nq": {
+   "1.0": 3,
+   "0.66": 2.8,
+   "0.33": 2.7
+  }
+ },
+ "gemini-3.5-flash": {
+  "attempts": 31,
+  "valid": 30,
+  "questions": 77,
+  "quote_found": 77,
+  "key_agree": 77,
+  "judged": 77,
+  "no_answer": 0,
+  "t_mean": 14.407697778466416,
+  "t_max": 21.574993238995376,
+  "nq": {
+   "1.0": 3,
+   "0.66": 2.8,
+   "0.33": 1.9
+  }
+ },
+ "gemini-3.8-flash": {
+  "attempts": 30,
+  "valid": 30,
+  "questions": 70,
+  "quote_found": 70,
+  "key_agree": 70,
+  "judged": 70,
+  "no_answer": 0,
+  "t_mean": 16.448652574233833,
+  "t_max": 29.880575383998803,
+  "nq": {
+   "1.0": 2.9,
+   "0.66": 2.3,
+   "0.33": 1.8
+  }
+ }
+}

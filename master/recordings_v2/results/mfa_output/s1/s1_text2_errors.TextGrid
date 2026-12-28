@@ -1,0 +1,2024 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 36.885312 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 36.885312 
+        intervals: size = 103 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.09 
+            text = "" 
+        intervals [2]:
+            xmin = 1.09 
+            xmax = 1.51 
+            text = "минулої" 
+        intervals [3]:
+            xmin = 1.51 
+            xmax = 1.96 
+            text = "осені" 
+        intervals [4]:
+            xmin = 1.96 
+            xmax = 2.17 
+            text = "наш" 
+        intervals [5]:
+            xmin = 2.17 
+            xmax = 2.63 
+            text = "клас" 
+        intervals [6]:
+            xmin = 2.63 
+            xmax = 3.22 
+            text = "вирушив" 
+        intervals [7]:
+            xmin = 3.22 
+            xmax = 3.25 
+            text = "" 
+        intervals [8]:
+            xmin = 3.25 
+            xmax = 3.33 
+            text = "у" 
+        intervals [9]:
+            xmin = 3.33 
+            xmax = 3.74 
+            text = "похід" 
+        intervals [10]:
+            xmin = 3.74 
+            xmax = 3.84 
+            text = "до" 
+        intervals [11]:
+            xmin = 3.84 
+            xmax = 4.25 
+            text = "лісу" 
+        intervals [12]:
+            xmin = 4.25 
+            xmax = 4.29 
+            text = "" 
+        intervals [13]:
+            xmin = 4.29 
+            xmax = 4.79 
+            text = "учителька" 
+        intervals [14]:
+            xmin = 4.79 
+            xmax = 5.5 
+            text = "попросила" 
+        intervals [15]:
+            xmin = 5.5 
+            xmax = 6.16 
+            text = "кожного" 
+        intervals [16]:
+            xmin = 6.16 
+            xmax = 6.55 
+            text = "взяти" 
+        intervals [17]:
+            xmin = 6.55 
+            xmax = 6.98 
+            text = "зручне" 
+        intervals [18]:
+            xmin = 6.98 
+            xmax = 7.49 
+            text = "взуття" 
+        intervals [19]:
+            xmin = 7.49 
+            xmax = 7.94 
+            text = "теплу" 
+        intervals [20]:
+            xmin = 7.94 
+            xmax = 8.02 
+            text = "" 
+        intervals [21]:
+            xmin = 8.02 
+            xmax = 8.44 
+            text = "куртку" 
+        intervals [22]:
+            xmin = 8.44 
+            xmax = 8.55 
+            text = "та" 
+        intervals [23]:
+            xmin = 8.55 
+            xmax = 9.01 
+            text = "пляшку" 
+        intervals [24]:
+            xmin = 9.01 
+            xmax = 9.32 
+            text = "води" 
+        intervals [25]:
+            xmin = 9.32 
+            xmax = 9.82 
+            text = "" 
+        intervals [26]:
+            xmin = 9.82 
+            xmax = 10.22 
+            text = "стежка" 
+        intervals [27]:
+            xmin = 10.22 
+            xmax = 10.48 
+            text = "вела" 
+        intervals [28]:
+            xmin = 10.48 
+            xmax = 10.82 
+            text = "через" 
+        intervals [29]:
+            xmin = 10.82 
+            xmax = 11.17 
+            text = "поле" 
+        intervals [30]:
+            xmin = 11.17 
+            xmax = 11.22 
+            text = "а" 
+        intervals [31]:
+            xmin = 11.22 
+            xmax = 11.55 
+            text = "потім" 
+        intervals [32]:
+            xmin = 11.55 
+            xmax = 12.19 
+            text = "повертала" 
+        intervals [33]:
+            xmin = 12.19 
+            xmax = 12.37 
+            text = "до" 
+        intervals [34]:
+            xmin = 12.37 
+            xmax = 12.98 
+            text = "старого" 
+        intervals [35]:
+            xmin = 12.98 
+            xmax = 13.02 
+            text = "дубового" 
+        intervals [36]:
+            xmin = 13.02 
+            xmax = 13.46 
+            text = "гаю" 
+        intervals [37]:
+            xmin = 13.46 
+            xmax = 13.83 
+            text = "" 
+        intervals [38]:
+            xmin = 13.83 
+            xmax = 13.98 
+            text = "під" 
+        intervals [39]:
+            xmin = 13.98 
+            xmax = 14.3 
+            text = "ногами" 
+        intervals [40]:
+            xmin = 14.3 
+            xmax = 14.92 
+            text = "шурхотіло" 
+        intervals [41]:
+            xmin = 14.92 
+            xmax = 15.26 
+            text = "жовте" 
+        intervals [42]:
+            xmin = 15.26 
+            xmax = 15.9 
+            text = "листя" 
+        intervals [43]:
+            xmin = 15.9 
+            xmax = 15.94 
+            text = "" 
+        intervals [44]:
+            xmin = 15.94 
+            xmax = 16.0 
+            text = "а" 
+        intervals [45]:
+            xmin = 16.0 
+            xmax = 16.23 
+            text = "між" 
+        intervals [46]:
+            xmin = 16.23 
+            xmax = 16.690001 
+            text = "деревами" 
+        intervals [47]:
+            xmin = 16.690001 
+            xmax = 17.549999 
+            text = "пробивалися" 
+        intervals [48]:
+            xmin = 17.549999 
+            xmax = 17.879999 
+            text = "" 
+        intervals [49]:
+            xmin = 17.879999 
+            xmax = 18.280001 
+            text = "промені" 
+        intervals [50]:
+            xmin = 18.280001 
+            xmax = 18.77 
+            text = "сонця" 
+        intervals [51]:
+            xmin = 18.77 
+            xmax = 18.799999 
+            text = "" 
+        intervals [52]:
+            xmin = 18.799999 
+            xmax = 19.200001 
+            text = "раптом" 
+        intervals [53]:
+            xmin = 19.200001 
+            xmax = 19.48 
+            text = "андрій" 
+        intervals [54]:
+            xmin = 19.48 
+            xmax = 19.950001 
+            text = "помітив" 
+        intervals [55]:
+            xmin = 19.950001 
+            xmax = 20.040001 
+            text = "на" 
+        intervals [56]:
+            xmin = 20.040001 
+            xmax = 20.83 
+            text = "гілці" 
+        intervals [57]:
+            xmin = 20.83 
+            xmax = 20.860001 
+            text = "" 
+        intervals [58]:
+            xmin = 20.860001 
+            xmax = 21.74 
+            text = "білку" 
+        intervals [59]:
+            xmin = 21.74 
+            xmax = 22.02 
+            text = "" 
+        intervals [60]:
+            xmin = 22.02 
+            xmax = 22.1 
+            text = "з" 
+        intervals [61]:
+            xmin = 22.1 
+            xmax = 22.559999 
+            text = "горіхом" 
+        intervals [62]:
+            xmin = 22.559999 
+            xmax = 22.59 
+            text = "" 
+        intervals [63]:
+            xmin = 22.59 
+            xmax = 22.65 
+            text = "у" 
+        intervals [64]:
+            xmin = 22.65 
+            xmax = 23.16 
+            text = "лапках" 
+        intervals [65]:
+            xmin = 23.16 
+            xmax = 23.379999 
+            text = "" 
+        intervals [66]:
+            xmin = 23.379999 
+            xmax = 23.6 
+            text = "усі" 
+        intervals [67]:
+            xmin = 23.6 
+            xmax = 24.07 
+            text = "завмерли" 
+        intervals [68]:
+            xmin = 24.07 
+            xmax = 24.290001 
+            text = "щоб" 
+        intervals [69]:
+            xmin = 24.290001 
+            xmax = 24.43 
+            text = "її" 
+        intervals [70]:
+            xmin = 24.43 
+            xmax = 24.559999 
+            text = "не" 
+        intervals [71]:
+            xmin = 24.559999 
+            xmax = 25.23 
+            text = "налякати" 
+        intervals [72]:
+            xmin = 25.23 
+            xmax = 25.27 
+            text = "" 
+        intervals [73]:
+            xmin = 25.27 
+            xmax = 25.370001 
+            text = "на" 
+        intervals [74]:
+            xmin = 25.370001 
+            xmax = 25.9 
+            text = "галявині" 
+        intervals [75]:
+            xmin = 25.9 
+            xmax = 26.07 
+            text = "ми" 
+        intervals [76]:
+            xmin = 26.07 
+            xmax = 26.280001 
+            text = "розпалили" 
+        intervals [77]:
+            xmin = 26.280001 
+            xmax = 26.35 
+            text = "" 
+        intervals [78]:
+            xmin = 26.35 
+            xmax = 26.719999 
+            text = "невелике" 
+        intervals [79]:
+            xmin = 26.719999 
+            xmax = 27.27 
+            text = "багаття" 
+        intervals [80]:
+            xmin = 27.27 
+            xmax = 27.9 
+            text = "засмажили" 
+        intervals [81]:
+            xmin = 27.9 
+            xmax = 28.51 
+            text = "сосиски" 
+        intervals [82]:
+            xmin = 28.51 
+            xmax = 28.540001 
+            text = "і" 
+        intervals [83]:
+            xmin = 28.540001 
+            xmax = 29.120001 
+            text = "заспівали" 
+        intervals [84]:
+            xmin = 29.120001 
+            xmax = 29.469999 
+            text = "пісню" 
+        intervals [85]:
+            xmin = 29.469999 
+            xmax = 29.73 
+            text = "під" 
+        intervals [86]:
+            xmin = 29.73 
+            xmax = 30.08 
+            text = "гітару" 
+        intervals [87]:
+            xmin = 30.08 
+            xmax = 30.66 
+            text = "" 
+        intervals [88]:
+            xmin = 30.66 
+            xmax = 30.99 
+            text = "додому" 
+        intervals [89]:
+            xmin = 30.99 
+            xmax = 31.67 
+            text = "поверталися" 
+        intervals [90]:
+            xmin = 31.67 
+            xmax = 32.23 
+            text = "втомлені" 
+        intervals [91]:
+            xmin = 32.23 
+            xmax = 32.259998 
+            text = "" 
+        intervals [92]:
+            xmin = 32.259998 
+            xmax = 32.470001 
+            text = "але" 
+        intervals [93]:
+            xmin = 32.470001 
+            xmax = 32.77 
+            text = "дуже" 
+        intervals [94]:
+            xmin = 32.77 
+            xmax = 33.450001 
+            text = "задоволені" 
+        intervals [95]:
+            xmin = 33.450001 
+            xmax = 33.900002 
+            text = "" 
+        intervals [96]:
+            xmin = 33.900002 
+            xmax = 34.080002 
+            text = "цей" 
+        intervals [97]:
+            xmin = 34.080002 
+            xmax = 34.310001 
+            text = "день" 
+        intervals [98]:
+            xmin = 34.310001 
+            xmax = 34.41 
+            text = "ми" 
+        intervals [99]:
+            xmin = 34.41 
+            xmax = 34.580002 
+            text = "ще" 
+        intervals [100]:
+            xmin = 34.580002 
+            xmax = 35.439999 
+            text = "довго" 
+        intervals [101]:
+            xmin = 35.439999 
+            xmax = 35.490002 
+            text = "" 
+        intervals [102]:
+            xmin = 35.490002 
+            xmax = 35.860001 
+            text = "згадуватимемо" 
+        intervals [103]:
+            xmin = 35.860001 
+            xmax = 36.885312 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 36.885312 
+        intervals: size = 398 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.09 
+            text = "" 
+        intervals [2]:
+            xmin = 1.09 
+            xmax = 1.16 
+            text = "m" 
+        intervals [3]:
+            xmin = 1.16 
+            xmax = 1.19 
+            text = "e" 
+        intervals [4]:
+            xmin = 1.19 
+            xmax = 1.22 
+            text = "n̪" 
+        intervals [5]:
+            xmin = 1.22 
+            xmax = 1.32 
+            text = "u" 
+        intervals [6]:
+            xmin = 1.32 
+            xmax = 1.37 
+            text = "l" 
+        intervals [7]:
+            xmin = 1.37 
+            xmax = 1.42 
+            text = "ɔ" 
+        intervals [8]:
+            xmin = 1.42 
+            xmax = 1.45 
+            text = "j" 
+        intervals [9]:
+            xmin = 1.45 
+            xmax = 1.51 
+            text = "i" 
+        intervals [10]:
+            xmin = 1.51 
+            xmax = 1.68 
+            text = "ɔ" 
+        intervals [11]:
+            xmin = 1.68 
+            xmax = 1.81 
+            text = "s̪" 
+        intervals [12]:
+            xmin = 1.81 
+            xmax = 1.86 
+            text = "ɛ" 
+        intervals [13]:
+            xmin = 1.86 
+            xmax = 1.91 
+            text = "ɲ" 
+        intervals [14]:
+            xmin = 1.91 
+            xmax = 1.96 
+            text = "i" 
+        intervals [15]:
+            xmin = 1.96 
+            xmax = 2.03 
+            text = "n̪" 
+        intervals [16]:
+            xmin = 2.03 
+            xmax = 2.09 
+            text = "ɑ" 
+        intervals [17]:
+            xmin = 2.09 
+            xmax = 2.17 
+            text = "ʃ" 
+        intervals [18]:
+            xmin = 2.17 
+            xmax = 2.3 
+            text = "k" 
+        intervals [19]:
+            xmin = 2.3 
+            xmax = 2.37 
+            text = "l" 
+        intervals [20]:
+            xmin = 2.37 
+            xmax = 2.5 
+            text = "ɑ" 
+        intervals [21]:
+            xmin = 2.5 
+            xmax = 2.63 
+            text = "s̪" 
+        intervals [22]:
+            xmin = 2.63 
+            xmax = 2.75 
+            text = "ʋ" 
+        intervals [23]:
+            xmin = 2.75 
+            xmax = 2.79 
+            text = "e" 
+        intervals [24]:
+            xmin = 2.79 
+            xmax = 2.86 
+            text = "ɾ" 
+        intervals [25]:
+            xmin = 2.86 
+            xmax = 2.94 
+            text = "u" 
+        intervals [26]:
+            xmin = 2.94 
+            xmax = 3.09 
+            text = "ʃ" 
+        intervals [27]:
+            xmin = 3.09 
+            xmax = 3.12 
+            text = "ɪ" 
+        intervals [28]:
+            xmin = 3.12 
+            xmax = 3.22 
+            text = "ʋ" 
+        intervals [29]:
+            xmin = 3.22 
+            xmax = 3.25 
+            text = "" 
+        intervals [30]:
+            xmin = 3.25 
+            xmax = 3.33 
+            text = "ʊ" 
+        intervals [31]:
+            xmin = 3.33 
+            xmax = 3.41 
+            text = "p" 
+        intervals [32]:
+            xmin = 3.41 
+            xmax = 3.45 
+            text = "ɔ" 
+        intervals [33]:
+            xmin = 3.45 
+            xmax = 3.59 
+            text = "ç" 
+        intervals [34]:
+            xmin = 3.59 
+            xmax = 3.64 
+            text = "i" 
+        intervals [35]:
+            xmin = 3.64 
+            xmax = 3.74 
+            text = "d̪" 
+        intervals [36]:
+            xmin = 3.74 
+            xmax = 3.79 
+            text = "d̪" 
+        intervals [37]:
+            xmin = 3.79 
+            xmax = 3.84 
+            text = "ɔ" 
+        intervals [38]:
+            xmin = 3.84 
+            xmax = 3.85 
+            text = "ʎ" 
+        intervals [39]:
+            xmin = 3.85 
+            xmax = 3.99 
+            text = "i" 
+        intervals [40]:
+            xmin = 3.99 
+            xmax = 4.15 
+            text = "s̪" 
+        intervals [41]:
+            xmin = 4.15 
+            xmax = 4.25 
+            text = "ʊ" 
+        intervals [42]:
+            xmin = 4.25 
+            xmax = 4.29 
+            text = "" 
+        intervals [43]:
+            xmin = 4.29 
+            xmax = 4.79 
+            text = "spn" 
+        intervals [44]:
+            xmin = 4.79 
+            xmax = 4.88 
+            text = "p" 
+        intervals [45]:
+            xmin = 4.88 
+            xmax = 4.93 
+            text = "ɔ" 
+        intervals [46]:
+            xmin = 4.93 
+            xmax = 5.04 
+            text = "p" 
+        intervals [47]:
+            xmin = 5.04 
+            xmax = 5.08 
+            text = "ɾ" 
+        intervals [48]:
+            xmin = 5.08 
+            xmax = 5.11 
+            text = "ɔ" 
+        intervals [49]:
+            xmin = 5.11 
+            xmax = 5.26 
+            text = "s̪" 
+        intervals [50]:
+            xmin = 5.26 
+            xmax = 5.34 
+            text = "ɪ" 
+        intervals [51]:
+            xmin = 5.34 
+            xmax = 5.45 
+            text = "l" 
+        intervals [52]:
+            xmin = 5.45 
+            xmax = 5.5 
+            text = "ɐ" 
+        intervals [53]:
+            xmin = 5.5 
+            xmax = 5.62 
+            text = "k" 
+        intervals [54]:
+            xmin = 5.62 
+            xmax = 5.67 
+            text = "ɔ" 
+        intervals [55]:
+            xmin = 5.67 
+            xmax = 5.82 
+            text = "ʒ" 
+        intervals [56]:
+            xmin = 5.82 
+            xmax = 5.87 
+            text = "n̪" 
+        intervals [57]:
+            xmin = 5.87 
+            xmax = 5.97 
+            text = "ɔ" 
+        intervals [58]:
+            xmin = 5.97 
+            xmax = 6.07 
+            text = "ɦ" 
+        intervals [59]:
+            xmin = 6.07 
+            xmax = 6.16 
+            text = "ɔ" 
+        intervals [60]:
+            xmin = 6.16 
+            xmax = 6.21 
+            text = "ʋ" 
+        intervals [61]:
+            xmin = 6.21 
+            xmax = 6.31 
+            text = "zʲ" 
+        intervals [62]:
+            xmin = 6.31 
+            xmax = 6.41 
+            text = "ɑ" 
+        intervals [63]:
+            xmin = 6.41 
+            xmax = 6.51 
+            text = "t̪" 
+        intervals [64]:
+            xmin = 6.51 
+            xmax = 6.55 
+            text = "ɪ" 
+        intervals [65]:
+            xmin = 6.55 
+            xmax = 6.62 
+            text = "z̪" 
+        intervals [66]:
+            xmin = 6.62 
+            xmax = 6.7 
+            text = "ɾ" 
+        intervals [67]:
+            xmin = 6.7 
+            xmax = 6.74 
+            text = "u" 
+        intervals [68]:
+            xmin = 6.74 
+            xmax = 6.88 
+            text = "tʃ" 
+        intervals [69]:
+            xmin = 6.88 
+            xmax = 6.93 
+            text = "n̪" 
+        intervals [70]:
+            xmin = 6.93 
+            xmax = 6.98 
+            text = "e" 
+        intervals [71]:
+            xmin = 6.98 
+            xmax = 7.04 
+            text = "ʋ" 
+        intervals [72]:
+            xmin = 7.04 
+            xmax = 7.13 
+            text = "z̪" 
+        intervals [73]:
+            xmin = 7.13 
+            xmax = 7.19 
+            text = "ʊ" 
+        intervals [74]:
+            xmin = 7.19 
+            xmax = 7.36 
+            text = "tʲː" 
+        intervals [75]:
+            xmin = 7.36 
+            xmax = 7.49 
+            text = "ɑ" 
+        intervals [76]:
+            xmin = 7.49 
+            xmax = 7.61 
+            text = "t̪" 
+        intervals [77]:
+            xmin = 7.61 
+            xmax = 7.69 
+            text = "ɛ" 
+        intervals [78]:
+            xmin = 7.69 
+            xmax = 7.81 
+            text = "p" 
+        intervals [79]:
+            xmin = 7.81 
+            xmax = 7.85 
+            text = "l" 
+        intervals [80]:
+            xmin = 7.85 
+            xmax = 7.94 
+            text = "ʊ" 
+        intervals [81]:
+            xmin = 7.94 
+            xmax = 8.02 
+            text = "" 
+        intervals [82]:
+            xmin = 8.02 
+            xmax = 8.09 
+            text = "k" 
+        intervals [83]:
+            xmin = 8.09 
+            xmax = 8.17 
+            text = "ʊ" 
+        intervals [84]:
+            xmin = 8.17 
+            xmax = 8.26 
+            text = "ɾ" 
+        intervals [85]:
+            xmin = 8.26 
+            xmax = 8.3 
+            text = "t̪" 
+        intervals [86]:
+            xmin = 8.3 
+            xmax = 8.4 
+            text = "k" 
+        intervals [87]:
+            xmin = 8.4 
+            xmax = 8.44 
+            text = "ʊ" 
+        intervals [88]:
+            xmin = 8.44 
+            xmax = 8.52 
+            text = "t̪" 
+        intervals [89]:
+            xmin = 8.52 
+            xmax = 8.55 
+            text = "ɑ" 
+        intervals [90]:
+            xmin = 8.55 
+            xmax = 8.65 
+            text = "p" 
+        intervals [91]:
+            xmin = 8.65 
+            xmax = 8.66 
+            text = "ʎ" 
+        intervals [92]:
+            xmin = 8.66 
+            xmax = 8.77 
+            text = "ɑ" 
+        intervals [93]:
+            xmin = 8.77 
+            xmax = 8.84 
+            text = "ʃ" 
+        intervals [94]:
+            xmin = 8.84 
+            xmax = 8.97 
+            text = "k" 
+        intervals [95]:
+            xmin = 8.97 
+            xmax = 9.01 
+            text = "ʊ" 
+        intervals [96]:
+            xmin = 9.01 
+            xmax = 9.05 
+            text = "ʋ" 
+        intervals [97]:
+            xmin = 9.05 
+            xmax = 9.11 
+            text = "ɔ" 
+        intervals [98]:
+            xmin = 9.11 
+            xmax = 9.23 
+            text = "d̪" 
+        intervals [99]:
+            xmin = 9.23 
+            xmax = 9.32 
+            text = "ɪ" 
+        intervals [100]:
+            xmin = 9.32 
+            xmax = 9.82 
+            text = "" 
+        intervals [101]:
+            xmin = 9.82 
+            xmax = 9.9 
+            text = "s̪" 
+        intervals [102]:
+            xmin = 9.9 
+            xmax = 9.97 
+            text = "t̪" 
+        intervals [103]:
+            xmin = 9.97 
+            xmax = 10.02 
+            text = "ɛ" 
+        intervals [104]:
+            xmin = 10.02 
+            xmax = 10.08 
+            text = "ʒ" 
+        intervals [105]:
+            xmin = 10.08 
+            xmax = 10.18 
+            text = "k" 
+        intervals [106]:
+            xmin = 10.18 
+            xmax = 10.22 
+            text = "ɐ" 
+        intervals [107]:
+            xmin = 10.22 
+            xmax = 10.31 
+            text = "ʋ" 
+        intervals [108]:
+            xmin = 10.31 
+            xmax = 10.34 
+            text = "e" 
+        intervals [109]:
+            xmin = 10.34 
+            xmax = 10.42 
+            text = "l" 
+        intervals [110]:
+            xmin = 10.42 
+            xmax = 10.48 
+            text = "ɑ" 
+        intervals [111]:
+            xmin = 10.48 
+            xmax = 10.6 
+            text = "tʃ" 
+        intervals [112]:
+            xmin = 10.6 
+            xmax = 10.65 
+            text = "e" 
+        intervals [113]:
+            xmin = 10.65 
+            xmax = 10.7 
+            text = "ɾ" 
+        intervals [114]:
+            xmin = 10.7 
+            xmax = 10.73 
+            text = "ɛ" 
+        intervals [115]:
+            xmin = 10.73 
+            xmax = 10.82 
+            text = "z̪" 
+        intervals [116]:
+            xmin = 10.82 
+            xmax = 10.93 
+            text = "p" 
+        intervals [117]:
+            xmin = 10.93 
+            xmax = 10.96 
+            text = "ɔ" 
+        intervals [118]:
+            xmin = 10.96 
+            xmax = 11.12 
+            text = "l" 
+        intervals [119]:
+            xmin = 11.12 
+            xmax = 11.17 
+            text = "e" 
+        intervals [120]:
+            xmin = 11.17 
+            xmax = 11.22 
+            text = "ɑ" 
+        intervals [121]:
+            xmin = 11.22 
+            xmax = 11.31 
+            text = "p" 
+        intervals [122]:
+            xmin = 11.31 
+            xmax = 11.38 
+            text = "ɔ" 
+        intervals [123]:
+            xmin = 11.38 
+            xmax = 11.45 
+            text = "tʲ" 
+        intervals [124]:
+            xmin = 11.45 
+            xmax = 11.49 
+            text = "i" 
+        intervals [125]:
+            xmin = 11.49 
+            xmax = 11.55 
+            text = "m" 
+        intervals [126]:
+            xmin = 11.55 
+            xmax = 11.61 
+            text = "p" 
+        intervals [127]:
+            xmin = 11.61 
+            xmax = 11.65 
+            text = "ɔ" 
+        intervals [128]:
+            xmin = 11.65 
+            xmax = 11.73 
+            text = "ʋ" 
+        intervals [129]:
+            xmin = 11.73 
+            xmax = 11.77 
+            text = "ɛ" 
+        intervals [130]:
+            xmin = 11.77 
+            xmax = 11.83 
+            text = "ɾ" 
+        intervals [131]:
+            xmin = 11.83 
+            xmax = 11.92 
+            text = "t̪" 
+        intervals [132]:
+            xmin = 11.92 
+            xmax = 12.04 
+            text = "ɑ" 
+        intervals [133]:
+            xmin = 12.04 
+            xmax = 12.15 
+            text = "l" 
+        intervals [134]:
+            xmin = 12.15 
+            xmax = 12.19 
+            text = "ɐ" 
+        intervals [135]:
+            xmin = 12.19 
+            xmax = 12.3 
+            text = "d̪" 
+        intervals [136]:
+            xmin = 12.3 
+            xmax = 12.37 
+            text = "ɔ" 
+        intervals [137]:
+            xmin = 12.37 
+            xmax = 12.4 
+            text = "s̪" 
+        intervals [138]:
+            xmin = 12.4 
+            xmax = 12.43 
+            text = "t̪" 
+        intervals [139]:
+            xmin = 12.43 
+            xmax = 12.46 
+            text = "ɐ" 
+        intervals [140]:
+            xmin = 12.46 
+            xmax = 12.52 
+            text = "ɾ" 
+        intervals [141]:
+            xmin = 12.52 
+            xmax = 12.55 
+            text = "ɔ" 
+        intervals [142]:
+            xmin = 12.55 
+            xmax = 12.95 
+            text = "ɦ" 
+        intervals [143]:
+            xmin = 12.95 
+            xmax = 12.98 
+            text = "ɔ" 
+        intervals [144]:
+            xmin = 12.98 
+            xmax = 13.02 
+            text = "spn" 
+        intervals [145]:
+            xmin = 13.02 
+            xmax = 13.18 
+            text = "ɦ" 
+        intervals [146]:
+            xmin = 13.18 
+            xmax = 13.26 
+            text = "ɐ" 
+        intervals [147]:
+            xmin = 13.26 
+            xmax = 13.31 
+            text = "j" 
+        intervals [148]:
+            xmin = 13.31 
+            xmax = 13.46 
+            text = "ʊ" 
+        intervals [149]:
+            xmin = 13.46 
+            xmax = 13.83 
+            text = "" 
+        intervals [150]:
+            xmin = 13.83 
+            xmax = 13.87 
+            text = "pʲ" 
+        intervals [151]:
+            xmin = 13.87 
+            xmax = 13.9 
+            text = "i" 
+        intervals [152]:
+            xmin = 13.9 
+            xmax = 13.98 
+            text = "d̪" 
+        intervals [153]:
+            xmin = 13.98 
+            xmax = 14.01 
+            text = "n̪" 
+        intervals [154]:
+            xmin = 14.01 
+            xmax = 14.04 
+            text = "ɔ" 
+        intervals [155]:
+            xmin = 14.04 
+            xmax = 14.12 
+            text = "ɦ" 
+        intervals [156]:
+            xmin = 14.12 
+            xmax = 14.2 
+            text = "ɐ" 
+        intervals [157]:
+            xmin = 14.2 
+            xmax = 14.27 
+            text = "m" 
+        intervals [158]:
+            xmin = 14.27 
+            xmax = 14.3 
+            text = "ɪ" 
+        intervals [159]:
+            xmin = 14.3 
+            xmax = 14.92 
+            text = "spn" 
+        intervals [160]:
+            xmin = 14.92 
+            xmax = 15.0 
+            text = "ʒ" 
+        intervals [161]:
+            xmin = 15.0 
+            xmax = 15.05 
+            text = "ɔ" 
+        intervals [162]:
+            xmin = 15.05 
+            xmax = 15.14 
+            text = "ʋ" 
+        intervals [163]:
+            xmin = 15.14 
+            xmax = 15.23 
+            text = "t̪" 
+        intervals [164]:
+            xmin = 15.23 
+            xmax = 15.26 
+            text = "e" 
+        intervals [165]:
+            xmin = 15.26 
+            xmax = 15.36 
+            text = "l" 
+        intervals [166]:
+            xmin = 15.36 
+            xmax = 15.4 
+            text = "ɪ" 
+        intervals [167]:
+            xmin = 15.4 
+            xmax = 15.5 
+            text = "sʲ" 
+        intervals [168]:
+            xmin = 15.5 
+            xmax = 15.61 
+            text = "tʲ" 
+        intervals [169]:
+            xmin = 15.61 
+            xmax = 15.9 
+            text = "ɐ" 
+        intervals [170]:
+            xmin = 15.9 
+            xmax = 15.94 
+            text = "" 
+        intervals [171]:
+            xmin = 15.94 
+            xmax = 16.0 
+            text = "ɑ" 
+        intervals [172]:
+            xmin = 16.0 
+            xmax = 16.09 
+            text = "mʲ" 
+        intervals [173]:
+            xmin = 16.09 
+            xmax = 16.139999 
+            text = "i" 
+        intervals [174]:
+            xmin = 16.139999 
+            xmax = 16.23 
+            text = "ʒ" 
+        intervals [175]:
+            xmin = 16.23 
+            xmax = 16.290001 
+            text = "d̪" 
+        intervals [176]:
+            xmin = 16.290001 
+            xmax = 16.32 
+            text = "ɛ" 
+        intervals [177]:
+            xmin = 16.32 
+            xmax = 16.370001 
+            text = "ɾ" 
+        intervals [178]:
+            xmin = 16.370001 
+            xmax = 16.440001 
+            text = "e" 
+        intervals [179]:
+            xmin = 16.440001 
+            xmax = 16.51 
+            text = "ʋ" 
+        intervals [180]:
+            xmin = 16.51 
+            xmax = 16.559999 
+            text = "ɑ" 
+        intervals [181]:
+            xmin = 16.559999 
+            xmax = 16.639999 
+            text = "m" 
+        intervals [182]:
+            xmin = 16.639999 
+            xmax = 16.690001 
+            text = "ɪ" 
+        intervals [183]:
+            xmin = 16.690001 
+            xmax = 17.549999 
+            text = "spn" 
+        intervals [184]:
+            xmin = 17.549999 
+            xmax = 17.879999 
+            text = "" 
+        intervals [185]:
+            xmin = 17.879999 
+            xmax = 17.940001 
+            text = "p" 
+        intervals [186]:
+            xmin = 17.940001 
+            xmax = 18.0 
+            text = "ɾ" 
+        intervals [187]:
+            xmin = 18.0 
+            xmax = 18.049999 
+            text = "ɔ" 
+        intervals [188]:
+            xmin = 18.049999 
+            xmax = 18.129999 
+            text = "m" 
+        intervals [189]:
+            xmin = 18.129999 
+            xmax = 18.16 
+            text = "e" 
+        intervals [190]:
+            xmin = 18.16 
+            xmax = 18.209999 
+            text = "ɲ" 
+        intervals [191]:
+            xmin = 18.209999 
+            xmax = 18.280001 
+            text = "i" 
+        intervals [192]:
+            xmin = 18.280001 
+            xmax = 18.42 
+            text = "s̪" 
+        intervals [193]:
+            xmin = 18.42 
+            xmax = 18.530001 
+            text = "ɔ" 
+        intervals [194]:
+            xmin = 18.530001 
+            xmax = 18.6 
+            text = "ɲ" 
+        intervals [195]:
+            xmin = 18.6 
+            xmax = 18.73 
+            text = "tsʲ" 
+        intervals [196]:
+            xmin = 18.73 
+            xmax = 18.77 
+            text = "ɐ" 
+        intervals [197]:
+            xmin = 18.77 
+            xmax = 18.799999 
+            text = "" 
+        intervals [198]:
+            xmin = 18.799999 
+            xmax = 18.91 
+            text = "ɾ" 
+        intervals [199]:
+            xmin = 18.91 
+            xmax = 18.950001 
+            text = "ɑ" 
+        intervals [200]:
+            xmin = 18.950001 
+            xmax = 19.049999 
+            text = "p" 
+        intervals [201]:
+            xmin = 19.049999 
+            xmax = 19.09 
+            text = "t̪" 
+        intervals [202]:
+            xmin = 19.09 
+            xmax = 19.129999 
+            text = "ɔ" 
+        intervals [203]:
+            xmin = 19.129999 
+            xmax = 19.200001 
+            text = "m" 
+        intervals [204]:
+            xmin = 19.200001 
+            xmax = 19.24 
+            text = "ɐ" 
+        intervals [205]:
+            xmin = 19.24 
+            xmax = 19.309999 
+            text = "n̪" 
+        intervals [206]:
+            xmin = 19.309999 
+            xmax = 19.360001 
+            text = "dʲ" 
+        intervals [207]:
+            xmin = 19.360001 
+            xmax = 19.370001 
+            text = "ɾʲ" 
+        intervals [208]:
+            xmin = 19.370001 
+            xmax = 19.48 
+            text = "iː" 
+        intervals [209]:
+            xmin = 19.48 
+            xmax = 19.57 
+            text = "p" 
+        intervals [210]:
+            xmin = 19.57 
+            xmax = 19.620001 
+            text = "o" 
+        intervals [211]:
+            xmin = 19.620001 
+            xmax = 19.690001 
+            text = "mʲ" 
+        intervals [212]:
+            xmin = 19.690001 
+            xmax = 19.76 
+            text = "i" 
+        intervals [213]:
+            xmin = 19.76 
+            xmax = 19.85 
+            text = "t̪" 
+        intervals [214]:
+            xmin = 19.85 
+            xmax = 19.879999 
+            text = "ɪ" 
+        intervals [215]:
+            xmin = 19.879999 
+            xmax = 19.950001 
+            text = "ʋ" 
+        intervals [216]:
+            xmin = 19.950001 
+            xmax = 20.01 
+            text = "n̪" 
+        intervals [217]:
+            xmin = 20.01 
+            xmax = 20.040001 
+            text = "ɑ" 
+        intervals [218]:
+            xmin = 20.040001 
+            xmax = 20.049999 
+            text = "ʝ" 
+        intervals [219]:
+            xmin = 20.049999 
+            xmax = 20.309999 
+            text = "i" 
+        intervals [220]:
+            xmin = 20.309999 
+            xmax = 20.469999 
+            text = "tsʲ" 
+        intervals [221]:
+            xmin = 20.469999 
+            xmax = 20.83 
+            text = "i" 
+        intervals [222]:
+            xmin = 20.83 
+            xmax = 20.860001 
+            text = "" 
+        intervals [223]:
+            xmin = 20.860001 
+            xmax = 21.74 
+            text = "spn" 
+        intervals [224]:
+            xmin = 21.74 
+            xmax = 22.02 
+            text = "" 
+        intervals [225]:
+            xmin = 22.02 
+            xmax = 22.1 
+            text = "s̪" 
+        intervals [226]:
+            xmin = 22.1 
+            xmax = 22.18 
+            text = "ɦ" 
+        intervals [227]:
+            xmin = 22.18 
+            xmax = 22.219999 
+            text = "o" 
+        intervals [228]:
+            xmin = 22.219999 
+            xmax = 22.23 
+            text = "ɾʲ" 
+        intervals [229]:
+            xmin = 22.23 
+            xmax = 22.309999 
+            text = "i" 
+        intervals [230]:
+            xmin = 22.309999 
+            xmax = 22.42 
+            text = "x" 
+        intervals [231]:
+            xmin = 22.42 
+            xmax = 22.469999 
+            text = "ɔ" 
+        intervals [232]:
+            xmin = 22.469999 
+            xmax = 22.559999 
+            text = "m" 
+        intervals [233]:
+            xmin = 22.559999 
+            xmax = 22.59 
+            text = "" 
+        intervals [234]:
+            xmin = 22.59 
+            xmax = 22.65 
+            text = "ʊ" 
+        intervals [235]:
+            xmin = 22.65 
+            xmax = 22.75 
+            text = "l" 
+        intervals [236]:
+            xmin = 22.75 
+            xmax = 22.83 
+            text = "ɑ" 
+        intervals [237]:
+            xmin = 22.83 
+            xmax = 22.940001 
+            text = "p" 
+        intervals [238]:
+            xmin = 22.940001 
+            xmax = 23.0 
+            text = "k" 
+        intervals [239]:
+            xmin = 23.0 
+            xmax = 23.030001 
+            text = "ɐ" 
+        intervals [240]:
+            xmin = 23.030001 
+            xmax = 23.16 
+            text = "x" 
+        intervals [241]:
+            xmin = 23.16 
+            xmax = 23.379999 
+            text = "" 
+        intervals [242]:
+            xmin = 23.379999 
+            xmax = 23.450001 
+            text = "ʊ" 
+        intervals [243]:
+            xmin = 23.450001 
+            xmax = 23.549999 
+            text = "sʲ" 
+        intervals [244]:
+            xmin = 23.549999 
+            xmax = 23.6 
+            text = "i" 
+        intervals [245]:
+            xmin = 23.6 
+            xmax = 23.68 
+            text = "z̪" 
+        intervals [246]:
+            xmin = 23.68 
+            xmax = 23.709999 
+            text = "ɐ" 
+        intervals [247]:
+            xmin = 23.709999 
+            xmax = 23.790001 
+            text = "ʋ" 
+        intervals [248]:
+            xmin = 23.790001 
+            xmax = 23.84 
+            text = "m" 
+        intervals [249]:
+            xmin = 23.84 
+            xmax = 23.889999 
+            text = "ɛ" 
+        intervals [250]:
+            xmin = 23.889999 
+            xmax = 23.950001 
+            text = "ɾ" 
+        intervals [251]:
+            xmin = 23.950001 
+            xmax = 24.030001 
+            text = "l" 
+        intervals [252]:
+            xmin = 24.030001 
+            xmax = 24.07 
+            text = "ɪ" 
+        intervals [253]:
+            xmin = 24.07 
+            xmax = 24.139999 
+            text = "ʃ" 
+        intervals [254]:
+            xmin = 24.139999 
+            xmax = 24.18 
+            text = "tʃ" 
+        intervals [255]:
+            xmin = 24.18 
+            xmax = 24.219999 
+            text = "ɔ" 
+        intervals [256]:
+            xmin = 24.219999 
+            xmax = 24.290001 
+            text = "b" 
+        intervals [257]:
+            xmin = 24.290001 
+            xmax = 24.33 
+            text = "j" 
+        intervals [258]:
+            xmin = 24.33 
+            xmax = 24.360001 
+            text = "i" 
+        intervals [259]:
+            xmin = 24.360001 
+            xmax = 24.389999 
+            text = "j" 
+        intervals [260]:
+            xmin = 24.389999 
+            xmax = 24.43 
+            text = "i" 
+        intervals [261]:
+            xmin = 24.43 
+            xmax = 24.51 
+            text = "n̪" 
+        intervals [262]:
+            xmin = 24.51 
+            xmax = 24.559999 
+            text = "ɛ" 
+        intervals [263]:
+            xmin = 24.559999 
+            xmax = 24.639999 
+            text = "n̪" 
+        intervals [264]:
+            xmin = 24.639999 
+            xmax = 24.690001 
+            text = "ɑ" 
+        intervals [265]:
+            xmin = 24.690001 
+            xmax = 24.700001 
+            text = "ʎ" 
+        intervals [266]:
+            xmin = 24.700001 
+            xmax = 24.799999 
+            text = "ɐ" 
+        intervals [267]:
+            xmin = 24.799999 
+            xmax = 24.92 
+            text = "k" 
+        intervals [268]:
+            xmin = 24.92 
+            xmax = 25.02 
+            text = "ɑ" 
+        intervals [269]:
+            xmin = 25.02 
+            xmax = 25.139999 
+            text = "t̪" 
+        intervals [270]:
+            xmin = 25.139999 
+            xmax = 25.23 
+            text = "ɪ" 
+        intervals [271]:
+            xmin = 25.23 
+            xmax = 25.27 
+            text = "" 
+        intervals [272]:
+            xmin = 25.27 
+            xmax = 25.32 
+            text = "n̪" 
+        intervals [273]:
+            xmin = 25.32 
+            xmax = 25.370001 
+            text = "ɑ" 
+        intervals [274]:
+            xmin = 25.370001 
+            xmax = 25.440001 
+            text = "ɦ" 
+        intervals [275]:
+            xmin = 25.440001 
+            xmax = 25.49 
+            text = "ɐ" 
+        intervals [276]:
+            xmin = 25.49 
+            xmax = 25.5 
+            text = "ʎ" 
+        intervals [277]:
+            xmin = 25.5 
+            xmax = 25.639999 
+            text = "ɑ" 
+        intervals [278]:
+            xmin = 25.639999 
+            xmax = 25.700001 
+            text = "ʋ" 
+        intervals [279]:
+            xmin = 25.700001 
+            xmax = 25.75 
+            text = "e" 
+        intervals [280]:
+            xmin = 25.75 
+            xmax = 25.82 
+            text = "ɲ" 
+        intervals [281]:
+            xmin = 25.82 
+            xmax = 25.9 
+            text = "i" 
+        intervals [282]:
+            xmin = 25.9 
+            xmax = 26.0 
+            text = "m" 
+        intervals [283]:
+            xmin = 26.0 
+            xmax = 26.07 
+            text = "ɪ" 
+        intervals [284]:
+            xmin = 26.07 
+            xmax = 26.280001 
+            text = "spn" 
+        intervals [285]:
+            xmin = 26.280001 
+            xmax = 26.35 
+            text = "" 
+        intervals [286]:
+            xmin = 26.35 
+            xmax = 26.379999 
+            text = "n̪" 
+        intervals [287]:
+            xmin = 26.379999 
+            xmax = 26.41 
+            text = "e" 
+        intervals [288]:
+            xmin = 26.41 
+            xmax = 26.48 
+            text = "ʋ" 
+        intervals [289]:
+            xmin = 26.48 
+            xmax = 26.549999 
+            text = "e" 
+        intervals [290]:
+            xmin = 26.549999 
+            xmax = 26.629999 
+            text = "l" 
+        intervals [291]:
+            xmin = 26.629999 
+            xmax = 26.66 
+            text = "e" 
+        intervals [292]:
+            xmin = 26.66 
+            xmax = 26.690001 
+            text = "k" 
+        intervals [293]:
+            xmin = 26.690001 
+            xmax = 26.719999 
+            text = "ɛ" 
+        intervals [294]:
+            xmin = 26.719999 
+            xmax = 26.780001 
+            text = "b" 
+        intervals [295]:
+            xmin = 26.780001 
+            xmax = 26.84 
+            text = "ɐ" 
+        intervals [296]:
+            xmin = 26.84 
+            xmax = 26.92 
+            text = "ɦ" 
+        intervals [297]:
+            xmin = 26.92 
+            xmax = 27.030001 
+            text = "ɑ" 
+        intervals [298]:
+            xmin = 27.030001 
+            xmax = 27.209999 
+            text = "tʲː" 
+        intervals [299]:
+            xmin = 27.209999 
+            xmax = 27.27 
+            text = "ɐ" 
+        intervals [300]:
+            xmin = 27.27 
+            xmax = 27.32 
+            text = "z̪" 
+        intervals [301]:
+            xmin = 27.32 
+            xmax = 27.379999 
+            text = "ɐ" 
+        intervals [302]:
+            xmin = 27.379999 
+            xmax = 27.5 
+            text = "s̪" 
+        intervals [303]:
+            xmin = 27.5 
+            xmax = 27.549999 
+            text = "m" 
+        intervals [304]:
+            xmin = 27.549999 
+            xmax = 27.639999 
+            text = "ɑ" 
+        intervals [305]:
+            xmin = 27.639999 
+            xmax = 27.700001 
+            text = "ʒ" 
+        intervals [306]:
+            xmin = 27.700001 
+            xmax = 27.74 
+            text = "e" 
+        intervals [307]:
+            xmin = 27.74 
+            xmax = 27.870001 
+            text = "l" 
+        intervals [308]:
+            xmin = 27.870001 
+            xmax = 27.9 
+            text = "ɪ" 
+        intervals [309]:
+            xmin = 27.9 
+            xmax = 28.0 
+            text = "s̪" 
+        intervals [310]:
+            xmin = 28.0 
+            xmax = 28.049999 
+            text = "ɔ" 
+        intervals [311]:
+            xmin = 28.049999 
+            xmax = 28.17 
+            text = "s̪" 
+        intervals [312]:
+            xmin = 28.17 
+            xmax = 28.27 
+            text = "ɪ" 
+        intervals [313]:
+            xmin = 28.27 
+            xmax = 28.34 
+            text = "s̪" 
+        intervals [314]:
+            xmin = 28.34 
+            xmax = 28.48 
+            text = "k" 
+        intervals [315]:
+            xmin = 28.48 
+            xmax = 28.51 
+            text = "ɪ" 
+        intervals [316]:
+            xmin = 28.51 
+            xmax = 28.540001 
+            text = "i" 
+        intervals [317]:
+            xmin = 28.540001 
+            xmax = 28.629999 
+            text = "z̪" 
+        intervals [318]:
+            xmin = 28.629999 
+            xmax = 28.66 
+            text = "ɐ" 
+        intervals [319]:
+            xmin = 28.66 
+            xmax = 28.719999 
+            text = "sʲ" 
+        intervals [320]:
+            xmin = 28.719999 
+            xmax = 28.82 
+            text = "pʲ" 
+        intervals [321]:
+            xmin = 28.82 
+            xmax = 28.85 
+            text = "i" 
+        intervals [322]:
+            xmin = 28.85 
+            xmax = 28.93 
+            text = "ʋ" 
+        intervals [323]:
+            xmin = 28.93 
+            xmax = 29.0 
+            text = "ɑ" 
+        intervals [324]:
+            xmin = 29.0 
+            xmax = 29.08 
+            text = "l" 
+        intervals [325]:
+            xmin = 29.08 
+            xmax = 29.120001 
+            text = "ɪ" 
+        intervals [326]:
+            xmin = 29.120001 
+            xmax = 29.219999 
+            text = "pʲ" 
+        intervals [327]:
+            xmin = 29.219999 
+            xmax = 29.280001 
+            text = "i" 
+        intervals [328]:
+            xmin = 29.280001 
+            xmax = 29.4 
+            text = "sʲ" 
+        intervals [329]:
+            xmin = 29.4 
+            xmax = 29.440001 
+            text = "ɲ" 
+        intervals [330]:
+            xmin = 29.440001 
+            xmax = 29.469999 
+            text = "ʊ" 
+        intervals [331]:
+            xmin = 29.469999 
+            xmax = 29.549999 
+            text = "pʲ" 
+        intervals [332]:
+            xmin = 29.549999 
+            xmax = 29.59 
+            text = "i" 
+        intervals [333]:
+            xmin = 29.59 
+            xmax = 29.73 
+            text = "d̪" 
+        intervals [334]:
+            xmin = 29.73 
+            xmax = 30.08 
+            text = "spn" 
+        intervals [335]:
+            xmin = 30.08 
+            xmax = 30.66 
+            text = "" 
+        intervals [336]:
+            xmin = 30.66 
+            xmax = 30.690001 
+            text = "d̪" 
+        intervals [337]:
+            xmin = 30.690001 
+            xmax = 30.74 
+            text = "ɔ" 
+        intervals [338]:
+            xmin = 30.74 
+            xmax = 30.799999 
+            text = "d̪" 
+        intervals [339]:
+            xmin = 30.799999 
+            xmax = 30.870001 
+            text = "ɔ" 
+        intervals [340]:
+            xmin = 30.870001 
+            xmax = 30.91 
+            text = "m" 
+        intervals [341]:
+            xmin = 30.91 
+            xmax = 30.99 
+            text = "ʊ" 
+        intervals [342]:
+            xmin = 30.99 
+            xmax = 31.07 
+            text = "p" 
+        intervals [343]:
+            xmin = 31.07 
+            xmax = 31.120001 
+            text = "ɔ" 
+        intervals [344]:
+            xmin = 31.120001 
+            xmax = 31.17 
+            text = "ʋ" 
+        intervals [345]:
+            xmin = 31.17 
+            xmax = 31.200001 
+            text = "ɛ" 
+        intervals [346]:
+            xmin = 31.200001 
+            xmax = 31.26 
+            text = "ɾ" 
+        intervals [347]:
+            xmin = 31.26 
+            xmax = 31.34 
+            text = "t̪" 
+        intervals [348]:
+            xmin = 31.34 
+            xmax = 31.41 
+            text = "ɑ" 
+        intervals [349]:
+            xmin = 31.41 
+            xmax = 31.49 
+            text = "l" 
+        intervals [350]:
+            xmin = 31.49 
+            xmax = 31.549999 
+            text = "e" 
+        intervals [351]:
+            xmin = 31.549999 
+            xmax = 31.639999 
+            text = "sʲ" 
+        intervals [352]:
+            xmin = 31.639999 
+            xmax = 31.67 
+            text = "ɐ" 
+        intervals [353]:
+            xmin = 31.67 
+            xmax = 31.74 
+            text = "ʋ" 
+        intervals [354]:
+            xmin = 31.74 
+            xmax = 31.83 
+            text = "t̪" 
+        intervals [355]:
+            xmin = 31.83 
+            xmax = 31.93 
+            text = "ɔ" 
+        intervals [356]:
+            xmin = 31.93 
+            xmax = 31.959999 
+            text = "m" 
+        intervals [357]:
+            xmin = 31.959999 
+            xmax = 32.060001 
+            text = "l" 
+        intervals [358]:
+            xmin = 32.060001 
+            xmax = 32.09 
+            text = "e" 
+        intervals [359]:
+            xmin = 32.09 
+            xmax = 32.16 
+            text = "ɲ" 
+        intervals [360]:
+            xmin = 32.16 
+            xmax = 32.23 
+            text = "i" 
+        intervals [361]:
+            xmin = 32.23 
+            xmax = 32.259998 
+            text = "" 
+        intervals [362]:
+            xmin = 32.259998 
+            xmax = 32.34 
+            text = "ɐ" 
+        intervals [363]:
+            xmin = 32.34 
+            xmax = 32.439999 
+            text = "l" 
+        intervals [364]:
+            xmin = 32.439999 
+            xmax = 32.470001 
+            text = "ɛ" 
+        intervals [365]:
+            xmin = 32.470001 
+            xmax = 32.57 
+            text = "d̪" 
+        intervals [366]:
+            xmin = 32.57 
+            xmax = 32.650002 
+            text = "u" 
+        intervals [367]:
+            xmin = 32.650002 
+            xmax = 32.720001 
+            text = "ʒ" 
+        intervals [368]:
+            xmin = 32.720001 
+            xmax = 32.77 
+            text = "e" 
+        intervals [369]:
+            xmin = 32.77 
+            xmax = 32.860001 
+            text = "z̪" 
+        intervals [370]:
+            xmin = 32.860001 
+            xmax = 32.91 
+            text = "ɐ" 
+        intervals [371]:
+            xmin = 32.91 
+            xmax = 33.0 
+            text = "d̪" 
+        intervals [372]:
+            xmin = 33.0 
+            xmax = 33.060001 
+            text = "ɔ" 
+        intervals [373]:
+            xmin = 33.060001 
+            xmax = 33.16 
+            text = "ʋ" 
+        intervals [374]:
+            xmin = 33.16 
+            xmax = 33.240002 
+            text = "ɔ" 
+        intervals [375]:
+            xmin = 33.240002 
+            xmax = 33.34 
+            text = "l" 
+        intervals [376]:
+            xmin = 33.34 
+            xmax = 33.389999 
+            text = "e" 
+        intervals [377]:
+            xmin = 33.389999 
+            xmax = 33.419998 
+            text = "ɲ" 
+        intervals [378]:
+            xmin = 33.419998 
+            xmax = 33.450001 
+            text = "i" 
+        intervals [379]:
+            xmin = 33.450001 
+            xmax = 33.900002 
+            text = "" 
+        intervals [380]:
+            xmin = 33.900002 
+            xmax = 34.0 
+            text = "t̪s̪" 
+        intervals [381]:
+            xmin = 34.0 
+            xmax = 34.040001 
+            text = "ɛ" 
+        intervals [382]:
+            xmin = 34.040001 
+            xmax = 34.080002 
+            text = "i" 
+        intervals [383]:
+            xmin = 34.080002 
+            xmax = 34.16 
+            text = "d̪" 
+        intervals [384]:
+            xmin = 34.16 
+            xmax = 34.25 
+            text = "ɛ" 
+        intervals [385]:
+            xmin = 34.25 
+            xmax = 34.310001 
+            text = "ɲ" 
+        intervals [386]:
+            xmin = 34.310001 
+            xmax = 34.369999 
+            text = "m" 
+        intervals [387]:
+            xmin = 34.369999 
+            xmax = 34.41 
+            text = "ɪ" 
+        intervals [388]:
+            xmin = 34.41 
+            xmax = 34.5 
+            text = "ʃ" 
+        intervals [389]:
+            xmin = 34.5 
+            xmax = 34.540001 
+            text = "tʃ" 
+        intervals [390]:
+            xmin = 34.540001 
+            xmax = 34.580002 
+            text = "ɛ" 
+        intervals [391]:
+            xmin = 34.580002 
+            xmax = 34.650002 
+            text = "d̪" 
+        intervals [392]:
+            xmin = 34.650002 
+            xmax = 34.73 
+            text = "ɔ" 
+        intervals [393]:
+            xmin = 34.73 
+            xmax = 34.779999 
+            text = "ʋ" 
+        intervals [394]:
+            xmin = 34.779999 
+            xmax = 35.0 
+            text = "ɦ" 
+        intervals [395]:
+            xmin = 35.0 
+            xmax = 35.439999 
+            text = "ɔ" 
+        intervals [396]:
+            xmin = 35.439999 
+            xmax = 35.490002 
+            text = "" 
+        intervals [397]:
+            xmin = 35.490002 
+            xmax = 35.860001 
+            text = "spn" 
+        intervals [398]:
+            xmin = 35.860001 
+            xmax = 36.885312 
+            text = "" 
